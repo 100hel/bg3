@@ -1,0 +1,55 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "Lightning Jabber",
+      "Returning Pike",
+      "Sorrow",
+      "The Skinburster",
+      "Unseen Menace",
+      "Drakethroat Glaive",
+      "Halberd of Vigilance",
+      "Shar's Spear of Evening"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Monster Slayer Glaive",
+      "Vision of the Absolute",
+      "Selûne's Spear of Night",
+      "Hellbeard Halberd",
+      "The Dancing Breeze"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Spear +1",
+      "The Watcher's Guide",
+      "Moonlight Glaive"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Jagged Spear",
+      "Light of Creation",
+      "Harmonium Halberd"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Glaive +1",
+      "Halberd +1",
+      "Pike +1",
+      "Merregon Halberd",
+      "Spear of Night",
+      "Spear +2",
+      "Breaching Pikestaff",
+      "Infernal Spear",
+      "Magical Pike"
+    ]
+  }
+]

@@ -1,0 +1,45 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "Diluted Oil of Sharpness",
+      "Oil of Accuracy",
+      "Crawler Mucus",
+      "Karabasan's Poison",
+      "Oil of Combustion"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Arsonist's Oil",
+      "Drow Poison"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Wizardsbane Oil",
+      "Malice",
+      "Oil of Bane",
+      "Oil of Freezing"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Basic Poison",
+      "Wyvern Toxin",
+      "Thisobald's Brewed-Up Bellyglummer"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Simple Toxin",
+      "Serpent Fang Toxin",
+      "Purple Worm Toxin",
+      "Oil of Diminution"
+    ]
+  }
+]

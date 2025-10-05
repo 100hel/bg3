@@ -1,0 +1,47 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "Smokepowder Bomb",
+      "Water",
+      "Haste Spore Grenade",
+      "Haste Spore Flask",
+      "Sanguine Explosive",
+      "Flashblinder"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Alchemist's Fire",
+      "Grease Bottle",
+      "Void Bulb",
+      "Web Grenade"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Acid Vial",
+      "Scrap and Shrapnel Grenade",
+      "Spiked Bulb"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Caustic Bulb",
+      "Holy Water",
+      "Fungal Bamboozler",
+      "Noxious Spore Grenade"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Hearthlight Bomb",
+      "Oil Flask",
+      "Sleeping Potion"
+    ]
+  }
+]

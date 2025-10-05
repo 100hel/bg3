@@ -1,0 +1,1327 @@
+[
+  {
+    "name": "Browbeaten Circlet",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Browbeaten_Circlet",
+    "image": "https://bg3.wiki/w/images/thumb/6/64/Browbeaten_Circlet_Unfaded_Icon.png/50px-Browbeaten_Circlet_Unfaded_Icon.png",
+    "price": 90,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Browbeaten",
+        "src": "https://bg3.wiki/wiki/Browbeaten",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Browbeaten Circlet",
+      "location": "Moonrise Towers"
+    }
+  },
+  {
+    "name": "Cap of Curing",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Cap_of_Curing",
+    "image": "https://bg3.wiki/w/images/thumb/6/67/Cap_of_Curing_Unfaded_Icon.png/50px-Cap_of_Curing_Unfaded_Icon.png",
+    "price": 90,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Soothing Songs",
+        "src": "https://bg3.wiki/wiki/Soothing_Songs",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Cap of Curing",
+      "location": "Found in a gilded chest behind a pillar near to where Alfira is composing her song.",
+      "area": "Druid Grove"
+    }
+  },
+  {
+    "name": "Coldbrim Hat",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Coldbrim_Hat",
+    "image": "https://bg3.wiki/w/images/thumb/6/66/Wizard_Hat_Unfaded_Icon.png/50px-Wizard_Hat_Unfaded_Icon.png",
+    "price": 90,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Coldbrim Chill",
+        "src": "https://bg3.wiki/wiki/Coldbrim_Chill",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Coldbrim Hat",
+      "location": "Moonrise Towers"
+    }
+  },
+  {
+    "name": "Hat of Fire Acuity",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Hat_of_Fire_Acuity",
+    "image": "https://bg3.wiki/w/images/thumb/6/66/Wizard_Hat_Unfaded_Icon.png/50px-Wizard_Hat_Unfaded_Icon.png",
+    "price": 90,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Fire Acuity",
+        "src": "https://bg3.wiki/wiki/Fire_Acuity",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Hat of Fire Acuity",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Hat of Storm Scion's Power",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Hat_of_Storm_Scion%27s_Power",
+    "image": "https://bg3.wiki/w/images/thumb/6/66/Wizard_Hat_Unfaded_Icon.png/50px-Wizard_Hat_Unfaded_Icon.png",
+    "price": 90,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Thunderous Acuity",
+        "src": "https://bg3.wiki/wiki/Thunderous_Acuity",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Hat of Storm Scion's Power",
+      "location": "Moonrise Towers"
+    }
+  },
+  {
+    "name": "Key of the Ancients",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Key_of_the_Ancients",
+    "image": "https://bg3.wiki/w/images/thumb/b/b5/Key_of_the_Ancients_Unfaded_Icon.png/50px-Key_of_the_Ancients_Unfaded_Icon.png",
+    "price": 90,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Nature +1",
+        "image": "https://bg3.wiki/w/images/thumb/f/fe/Nature_Icon.png/25px-Nature_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "While standing in front of the stone door in  Nettie's room in the Druid Grove, you can open a shortcut to the Underground Passage.",
+        "image": "https://bg3.wiki/w/images/thumb/4/42/Portrait_Nettie.png/25px-Portrait_Nettie.png",
+        "type": "list"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Key of the Ancients",
+      "location": "Dropped as loot by Findal or Nettie. 🎁",
+      "area": "Druid Grove"
+    }
+  },
+  {
+    "name": "Marksmanship Hat",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Marksmanship_Hat",
+    "image": "https://bg3.wiki/w/images/thumb/a/aa/Marksmanship_Hat_Unfaded_Icon.png/50px-Marksmanship_Hat_Unfaded_Icon.png",
+    "price": 24,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Marksmanship",
+        "src": "https://bg3.wiki/wiki/Marksmanship",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Marksmanship Hat",
+      "location": "Moonrise Towers"
+    }
+  },
+  {
+    "name": "The Lifebringer",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/The_Lifebringer",
+    "image": "https://bg3.wiki/w/images/thumb/a/ae/The_Lifebringer_Unfaded_Icon.png/50px-The_Lifebringer_Unfaded_Icon.png",
+    "price": 90,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Lifecharger",
+        "src": "https://bg3.wiki/wiki/Lifecharger",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "The Lifebringer",
+      "location": "Sold by Blurg. 💰",
+      "area": "Myconid Colony"
+    }
+  },
+  {
+    "name": "The Shadespell Circlet",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/The_Shadespell_Circlet",
+    "image": "https://bg3.wiki/w/images/thumb/a/a2/The_Shadespell_Circlet_Unfaded_Icon.png/50px-The_Shadespell_Circlet_Unfaded_Icon.png",
+    "price": 90,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Shadespell",
+        "src": "https://bg3.wiki/wiki/Shadespell",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "The Shadespell Circlet",
+      "location": "Sold by Omeluum. 💰",
+      "area": "Myconid Colony"
+    }
+  },
+  {
+    "name": "Wapira's Crown",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Wapira%27s_Crown",
+    "image": "https://bg3.wiki/w/images/thumb/f/f3/Wapiras_Crown_Unfaded_Icon.png/50px-Wapiras_Crown_Unfaded_Icon.png",
+    "price": 90,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Crowning Glory",
+        "src": "https://bg3.wiki/wiki/Crowning_Glory",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Wapira's Crown",
+      "location": "Quest Reward by Zevlor.",
+      "area": "Druid Grove"
+    }
+  },
+  {
+    "name": "Warped Headband of Intellect",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Warped_Headband_of_Intellect",
+    "image": "https://bg3.wiki/w/images/thumb/0/09/Warped_Headband_of_Intellect_Unfaded_Icon.png/50px-Warped_Headband_of_Intellect_Unfaded_Icon.png",
+    "price": 250,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Set the wearer's  Intelligence score to 17. The enchantment has no effect if their Intelligence score is higher without it.",
+        "image": "https://bg3.wiki/w/images/thumb/7/7d/Intelligence_Small_Icon.png/25px-Intelligence_Small_Icon.png",
+        "type": "list"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Warped Headband of Intellect",
+      "location": "Dropped as loot by Lump the Enlightened. 🎁",
+      "area": "Blighted Village"
+    }
+  },
+  {
+    "name": "Cap of Wrath",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Cap_of_Wrath",
+    "image": "https://bg3.wiki/w/images/thumb/f/f7/Cap_of_Wrath_Unfaded_Icon.png/50px-Cap_of_Wrath_Unfaded_Icon.png",
+    "price": 640,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Last Stand",
+        "src": "https://bg3.wiki/wiki/Last_Stand",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Cap of Wrath",
+      "location": "Dropped as loot by Thudd. 🎁",
+      "area": "Grymforge"
+    }
+  },
+  {
+    "name": "Circle of Bones",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Circle_of_Bones",
+    "image": "https://bg3.wiki/w/images/thumb/8/86/Circle_of_Bones_Unfaded_Icon.png/50px-Circle_of_Bones_Unfaded_Icon.png",
+    "price": 240,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Animate Dead",
+        "src": "https://bg3.wiki/wiki/Animate_Dead",
+        "image": "https://bg3.wiki/w/images/thumb/2/2f/Animate_Dead_Icon.webp/40px-Animate_Dead_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Undead Ward",
+        "src": "https://bg3.wiki/wiki/Undead_Ward",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Circle of Bones",
+      "location": "Gauntlet of Shar"
+    }
+  },
+  {
+    "name": "Circlet of Blasting",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Circlet_of_Blasting",
+    "image": "https://bg3.wiki/w/images/thumb/9/92/Circlet_of_Blasting_Unfaded_Icon.png/50px-Circlet_of_Blasting_Unfaded_Icon.png",
+    "price": 300,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Scorching Ray",
+        "src": "https://bg3.wiki/wiki/Scorching_Ray",
+        "image": "https://bg3.wiki/w/images/thumb/8/8e/Scorching_Ray_Icon.webp/40px-Scorching_Ray_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Circlet of Blasting",
+      "location": "Sold by Blurg. 💰",
+      "area": "Myconid Colony"
+    }
+  },
+  {
+    "name": "Circlet of Mental Anguish",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Circlet_of_Mental_Anguish",
+    "image": "https://bg3.wiki/w/images/thumb/d/df/Circlet_of_Mental_Anguish_Unfaded_Icon.png/50px-Circlet_of_Mental_Anguish_Unfaded_Icon.png",
+    "price": 240,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Psychic Leech",
+        "src": "https://bg3.wiki/wiki/Psychic_Leech",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Circlet of Mental Anguish",
+      "location": "Mind Flayer Colony"
+    }
+  },
+  {
+    "name": "Circlet of Psionic Revenge",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Circlet_of_Psionic_Revenge",
+    "image": "https://bg3.wiki/w/images/thumb/8/85/Circlet_of_Psionic_Revenge_Unfaded_Icon.png/50px-Circlet_of_Psionic_Revenge_Unfaded_Icon.png",
+    "price": 240,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Psionic Revenge",
+        "src": "https://bg3.wiki/wiki/Psionic_Revenge",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Circlet of Psionic Revenge",
+      "location": "Found inside a chest in Inquisitor's Chamber.",
+      "area": "Crèche Y'llek"
+    }
+  },
+  {
+    "name": "Diadem of Arcane Synergy",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Diadem_of_Arcane_Synergy",
+    "image": "https://bg3.wiki/w/images/thumb/1/1d/Diadem_of_Arcane_Synergy_Unfaded_Icon.png/50px-Diadem_of_Arcane_Synergy_Unfaded_Icon.png",
+    "price": 240,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Synergetic Moments",
+        "src": "https://bg3.wiki/wiki/Synergetic_Moments",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Diadem of Arcane Synergy",
+      "location": "Dropped as loot by Ardent Jhe'rezath. 🎁",
+      "area": "Crèche Y'llek"
+    }
+  },
+  {
+    "name": "Fistbreaker Helm",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Fistbreaker_Helm",
+    "image": "https://bg3.wiki/w/images/thumb/5/5e/Fistbreaker_Helm_Unfaded_Icon.png/50px-Fistbreaker_Helm_Unfaded_Icon.png",
+    "price": 60,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "High Spellcasting",
+        "src": "https://bg3.wiki/wiki/High_Spellcasting_(%2B1)",
+        "type": "passive"
+      },
+      {
+        "name": "Seldom Caught Unawares",
+        "src": "https://bg3.wiki/wiki/Seldom_Caught_Unawares_(%2B1)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Fistbreaker Helm",
+      "location": "Moonrise Tower"
+    }
+  },
+  {
+    "name": "Gibus of the Worshipful Servant",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Gibus_of_the_Worshipful_Servant",
+    "image": "https://bg3.wiki/w/images/thumb/1/19/Gibus_of_the_Worshipful_Servant_Unfaded_Icon.png/50px-Gibus_of_the_Worshipful_Servant_Unfaded_Icon.png",
+    "price": 35,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Lickspittle's Alertness",
+        "src": "https://bg3.wiki/wiki/Lickspittle%27s_Alertness",
+        "type": "passive"
+      },
+      {
+        "name": "Multitasking",
+        "src": "https://bg3.wiki/wiki/Multitasking",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Gibus of the Worshipful Servant",
+      "location": "Devil's Free"
+    }
+  },
+  {
+    "name": "Haste Helm",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Haste_Helm",
+    "image": "https://bg3.wiki/w/images/thumb/8/8c/Haste_Helm_Unfaded_Icon.png/50px-Haste_Helm_Unfaded_Icon.png",
+    "price": 240,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Smooth Start",
+        "src": "https://bg3.wiki/wiki/Smooth_Start",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Haste Helm",
+      "location": "Found inside the locked chest near to the Ancient Rune Circle.",
+      "area": "Blighted Village"
+    }
+  },
+  {
+    "name": "Hat of the Sharp Caster",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Hat_of_the_Sharp_Caster",
+    "image": "https://bg3.wiki/w/images/thumb/8/8b/Hat_of_the_Sharp_Caster_Unfaded_Icon.png/50px-Hat_of_the_Sharp_Caster_Unfaded_Icon.png",
+    "price": 50,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Sharp Caster",
+        "src": "https://bg3.wiki/wiki/Sharp_Caster",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Hat of the Sharp Caster",
+      "location": "Devil's Fee"
+    }
+  },
+  {
+    "name": "Hat of Uninhibited Kushigo",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Hat_of_Uninhibited_Kushigo",
+    "image": "https://bg3.wiki/w/images/thumb/4/4d/Hat_of_Uninhibited_Kushigo_Unfaded_Icon.png/50px-Hat_of_Uninhibited_Kushigo_Unfaded_Icon.png",
+    "price": 240,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Lay Bare Their Weakness",
+        "src": "https://bg3.wiki/wiki/Lay_Bare_Their_Weakness",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Hat of Uninhibited Kushigo",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Scabby Pugilist Circlet",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Scabby_Pugilist_Circlet",
+    "image": "https://bg3.wiki/w/images/thumb/c/c9/Scabby_Pugilist_Circlet_Unfaded_Icon.png/50px-Scabby_Pugilist_Circlet_Unfaded_Icon.png",
+    "price": 120,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Martial Bravery",
+        "src": "https://bg3.wiki/wiki/Martial_Bravery",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Scabby Pugilist Circlet",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "The Pointy Hat",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/The_Pointy_Hat",
+    "image": "https://bg3.wiki/w/images/thumb/8/80/The_Pointy_Hat_Unfaded_Icon.png/50px-The_Pointy_Hat_Unfaded_Icon.png",
+    "price": 35,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Glorious Pointy Hat",
+        "src": "https://bg3.wiki/wiki/Glorious_Pointy_Hat",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "The Pointy Hat",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Assassin of Bhaal Cowl",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Assassin_of_Bhaal_Cowl",
+    "image": "https://bg3.wiki/w/images/thumb/8/81/Assassin_of_Bhaal_Cowl_Unfaded_Icon.png/50px-Assassin_of_Bhaal_Cowl_Unfaded_Icon.png",
+    "price": 450,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "See Invisibility",
+        "src": "https://bg3.wiki/wiki/See_Invisibility_(spell)",
+        "image": "https://bg3.wiki/w/images/thumb/c/c3/See_Invisibility_Icon.webp/40px-See_Invisibility_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Murderous Sight",
+        "src": "https://bg3.wiki/wiki/Murderous_Sight",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Assassin of Bhaal Cowl",
+      "location": "Murder Tribunal"
+    }
+  },
+  {
+    "name": "Birthright",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Birthright",
+    "image": "https://bg3.wiki/w/images/thumb/e/e3/Birthright_Unfaded_Icon.png/50px-Birthright_Unfaded_Icon.png",
+    "price": 410,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Charisma +2 (up to 22)",
+        "image": "https://bg3.wiki/w/images/thumb/8/8f/Charisma_Small_Icon.png/25px-Charisma_Small_Icon.png",
+        "type": "list"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Birthright",
+      "location": "Sorcerous Sundries"
+    }
+  },
+  {
+    "name": "Bonespike Helmet",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Bonespike_Helmet",
+    "image": "https://bg3.wiki/w/images/thumb/6/64/Bonespike_Helmet_Unfaded_Icon.png/50px-Bonespike_Helmet_Unfaded_Icon.png",
+    "price": 450,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Intimidation +2",
+        "image": "https://bg3.wiki/w/images/thumb/e/e2/Intimidation_Icon.png/25px-Intimidation_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Menacing Attack (Melee)",
+        "src": "https://bg3.wiki/wiki/Menacing_Attack_(Bonespike_Helmet)",
+        "image": "https://bg3.wiki/w/images/thumb/e/e6/Menacing_Attack_Melee_Icon.webp/40px-Menacing_Attack_Melee_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Fury In The Marrow",
+        "src": "https://bg3.wiki/wiki/Fury_In_The_Marrow",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Bonespike Helmet",
+      "location": "Undercity Ruins"
+    }
+  },
+  {
+    "name": "Circlet of Hunting",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Circlet_of_Hunting",
+    "image": "https://bg3.wiki/w/images/thumb/9/92/Circlet_of_Blasting_Unfaded_Icon.png/50px-Circlet_of_Blasting_Unfaded_Icon.png",
+    "price": 230,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Hunter's Eye",
+        "src": "https://bg3.wiki/wiki/Hunter%27s_Eye",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Circlet of Hunting",
+      "location": "Moonrise Tower"
+    }
+  },
+  {
+    "name": "Helldusk Helmet",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Helldusk_Helmet",
+    "image": "https://bg3.wiki/w/images/thumb/4/4d/Helldusk_Helmet_Unfaded_Icon.png/50px-Helldusk_Helmet_Unfaded_Icon.png",
+    "price": 570,
+    "weight": 1,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Attackers can't land Critical Hits on the wearer.",
+        "type": "list"
+      },
+      {
+        "name": "Immolating Gaze",
+        "src": "https://bg3.wiki/wiki/Immolating_Gaze",
+        "image": "https://bg3.wiki/w/images/thumb/f/fa/Immolating_Gaze_Icon.webp/40px-Immolating_Gaze_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Infernal Sight",
+        "src": "https://bg3.wiki/wiki/Infernal_Sight",
+        "type": "passive"
+      },
+      {
+        "name": "Magical Durability",
+        "src": "https://bg3.wiki/wiki/Magical_Durability_(%2B2)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Helldusk Helmet",
+      "location": "House of Hope"
+    }
+  },
+  {
+    "name": "Hood of the Weave",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Hood_of_the_Weave",
+    "image": "https://bg3.wiki/w/images/thumb/8/8b/Hood_of_the_Weave_Unfaded_Icon.png/50px-Hood_of_the_Weave_Unfaded_Icon.png",
+    "price": 1450,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Arcane Enchantment",
+        "src": "https://bg3.wiki/wiki/Arcane_Enchantment_(%2B2)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Hood of the Weave",
+      "location": "Philgrave's Mansion"
+    }
+  },
+  {
+    "name": "Horns of the Berserker",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Horns_of_the_Berserker",
+    "image": "https://bg3.wiki/w/images/thumb/b/bb/Horns_of_the_Berserker_Unfaded_Icon.png/50px-Horns_of_the_Berserker_Unfaded_Icon.png",
+    "price": 230,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Seeking Blood",
+        "src": "https://bg3.wiki/wiki/Seeking_Blood",
+        "type": "passive"
+      },
+      {
+        "name": "Blood Thirst",
+        "src": "https://bg3.wiki/wiki/Blood_Thirst",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Horns of the Berserker",
+      "location": "Wyrm's Crossing"
+    }
+  },
+  {
+    "name": "Jannath's Hat",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Jannath%27s_Hat",
+    "image": "https://bg3.wiki/w/images/thumb/0/00/Jannath%27s_Hat_Unfaded_Icon.png/50px-Jannath%27s_Hat_Unfaded_Icon.png",
+    "price": 450,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Advantage on  Persuasion Checks.",
+        "image": "https://bg3.wiki/w/images/thumb/f/fc/Advantage_Icon.png/35px-Advantage_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Advantage on  Deception Checks.",
+        "image": "https://bg3.wiki/w/images/thumb/f/fc/Advantage_Icon.png/35px-Advantage_Icon.png",
+        "type": "list"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Jannath's Hat",
+      "location": "The Counting House"
+    }
+  },
+  {
+    "name": "Mask of Soul Perception",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Mask_of_Soul_Perception",
+    "image": "https://bg3.wiki/w/images/thumb/3/33/Mask_of_Soul_Perception_Unfaded_Icon.png/50px-Mask_of_Soul_Perception_Unfaded_Icon.png",
+    "price": 1300,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Detect Thoughts",
+        "src": "https://bg3.wiki/wiki/Detect_Thoughts",
+        "image": "https://bg3.wiki/w/images/thumb/b/b6/Detect_Thoughts_Icon.webp/40px-Detect_Thoughts_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Soul Perception",
+        "src": "https://bg3.wiki/wiki/Soul_Perception",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Mask of Soul Perception",
+      "location": "Devil's Fee"
+    }
+  },
+  {
+    "name": "Pyroquickness Hat",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Pyroquickness_Hat",
+    "image": "https://bg3.wiki/w/images/thumb/5/5b/Pyroquickness_Hat_Unfaded_Icon.png/50px-Pyroquickness_Hat_Unfaded_Icon.png",
+    "price": 160,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Fiery Return",
+        "src": "https://bg3.wiki/wiki/Fiery_Return",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Pyroquickness Hat",
+      "location": "Sorcerous Sundries"
+    }
+  },
+  {
+    "name": "Shapeshifter Hat",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Shapeshifter_Hat",
+    "image": "https://bg3.wiki/w/images/thumb/4/49/Shapeshifter_Hat_Unfaded_Icon.png/50px-Shapeshifter_Hat_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Nature +1",
+        "image": "https://bg3.wiki/w/images/thumb/f/fe/Nature_Icon.png/25px-Nature_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Nature's Embrace",
+        "src": "https://bg3.wiki/wiki/Nature%27s_Embrace",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Shapeshifter Hat",
+      "location": "Devil's Fee"
+    }
+  },
+  {
+    "name": "Mask of the Shapeshifter",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Mask_of_the_Shapeshifter",
+    "image": "https://bg3.wiki/w/images/thumb/0/05/Mask_of_the_Shapeshifter_Unfaded_Icon.png/50px-Mask_of_the_Shapeshifter_Unfaded_Icon.png",
+    "price": 1,
+    "weight": 0.5,
+    "rarity": "legendary",
+    "effects": [
+      {
+        "name": "Disguise Self",
+        "src": "https://bg3.wiki/wiki/Disguise_Self",
+        "image": "https://bg3.wiki/w/images/thumb/8/8d/Disguise_Self_Icon.webp/40px-Disguise_Self_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Mask of the Shapeshifter",
+      "location": "Found in the Traveller's Chest at your Campsite, if you own the Digital Deluxe Upgrade.",
+      "area": "Campsite"
+    }
+  },
+  {
+    "name": "Key of the Ancients",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Key_of_the_Ancients",
+    "image": "https://bg3.wiki/w/images/thumb/b/b5/Key_of_the_Ancients_Unfaded_Icon.png/50px-Key_of_the_Ancients_Unfaded_Icon.png",
+    "price": 90,
+    "weight": 0.5,
+    "rarity": "story",
+    "effects": [
+      {
+        "name": "Nature +1",
+        "image": "https://bg3.wiki/w/images/thumb/f/fe/Nature_Icon.png/25px-Nature_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "While standing in front of the stone door in  Nettie's room in the Druid Grove, you can open a shortcut to the Underground Passage.",
+        "image": "https://bg3.wiki/w/images/thumb/4/42/Portrait_Nettie.png/25px-Portrait_Nettie.png",
+        "type": "list"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Key of the Ancients",
+      "location": "Dropped as loot by Findal or Nettie. 🎁",
+      "area": "Druid Grove"
+    }
+  },
+  {
+    "name": "Covert Cowl",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Covert_Cowl",
+    "image": "https://bg3.wiki/w/images/thumb/b/b4/Frayed_Drow_Hood_Unfaded_Icon.png/50px-Frayed_Drow_Hood_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Dexterity  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Covert Critical",
+        "src": "https://bg3.wiki/wiki/Covert_Critical",
+        "type": "passive"
+      }
+    ],
+    "armorType": "light",
+    "location": {
+      "act": 2,
+      "name": "Covert Cowl",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Dark Justiciar Mask",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Dark_Justiciar_Mask",
+    "image": "https://bg3.wiki/w/images/thumb/3/3d/Dark_Justiciar_Mask_Unfaded_Icon.png/50px-Dark_Justiciar_Mask_Unfaded_Icon.png",
+    "price": 210,
+    "weight": 0.3,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Intimidation +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e2/Intimidation_Icon.png/25px-Intimidation_Icon.png",
+        "type": "list"
+      }
+    ],
+    "armorType": "light",
+    "location": {
+      "act": 1,
+      "name": "Dark Justiciar Mask",
+      "location": "Looted from a skeleton in Grymforge near the Ancient Forge Waypoint.",
+      "area": "Grymforge"
+    }
+  },
+  {
+    "name": "Helmet of Arcane Acuity",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Helmet_of_Arcane_Acuity",
+    "image": "https://bg3.wiki/w/images/thumb/a/a0/Helmet_of_Arcane_Acuity_Unfaded_Icon.png/50px-Helmet_of_Arcane_Acuity_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Dexterity saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Battle Acuity",
+        "src": "https://bg3.wiki/wiki/Battle_Acuity",
+        "type": "passive"
+      }
+    ],
+    "armorType": "light",
+    "location": {
+      "act": 2,
+      "name": "Helmet of Arcane Acuity",
+      "location": "Mason's Guild Basement"
+    }
+  },
+  {
+    "name": "Helmet of Autonomy",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Helmet_of_Autonomy",
+    "image": "https://bg3.wiki/w/images/thumb/1/10/Helmet_of_Autonomy_Unfaded_Icon.png/50px-Helmet_of_Autonomy_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Proficiency in Wisdom  Saving throws",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      }
+    ],
+    "armorType": "light",
+    "location": {
+      "act": 1,
+      "name": "Helmet of Autonomy",
+      "location": "Found on a skeleton at the entrance to The Festering Cove.",
+      "area": "The Festering Cove"
+    }
+  },
+  {
+    "name": "Shadow of Menzoberranzan",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Shadow_of_Menzoberranzan",
+    "image": "https://bg3.wiki/w/images/thumb/b/b4/Frayed_Drow_Hood_Unfaded_Icon.png/50px-Frayed_Drow_Hood_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Shrouded in Shadow",
+        "src": "https://bg3.wiki/wiki/Shrouded_in_Shadow",
+        "image": "https://bg3.wiki/w/images/thumb/e/ec/Shrouded_in_Shadow_Icon.webp/40px-Shrouded_in_Shadow_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "light",
+    "location": {
+      "act": 1,
+      "name": "Shadow of Menzoberranzan",
+      "location": "Found on a Pale Corpse in the Myconid Colony, in the secret area unlocked by completing the quest Defeat the Duergar Intruders.",
+      "area": "Myconid Colony"
+    }
+  },
+  {
+    "name": "Helmet of Grit",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Helmet_of_Grit",
+    "image": "https://bg3.wiki/w/images/thumb/8/8d/Helmet_of_Grit_Unfaded_Icon.png/50px-Helmet_of_Grit_Unfaded_Icon.png",
+    "price": 360,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Dexterity  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Grit",
+        "src": "https://bg3.wiki/wiki/Grit",
+        "type": "passive"
+      }
+    ],
+    "armorType": "light",
+    "location": {
+      "act": 3,
+      "name": "Helmet of Grit",
+      "location": "Cazador's Dungeon"
+    }
+  },
+  {
+    "name": "Dark Justiciar Helm",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Dark_Justiciar_Helm",
+    "image": "https://bg3.wiki/w/images/thumb/2/2a/Dark_Justiciar_Helm_Unfaded_Icon.png/50px-Dark_Justiciar_Helm_Unfaded_Icon.png",
+    "price": 115,
+    "weight": 1,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Constitution  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Swathed in Shadow",
+        "src": "https://bg3.wiki/wiki/Swathed_in_Shadow",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "location": {
+      "act": 1,
+      "name": "Dark Justiciar Helm",
+      "location": "Abandoned Refuge",
+      "area": "Grymforge"
+    }
+  },
+  {
+    "name": "Helmet of Smiting",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Helmet_of_Smiting",
+    "image": "https://bg3.wiki/w/images/thumb/9/93/Metal_Helmet_Magical_Unfaded_Icon.png/50px-Metal_Helmet_Magical_Unfaded_Icon.png",
+    "price": 115,
+    "weight": 1,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Constitution  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Bolstering Smite",
+        "src": "https://bg3.wiki/wiki/Bolstering_Smite",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "location": {
+      "act": 1,
+      "name": "Helmet of Smiting",
+      "location": "Found inside a locked gilded chest",
+      "area": "Selûnite Outpost"
+    }
+  },
+  {
+    "name": "Holy Lance Helm",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Holy_Lance_Helm",
+    "image": "https://bg3.wiki/w/images/thumb/7/7f/Holy_Lance_Helm_Unfaded_Icon.png/50px-Holy_Lance_Helm_Unfaded_Icon.png",
+    "price": 115,
+    "weight": 1,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Constitution  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Smite the Graceless",
+        "src": "https://bg3.wiki/wiki/Smite_the_Graceless",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "location": {
+      "act": 1,
+      "name": "Holy Lance Helm",
+      "location": "Found in a chest on the top floor of Rosymorn Monastery.",
+      "area": "Rosymorn Monastery"
+    }
+  },
+  {
+    "name": "Flawed Helldusk Helmet",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Flawed_Helldusk_Helmet",
+    "image": "https://bg3.wiki/w/images/thumb/4/45/Flawed_Helldusk_Helmet_Unfaded_Icon.png/50px-Flawed_Helldusk_Helmet_Unfaded_Icon.png",
+    "price": 300,
+    "weight": 1,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Constitution  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Magical Durability",
+        "src": "https://bg3.wiki/wiki/Magical_Durability_(%2B2)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "location": {
+      "act": 2,
+      "name": "Flawed Helldusk Helmet",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Steelwatcher Helmet",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Steelwatcher_Helmet",
+    "image": "https://bg3.wiki/w/images/thumb/8/88/Steelwatcher_Helmet_Unfaded_Icon.png/50px-Steelwatcher_Helmet_Unfaded_Icon.png",
+    "price": 300,
+    "weight": 1,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Advantage on Constitution saving throws",
+        "image": "https://bg3.wiki/w/images/thumb/f/fc/Advantage_Icon.png/35px-Advantage_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Artificial Sight",
+        "src": "https://bg3.wiki/wiki/Artificial_Sight",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "location": {
+      "act": 3,
+      "name": "Steelwatcher Helmet",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Dark Justiciar Helmet",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Dark_Justiciar_Helmet",
+    "image": "https://bg3.wiki/w/images/thumb/8/8c/Dark_Justiciar_Helmet_Unfaded_Icon.png/50px-Dark_Justiciar_Helmet_Unfaded_Icon.png",
+    "price": 1600,
+    "weight": 1,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Constitution  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Magical Durability",
+        "src": "https://bg3.wiki/wiki/Magical_Durability_(%2B1)",
+        "type": "passive"
+      },
+      {
+        "name": "Covert Critical",
+        "src": "https://bg3.wiki/wiki/Covert_Critical",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "location": {
+      "act": 2,
+      "name": "Dark Justiciar Helmet",
+      "location": "Gauntlet of Shar"
+    }
+  },
+  {
+    "name": "Sarevok's Horned Helmet",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Sarevok%27s_Horned_Helmet",
+    "image": "https://bg3.wiki/w/images/thumb/8/80/Sarevok%27s_Horned_Helmet_Unfaded_Icon.png/50px-Sarevok%27s_Horned_Helmet_Unfaded_Icon.png",
+    "price": 1600,
+    "weight": 2,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Deathbringer's Sight",
+        "src": "https://bg3.wiki/wiki/Deathbringer%27s_Sight",
+        "type": "passive"
+      },
+      {
+        "name": "Dauntless",
+        "src": "https://bg3.wiki/wiki/Dauntless",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "location": {
+      "act": 3,
+      "name": "Sarevok's Horned Helmet",
+      "location": "Murder Tribunal"
+    }
+  },
+  {
+    "name": "Helm of Balduran",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Helm_of_Balduran",
+    "image": "https://bg3.wiki/w/images/thumb/9/94/Helm_of_Balduran_Unfaded_Icon.png/50px-Helm_of_Balduran_Unfaded_Icon.png",
+    "price": 760,
+    "weight": 2,
+    "rarity": "legendary",
+    "effects": [
+      {
+        "name": "Attackers can't land Critical Hits on the wearer.",
+        "type": "list"
+      },
+      {
+        "name": "Balduran's Vitality",
+        "src": "https://bg3.wiki/wiki/Balduran%27s_Vitality",
+        "type": "passive"
+      },
+      {
+        "name": "Balduran's Favour",
+        "src": "https://bg3.wiki/wiki/Balduran%27s_Favour",
+        "type": "passive"
+      },
+      {
+        "name": "Stun Immunity",
+        "src": "https://bg3.wiki/wiki/Stun_Immunity",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "location": {
+      "act": 3,
+      "name": "Helm of Balduran",
+      "location": "The Dragon's Sanctum"
+    }
+  },
+  {
+    "name": "Grymskull Helm",
+    "type": "Headwear",
+    "url": "https://bg3.wiki/wiki/Grymskull_Helm",
+    "image": "https://bg3.wiki/w/images/thumb/1/14/Grymskull_Helm_Unfaded_Icon.png/50px-Grymskull_Helm_Unfaded_Icon.png",
+    "price": 570,
+    "weight": 1,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Attackers can't land Critical Hits on the wearer.",
+        "type": "list"
+      },
+      {
+        "name": "Grants Resistance to Fire damage.",
+        "image": "https://bg3.wiki/w/images/thumb/8/84/Fire_Damage_Icon.png/25px-Fire_Damage_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Hunter's Mark",
+        "src": "https://bg3.wiki/wiki/Hunter%27s_Mark",
+        "image": "https://bg3.wiki/w/images/thumb/f/f6/Hunter%27s_Mark_Icon.webp/40px-Hunter%27s_Mark_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "heavy",
+    "location": {
+      "act": 1,
+      "name": "Grymskull Helm",
+      "location": "Dropped as loot by Grym. 🎁",
+      "area": "The Adamantine Forge"
+    }
+  }
+]

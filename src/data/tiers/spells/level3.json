@@ -1,0 +1,61 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "Counterspell",
+      "Glyph of Warding",
+      "Haste",
+      "Hunger of Hadar",
+      "Spirit Guardians"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Animate Dead",
+      "Call Lightning",
+      "Fear",
+      "Hypnotic Pattern",
+      "Lightning Bolt",
+      "Mass Healing Word",
+      "Sleet Storm"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Bestow Curse",
+      "Blinding Smite",
+      "Elemental Weapon",
+      "Fireball",
+      "Plant Growth",
+      "Slow"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Blink",
+      "Crusader's Mantle",
+      "Daylight",
+      "Gaseous Form",
+      "Protection from Energy",
+      "Remove Curse",
+      "Speak with Dead",
+      "Stinking Cloud",
+      "Warden of Vitality"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Beacon of Hope",
+      "Conjure Barrage",
+      "Feign Death",
+      "Grant Flight",
+      "Lightning Arrow",
+      "Revivify",
+      "Vampiric Touch"
+    ]
+  }
+]

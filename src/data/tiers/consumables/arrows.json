@@ -1,0 +1,54 @@
+[
+  {
+    "tier": "S+",
+    "items": [
+      "Darkness",
+      "Many Targets",
+      "Smokepowder",
+      "Sparrow Slaying"
+    ]
+  },
+  {
+    "tier": "S",
+    "items": [
+      "Acid",
+      "Ice",
+      "Undead Slaying",
+      "Aberration Slaying",
+      "Humanoid Slaying"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Fire",
+      "Ilmater",
+      "Construct Slaying",
+      "Elemental Slaying",
+      "Fiend Slaying"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Arcane Interference",
+      "Salving",
+      "Transposition",
+      "Dragon Slaying",
+      "Monstrosity Slaying"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Lightning",
+      "Beast Slaying"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Roaring Thunder"
+    ]
+  }
+]

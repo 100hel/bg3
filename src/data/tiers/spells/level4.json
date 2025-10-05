@@ -1,0 +1,48 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "Conjure Woodland Being"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Conjure Minor Elemental",
+      "Greater Invisibility",
+      "Ice Storm",
+      "Wall of Fire"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Banishment",
+      "Confusion",
+      "Evard's Black Tentacles",
+      "Freedom of Movement",
+      "Guardian of Faith",
+      "Staggering Smite"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Blight",
+      "Dimension Door",
+      "Fire Shield",
+      "Grasping Vine",
+      "Otiluke's Resilient Sphere",
+      "Phantasmal Killer",
+      "Polymorph"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Death Ward",
+      "Dominate Beast",
+      "Stoneskin"
+    ]
+  }
+]

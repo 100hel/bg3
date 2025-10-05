@@ -1,0 +1,79 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "Bless",
+      "Chromatic Orb",
+      "Command",
+      "Create or Destroy Water",
+      "Dissonant Whispers",
+      "Enhance Leap",
+      "Healing Word",
+      "Hex",
+      "Hunter's Mark",
+      "Longstrider",
+      "Magic Missile",
+      "Sanctuary",
+      "Shield"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Armour of Agathys",
+      "Disguise Self",
+      "Ensnaring Strike",
+      "Find Familiar",
+      "Fog Cloud",
+      "Grease",
+      "Ice Knife",
+      "Mage Armour",
+      "Tasha's Hideous Laughter",
+      "Thunderous Smite"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Bane",
+      "Entangle",
+      "Feather Fall",
+      "Guiding Bolt",
+      "Inflict Wounds",
+      "Shield of Faith",
+      "Sleep",
+      "Thunderwave",
+      "Wrathful Smite"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Burning Hands",
+      "Cure Wounds",
+      "Divine Favour",
+      "Expeditious Retreat",
+      "Faerie Fire",
+      "Hellish Rebuke",
+      "Heroism",
+      "Protection from Evil and Good",
+      "Speak with Animals",
+      "Witch Bolt"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Animal Friendship",
+      "Arms of Hadar",
+      "Charm Person",
+      "Colour Spray",
+      "Compelled Duel",
+      "False Life",
+      "Goodberry",
+      "Hail of Thorns",
+      "Ray of Sickness",
+      "Searing Smite"
+    ]
+  }
+]

@@ -1,0 +1,55 @@
+[
+  {
+    "tier": "S+",
+    "items": [
+      "Supreme Healing",
+      "Speed",
+      "Terazul"
+    ]
+  },
+  {
+    "tier": "S",
+    "items": [
+      "Healing",
+      "Superior Healing",
+      "Angelic Slumber",
+      "Flying",
+      "Universal Resistance",
+      "Invisibility"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Gaseous Form",
+      "Glorious Vaulting",
+      "Greater Healing",
+      "Remedial",
+      "Angelic Reprieve"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Animal Speaking",
+      "Antidote",
+      "Feather Fall",
+      "Mind Reading",
+      "Vitality"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Basilisk Oil"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Dream Mist",
+      "Essence of Ether",
+      "Silkroot"
+    ]
+  }
+]

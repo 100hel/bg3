@@ -1,0 +1,647 @@
+[
+  {
+    "name": "Absolute's Warboard",
+    "type": "Shields",
+    "url": "https://bg3.wiki/wiki/Absolute%27s_Warboard",
+    "image": "https://bg3.wiki/w/images/thumb/5/58/Absolute%27s_Warboard_Unfaded_Icon.png/50px-Absolute%27s_Warboard_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 2.7,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Heroism",
+        "src": "https://bg3.wiki/wiki/Heroism",
+        "image": "https://bg3.wiki/w/images/thumb/1/19/Heroism_Icon.webp/40px-Heroism_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Absolute's Ward",
+        "src": "https://bg3.wiki/wiki/Absolute%27s_Ward",
+        "type": "passive"
+      }
+    ],
+    "armorClass": "+2",
+    "location": {
+      "act": 1,
+      "name": "Absolute's Warboard",
+      "location": "Dropped as loot by Priestess Gut. 🎁",
+      "area": "Shattered Sanctum"
+    }
+  },
+  {
+    "name": "Gloomstrand Shield",
+    "type": "Shields",
+    "url": "https://bg3.wiki/wiki/Gloomstrand_Shield",
+    "image": "https://bg3.wiki/w/images/thumb/7/79/Safeguard_Shield_Unfaded_Icon.png/50px-Safeguard_Shield_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 2.7,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Stealth +1",
+        "image": "https://bg3.wiki/w/images/thumb/b/b9/Stealth_Icon.png/25px-Stealth_Icon.png",
+        "type": "list"
+      }
+    ],
+    "armorClass": "+2",
+    "location": {
+      "act": 2,
+      "name": "Gloomstrand Shield",
+      "location": "Ruined Battlefield"
+    }
+  },
+  {
+    "name": "Glowing Shield",
+    "type": "Shields",
+    "url": "https://bg3.wiki/wiki/Glowing_Shield",
+    "image": "https://bg3.wiki/w/images/thumb/7/78/Glowing_Shield_Unfaded_Icon.png/50px-Glowing_Shield_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 2.7,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Loving Protection",
+        "src": "https://bg3.wiki/wiki/Loving_Protection",
+        "type": "passive"
+      }
+    ],
+    "armorClass": "+2",
+    "location": {
+      "act": 1,
+      "name": "Glowing Shield",
+      "location": "Found in a locked chest on a ridge behind the Goblin Camp.",
+      "area": "Goblin Camp"
+    }
+  },
+  {
+    "name": "Ironvine Shield",
+    "type": "Shields",
+    "url": "https://bg3.wiki/wiki/Ironvine_Shield",
+    "image": "https://bg3.wiki/w/images/thumb/6/60/Wood_Woad_Shield_Unfaded_Icon.png/50px-Wood_Woad_Shield_Unfaded_Icon.png",
+    "price": 45,
+    "weight": 2.7,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Ironvine",
+        "src": "https://bg3.wiki/wiki/Ironvine",
+        "type": "passive"
+      }
+    ],
+    "armorClass": "+2",
+    "location": {
+      "act": 2,
+      "name": "Ironvine Shield",
+      "location": "Reithwin Tollhouse"
+    }
+  },
+  {
+    "name": "Safeguard Shield",
+    "type": "Shields",
+    "url": "https://bg3.wiki/wiki/Safeguard_Shield",
+    "image": "https://bg3.wiki/w/images/thumb/7/79/Safeguard_Shield_Unfaded_Icon.png/50px-Safeguard_Shield_Unfaded_Icon.png",
+    "price": 55,
+    "weight": 2.7,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Saving Throws +1",
+        "type": "list"
+      }
+    ],
+    "armorClass": "+2",
+    "location": {
+      "act": 1,
+      "name": "Safeguard Shield",
+      "location": "Sold by Dammon. 💰",
+      "area": "Druid Grove"
+    }
+  },
+  {
+    "name": "The Real Sparky Sparkswall",
+    "type": "Shields",
+    "url": "https://bg3.wiki/wiki/The_Real_Sparky_Sparkswall",
+    "image": "https://bg3.wiki/w/images/thumb/5/5b/The_Real_Sparky_Sparkswall_Unfaded_Icon.png/50px-The_Real_Sparky_Sparkswall_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 2.7,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Lightning Aura",
+        "src": "https://bg3.wiki/wiki/Lightning_Aura",
+        "image": "https://bg3.wiki/w/images/thumb/2/2c/Lightning_Aura_Icon.webp/40px-Lightning_Aura_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorClass": "+2",
+    "location": {
+      "act": 1,
+      "name": "The Real Sparky Sparkswall",
+      "location": "Found on a locked and trapped chest.",
+      "area": "Grymforge"
+    }
+  },
+  {
+    "name": "Watcher's Shield",
+    "type": "Shields",
+    "url": "https://bg3.wiki/wiki/Watcher%27s_Shield",
+    "image": "https://bg3.wiki/w/images/thumb/e/ec/Iron-Banded_Shield_PlusOne_Unfaded_Icon.png/50px-Iron-Banded_Shield_PlusOne_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 2.7,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Advantage on Perception Checks",
+        "image": "https://bg3.wiki/w/images/thumb/f/fc/Advantage_Icon.png/35px-Advantage_Icon.png",
+        "type": "list"
+      }
+    ],
+    "armorClass": "+2",
+    "location": {
+      "act": 2,
+      "name": "Watcher's Shield",
+      "location": "House of Healing"
+    }
+  },
+  {
+    "name": "Wood Woad Shield",
+    "type": "Shields",
+    "url": "https://bg3.wiki/wiki/Wood_Woad_Shield",
+    "image": "https://bg3.wiki/w/images/thumb/6/60/Wood_Woad_Shield_Unfaded_Icon.png/50px-Wood_Woad_Shield_Unfaded_Icon.png",
+    "price": 115,
+    "weight": 2.7,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Woad's Ensnaring Strike",
+        "src": "https://bg3.wiki/wiki/Woad%27s_Ensnaring_Strike",
+        "image": "https://bg3.wiki/w/images/thumb/5/50/Ensnaring_Strike_Melee_Icon.webp/40px-Ensnaring_Strike_Melee_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorClass": "+2",
+    "location": {
+      "act": 1,
+      "name": "Wood Woad Shield",
+      "location": "Dropped as loot by Wood Woads. 🎁",
+      "area": "Sunlit Wetlands"
+    }
+  },
+  {
+    "name": "Absolute's Protector",
+    "type": "Shields",
+    "url": "https://bg3.wiki/wiki/Absolute%27s_Protector",
+    "image": "https://bg3.wiki/w/images/thumb/7/79/Safeguard_Shield_Unfaded_Icon.png/50px-Safeguard_Shield_Unfaded_Icon.png",
+    "price": 300,
+    "weight": 2.7,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Shield Blow",
+        "src": "https://bg3.wiki/wiki/Shield_Blow",
+        "image": "https://bg3.wiki/w/images/thumb/4/42/Shield_Bash_Icon.webp/40px-Shield_Bash_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Fire Shield: Chill",
+        "src": "https://bg3.wiki/wiki/Fire_Shield:_Chill",
+        "image": "https://bg3.wiki/w/images/thumb/4/4b/Fire_Shield_Chill_Icon.webp/40px-Fire_Shield_Chill_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Absolute's Aegis",
+        "src": "https://bg3.wiki/wiki/Absolute%27s_Aegis",
+        "type": "passive"
+      }
+    ],
+    "armorClass": "+2",
+    "location": {
+      "act": 2,
+      "name": "Absolute's Protector",
+      "location": "Moonrise Towers"
+    }
+  },
+  {
+    "name": "Adamantine Shield",
+    "type": "Shields",
+    "url": "https://bg3.wiki/wiki/Adamantine_Shield",
+    "image": "https://bg3.wiki/w/images/thumb/f/f1/Adamantine_Shield_Unfaded_Icon.png/50px-Adamantine_Shield_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 2.7,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Attackers can't land critical hits on the wearer.",
+        "type": "list"
+      },
+      {
+        "name": "Shield Blow",
+        "src": "https://bg3.wiki/wiki/Shield_Blow",
+        "image": "https://bg3.wiki/w/images/thumb/4/42/Shield_Bash_Icon.webp/40px-Shield_Bash_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Adamantine Shield",
+        "src": "https://bg3.wiki/wiki/Adamantine_Shield_(passive_feature)",
+        "type": "passive"
+      }
+    ],
+    "armorClass": "+2",
+    "location": {
+      "act": 1,
+      "name": "Adamantine Shield",
+      "location": "Forged in The Adamantine Forge with a Shield Mould and Mithral Ore.",
+      "area": "The Adamantine Forge"
+    }
+  },
+  {
+    "name": "Iron-Banded Shield +1",
+    "type": "Shields",
+    "url": "https://bg3.wiki/wiki/Iron-Banded_Shield_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/e/ec/Iron-Banded_Shield_PlusOne_Unfaded_Icon.png/50px-Iron-Banded_Shield_PlusOne_Unfaded_Icon.png",
+    "price": 300,
+    "weight": 2.7,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "No special properties, beyond the  Armour Class enchantment.",
+        "image": "https://bg3.wiki/w/images/thumb/a/ae/Armour_Class_Icon.png/25px-Armour_Class_Icon.png",
+        "type": "list"
+      }
+    ],
+    "armorClass": "+3"
+  },
+  {
+    "name": "Iron-Banded Shield +1",
+    "type": "Shields",
+    "url": "https://bg3.wiki/wiki/Iron-Banded_Shield_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/8/84/Abdel%27s_Trusted_Shield_Unfaded_Icon.png/50px-Abdel%27s_Trusted_Shield_Unfaded_Icon.png",
+    "price": 300,
+    "weight": 2.7,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "No special properties, beyond the  Armour Class enchantment.",
+        "image": "https://bg3.wiki/w/images/thumb/a/ae/Armour_Class_Icon.png/25px-Armour_Class_Icon.png",
+        "type": "list"
+      }
+    ],
+    "armorClass": "+3"
+  },
+  {
+    "name": "Justiciar's Greatshield",
+    "type": "Shields",
+    "url": "https://bg3.wiki/wiki/Justiciar%27s_Greatshield",
+    "image": "https://bg3.wiki/w/images/thumb/e/ec/Iron-Banded_Shield_PlusOne_Unfaded_Icon.png/50px-Iron-Banded_Shield_PlusOne_Unfaded_Icon.png",
+    "price": 300,
+    "weight": 2.7,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Advantage on Perception   Ability checks.",
+        "image": "https://bg3.wiki/w/images/thumb/f/fc/Advantage_Icon.png/35px-Advantage_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Darkness Cloak",
+        "src": "https://bg3.wiki/wiki/Darkness_Cloak",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Darkness_Cloak_Icon.webp/40px-Darkness_Cloak_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Shield Blow",
+        "src": "https://bg3.wiki/wiki/Shield_Blow",
+        "image": "https://bg3.wiki/w/images/thumb/4/42/Shield_Bash_Icon.webp/40px-Shield_Bash_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorClass": "+2",
+    "location": {
+      "act": 2,
+      "name": "Justiciar's Greatshield",
+      "location": "Gauntlet of Shar"
+    }
+  },
+  {
+    "name": "Ketheric's Shield",
+    "type": "Shields",
+    "url": "https://bg3.wiki/wiki/Ketheric%27s_Shield",
+    "image": "https://bg3.wiki/w/images/thumb/d/d0/Ketheric%27s_Shield_Unfaded_Icon.png/50px-Ketheric%27s_Shield_Unfaded_Icon.png",
+    "price": 300,
+    "weight": 2.7,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Advantage on Dexterity Saving Throws",
+        "image": "https://bg3.wiki/w/images/thumb/f/fc/Advantage_Icon.png/35px-Advantage_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Shield Blow",
+        "src": "https://bg3.wiki/wiki/Shield_Blow",
+        "image": "https://bg3.wiki/w/images/thumb/4/42/Shield_Bash_Icon.webp/40px-Shield_Bash_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Arcane Enchantment",
+        "src": "https://bg3.wiki/wiki/Arcane_Enchantment_(%2B1)",
+        "type": "passive"
+      }
+    ],
+    "armorClass": "+2",
+    "location": {
+      "act": 2,
+      "name": "Ketheric's Shield",
+      "location": "Moonrise Tower"
+    }
+  },
+  {
+    "name": "Sentinel Shield",
+    "type": "Shields",
+    "url": "https://bg3.wiki/wiki/Sentinel_Shield",
+    "image": "https://bg3.wiki/w/images/thumb/8/84/Abdel%27s_Trusted_Shield_Unfaded_Icon.png/50px-Abdel%27s_Trusted_Shield_Unfaded_Icon.png",
+    "price": 580,
+    "weight": 2.7,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Shield Blow",
+        "src": "https://bg3.wiki/wiki/Shield_Blow",
+        "image": "https://bg3.wiki/w/images/thumb/4/42/Shield_Bash_Icon.webp/40px-Shield_Bash_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Heightened Awareness",
+        "src": "https://bg3.wiki/wiki/Heightened_Awareness",
+        "type": "passive"
+      }
+    ],
+    "armorClass": "+2",
+    "location": {
+      "act": 2,
+      "name": "Sentinel Shield",
+      "location": "Moonrise Tower"
+    }
+  },
+  {
+    "name": "Shield +1",
+    "type": "Shields",
+    "url": "https://bg3.wiki/wiki/Shield_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/7/79/Safeguard_Shield_Unfaded_Icon.png/50px-Safeguard_Shield_Unfaded_Icon.png",
+    "price": 300,
+    "weight": 2.7,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "No special properties, beyond the  Armour Class enchantment.",
+        "image": "https://bg3.wiki/w/images/thumb/a/ae/Armour_Class_Icon.png/25px-Armour_Class_Icon.png",
+        "type": "list"
+      }
+    ],
+    "armorClass": "+3"
+  },
+  {
+    "name": "Shield of Scorching Reprisal",
+    "type": "Shields",
+    "url": "https://bg3.wiki/wiki/Shield_of_Scorching_Reprisal",
+    "image": "https://bg3.wiki/w/images/thumb/9/9b/Metal_Shield_Flaming_Fist_Unfaded_Icon.png/50px-Metal_Shield_Flaming_Fist_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 2.7,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Grants Resistance to Fire damage.",
+        "image": "https://bg3.wiki/w/images/thumb/8/84/Fire_Damage_Icon.png/25px-Fire_Damage_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Shield Blow",
+        "src": "https://bg3.wiki/wiki/Shield_Blow",
+        "image": "https://bg3.wiki/w/images/thumb/4/42/Shield_Bash_Icon.webp/40px-Shield_Bash_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Blazing Retaliation",
+        "src": "https://bg3.wiki/wiki/Blazing_Retaliation",
+        "image": "https://bg3.wiki/w/images/thumb/d/dc/Explosive_Retribution_Icon.webp/40px-Explosive_Retribution_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorClass": "+2",
+    "location": {
+      "act": 2,
+      "name": "Shield of Scorching Reprisal",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Shield of Shielding",
+    "type": "Shields",
+    "url": "https://bg3.wiki/wiki/Shield_of_Shielding",
+    "image": "https://bg3.wiki/w/images/thumb/3/33/Shield_of_Shielding_Unfaded_Icon.png/50px-Shield_of_Shielding_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 2.7,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Shield Blow",
+        "src": "https://bg3.wiki/wiki/Shield_Blow",
+        "image": "https://bg3.wiki/w/images/thumb/4/42/Shield_Bash_Icon.webp/40px-Shield_Bash_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Shield",
+        "src": "https://bg3.wiki/wiki/Shield_(spell)",
+        "image": "https://bg3.wiki/w/images/thumb/c/cf/Shield_spell_Icon.webp/40px-Shield_spell_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorClass": "+2",
+    "location": {
+      "act": 3,
+      "name": "Shield of Shielding",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Studded Shield +1",
+    "type": "Shields",
+    "url": "https://bg3.wiki/wiki/Studded_Shield_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/a/aa/Item_WPN_HUM_Shield_C_1_Unfaded_Icon.png/50px-Item_WPN_HUM_Shield_C_1_Unfaded_Icon.png",
+    "price": 300,
+    "weight": 2.7,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "No special properties, beyond the  Armour Class enhancement.",
+        "image": "https://bg3.wiki/w/images/thumb/a/ae/Armour_Class_Icon.png/25px-Armour_Class_Icon.png",
+        "type": "list"
+      }
+    ],
+    "armorClass": "+3"
+  },
+  {
+    "name": "Abdel's Trusted Shield",
+    "type": "Shields",
+    "url": "https://bg3.wiki/wiki/Abdel%27s_Trusted_Shield",
+    "image": "https://bg3.wiki/w/images/thumb/8/84/Abdel%27s_Trusted_Shield_Unfaded_Icon.png/50px-Abdel%27s_Trusted_Shield_Unfaded_Icon.png",
+    "price": 570,
+    "weight": 2.7,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Shield Blow",
+        "src": "https://bg3.wiki/wiki/Shield_Blow",
+        "image": "https://bg3.wiki/w/images/thumb/4/42/Shield_Bash_Icon.webp/40px-Shield_Bash_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Protection from Missiles",
+        "src": "https://bg3.wiki/wiki/Protection_from_Missiles",
+        "image": "https://bg3.wiki/w/images/thumb/5/5d/Protection_from_Missiles_Icon.webp/40px-Protection_from_Missiles_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorClass": "+2",
+    "location": {
+      "act": 3,
+      "name": "Abdel's Trusted Shield",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Shield of Devotion",
+    "type": "Shields",
+    "url": "https://bg3.wiki/wiki/Shield_of_Devotion",
+    "image": "https://bg3.wiki/w/images/thumb/8/8d/Shield_of_Devotion_Unfaded_Icon.png/50px-Shield_of_Devotion_Unfaded_Icon.png",
+    "price": 570,
+    "weight": 2.7,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Shield Blow",
+        "src": "https://bg3.wiki/wiki/Shield_Blow",
+        "image": "https://bg3.wiki/w/images/thumb/4/42/Shield_Bash_Icon.webp/40px-Shield_Bash_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Shield of Devotion: Aid",
+        "src": "https://bg3.wiki/wiki/Shield_of_Devotion:_Aid",
+        "image": "https://bg3.wiki/w/images/thumb/5/50/Aid_Icon.webp/40px-Aid_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Additional Spell Slot",
+        "src": "https://bg3.wiki/wiki/Additional_Spell_Slot",
+        "type": "passive"
+      }
+    ],
+    "armorClass": "+2",
+    "location": {
+      "act": 2,
+      "name": "Shield of Devotion",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Shield of the Undevout",
+    "type": "Shields",
+    "url": "https://bg3.wiki/wiki/Shield_of_the_Undevout",
+    "image": "https://bg3.wiki/w/images/thumb/4/4d/Shield_of_the_Undevout_Unfaded_Icon.png/50px-Shield_of_the_Undevout_Unfaded_Icon.png",
+    "price": 570,
+    "weight": 2.7,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Shield Blow",
+        "src": "https://bg3.wiki/wiki/Shield_Blow",
+        "image": "https://bg3.wiki/w/images/thumb/4/42/Shield_Bash_Icon.webp/40px-Shield_Bash_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Dreadful Hewer",
+        "src": "https://bg3.wiki/wiki/Dreadful_Hewer",
+        "type": "passive"
+      },
+      {
+        "name": "Additional Spell Slot",
+        "src": "https://bg3.wiki/wiki/Additional_Spell_Slot",
+        "type": "passive"
+      }
+    ],
+    "armorClass": "+2",
+    "location": {
+      "act": 3,
+      "name": "Shield of the Undevout",
+      "location": "Murder Tribunal"
+    }
+  },
+  {
+    "name": "Swires' Sledboard",
+    "type": "Shields",
+    "url": "https://bg3.wiki/wiki/Swires%27_Sledboard",
+    "image": "https://bg3.wiki/w/images/thumb/2/25/Swires_sledboard_Unfaded_Icon.png/50px-Swires_sledboard_Unfaded_Icon.png",
+    "price": 360,
+    "weight": 2.7,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Shield Blow",
+        "src": "https://bg3.wiki/wiki/Shield_Blow",
+        "image": "https://bg3.wiki/w/images/thumb/4/42/Shield_Bash_Icon.webp/40px-Shield_Bash_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Shield Conduit",
+        "src": "https://bg3.wiki/wiki/Shield_Conduit",
+        "type": "passive"
+      }
+    ],
+    "armorClass": "+2",
+    "location": {
+      "act": 3,
+      "name": "Swires' Sledboard",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Viconia's Walking Fortress",
+    "type": "Shields",
+    "url": "https://bg3.wiki/wiki/Viconia%27s_Walking_Fortress",
+    "image": "https://bg3.wiki/w/images/thumb/1/19/Viconia%27s_Walking_Fortress_Unfaded_Icon.png/50px-Viconia%27s_Walking_Fortress_Unfaded_Icon.png",
+    "price": 760,
+    "weight": 2.7,
+    "rarity": "legendary",
+    "effects": [
+      {
+        "name": "Bulwark Rebuke",
+        "src": "https://bg3.wiki/wiki/Bulwark_Rebuke",
+        "image": "https://bg3.wiki/w/images/thumb/4/42/Shield_Bash_Icon.webp/40px-Shield_Bash_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Reflective Shell",
+        "src": "https://bg3.wiki/wiki/Reflective_Shell",
+        "image": "https://bg3.wiki/w/images/thumb/9/94/Reflective_Shell_Icon.webp/40px-Reflective_Shell_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Warding Bond",
+        "src": "https://bg3.wiki/wiki/Warding_Bond",
+        "image": "https://bg3.wiki/w/images/thumb/e/ea/Warding_Bond_Icon.webp/40px-Warding_Bond_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Spellguard",
+        "src": "https://bg3.wiki/wiki/Spellguard",
+        "type": "passive"
+      }
+    ],
+    "armorClass": "+3",
+    "location": {
+      "act": 3,
+      "name": "Viconia's Walking Fortress",
+      "location": "Lower City"
+    }
+  }
+]

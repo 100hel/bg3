@@ -1,0 +1,51 @@
+[
+  {
+    "tier": "S+",
+    "items": [
+      "Battle Mage's Power",
+      "Vigilance"
+    ]
+  },
+  {
+    "tier": "S",
+    "items": [
+      "Bloodlust",
+      "Hill Giant Strength",
+      "Cloud Giant Strength"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Supreme Arcane Cultivation",
+      "Colossus",
+      "Heroism",
+      "Viciousness"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Superior Arcane Cultivation",
+      "Guileful Movement",
+      "Peerless Focus",
+      "Resistance"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Arcane Cultivation",
+      "Greater Arcane Cultivation",
+      "Barkskin",
+      "Darkvision",
+      "See Invisibility"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Tadpole"
+    ]
+  }
+]

@@ -1,0 +1,64 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "Boots of Aid and Comfort",
+      "Boots of Speed",
+      "Boots of Stormy Clamour",
+      "Disintegrating Night Walkers",
+      "Vital Conduit Boots",
+      "Evasive Shoes",
+      "Boots of Uninhibited Kushigo",
+      "Helldusk Boots"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Boots of Striding",
+      "Linebreaker Boots",
+      "The Watersparkers",
+      "Bonespike Boots",
+      "Boots of Psionic Movement"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Boots of Elemental Momentum",
+      "Hoarfrost Boots",
+      "Springstep Boots",
+      "The Speedy Lightfeet",
+      "Boots of Brilliance",
+      "Boots of Persistence",
+      "Boots of Very Fast Blinking",
+      "Spaceshunt Boots"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Cinder Shoes",
+      "Mystra's Grace",
+      "Spiderstep Boots",
+      "Swiresy Shoes",
+      "Varsh Ko'kuu's Boots",
+      "Boots of Apparent Death",
+      "Boots of Arcane Bolstering",
+      "Tyrannical Jackboots"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Leather Boots",
+      "Metallic Boots",
+      "Boots of Genial Striding",
+      "Acrobat Shoes",
+      "Dark Justiciar Boots",
+      "Blackguard's Greaves",
+      "Slinging Shoes",
+      "Unwanted Masterwork Greaves"
+    ]
+  }
+]

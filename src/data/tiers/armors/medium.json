@@ -1,0 +1,60 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "Githyanki Half Plate",
+      "Breastplate +1",
+      "Luminous Armour",
+      "Adamantine Scale Mail",
+      "Yuan-Ti Scale Mail",
+      "Dark Justiciar Half-Plate (Rare)",
+      "Elven Chain",
+      "Armour of Agility",
+      "Flame Enamelled Armour"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Scale Mail",
+      "Half Plate Armour +1",
+      "Hide Armour +2",
+      "Scale Mail +2",
+      "Dark Justiciar Half-Plate (Very Rare)"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Chain Shirt +1",
+      "Chain Shirt +2",
+      "Sharpened Snare Cuirass",
+      "Half Plate Armour +2",
+      "Unwanted Masterwork Scalemail"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Chain Shirt",
+      "Dark Justiciar Mail",
+      "Hedge Wanderer Armour",
+      "Scale Mail +1",
+      "The Jolty Vest",
+      "Barkskin Armour",
+      "Psionic Ward Armour"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Damaged Scale Mail",
+      "Breastplate",
+      "Half Plate Armour",
+      "Hide Armour +1",
+      "Slippery Chain Shirt",
+      "The Oak Father's Embrace",
+      "Breastplate +2"
+    ]
+  }
+]

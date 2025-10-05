@@ -1,0 +1,46 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "Spidersilk Armour",
+      "Studded Leather Armour +2",
+      "Armour of Moonbasking",
+      "Armour of the Sporekeeper",
+      "Bhaalist Armour",
+      "Elegant Studded Leather"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Studded Leather Armour",
+      "Drow Studded Leather Armour",
+      "Armour of Landfall"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Padded Armour +1",
+      "Padded Armour +2",
+      "Shadeclinger Armour"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Padded Armour",
+      "Leather Armour +1",
+      "Leather Armour +2",
+      "Penumbral Armour"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Blazer of Benevolence",
+      "Studded Leather Armour +1",
+      "Scarlet Leather Armour"
+    ]
+  }
+]

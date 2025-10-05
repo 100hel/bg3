@@ -1,0 +1,56 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "Blooded Greataxe",
+      "Everburn Blade",
+      "Githyanki Greatsword",
+      "Soulbreaker Greatsword",
+      "Sword of Justice",
+      "Balduran's Giantslayer",
+      "Hellfire Greataxe"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Hamarhraft",
+      "Jorgoral's Greatsword",
+      "Sussur Greatsword",
+      "Svartlebee's Woundseeker",
+      "Punch-Drunk Bastard",
+      "Silver Sword of the Astral Plane",
+      "Sword of Chaos"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Exterminator's Axe",
+      "Corpsegrinder"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Doom Hammer",
+      "Argument Solver",
+      "Rat Bat",
+      "Sethan"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Greataxe +1",
+      "Greatclub +1",
+      "Greatsword +1",
+      "Maul +1",
+      "Very Heavy Greataxe",
+      "Defender Greataxe",
+      "Greataxe +2",
+      "Foebreaker",
+      "The Undead Bane"
+    ]
+  }
+]

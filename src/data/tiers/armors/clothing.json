@@ -1,0 +1,55 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "The Graceful Cloth",
+      "The Protecty Sparkswall",
+      "Potent Robe",
+      "Bonespike Garb",
+      "Robe of the Weave",
+      "Vest of Soul Rejuvenation"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Infernal Robe",
+      "Enraging Heart Garb",
+      "Moon Devotion Robe",
+      "Garb of the Land and Sky"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Bloodguzzler Garb",
+      "Bided Time",
+      "Icebite Robe",
+      "The Mighty Cloth",
+      "Robe of Exquisite Focus",
+      "Mutilated Carapace",
+      "Robe of Supreme Defences",
+      "Wavemother's Robe"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Armour of Uninhibited Kushigo",
+      "Obsidian Laced Robe",
+      "Cloth of Authority",
+      "Drunken Cloth",
+      "Shelter of Athkatla"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Poisoner's Robe",
+      "Robe of Summer",
+      "Cloth Armour",
+      "Veil of the Morning",
+      "Viconia's Priestess Robe"
+    ]
+  }
+]

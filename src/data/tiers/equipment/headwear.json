@@ -1,0 +1,83 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "Cap of Curing",
+      "Diadem of Arcane Synergy",
+      "Grymskull Helm",
+      "Haste Helm",
+      "Holy Lance Helm",
+      "The Shadespell Circlet",
+      "Circlet of Hunting",
+      "Fistbreaker Helm",
+      "Hat of Fire Acuity",
+      "Helmet of Arcane Acuity",
+      "Helm of Balduran",
+      "Hood of the Weave",
+      "Mask of Soul Perception"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Cap of Wrath",
+      "Dark Justiciar Helm",
+      "Helmet of Autonomy",
+      "Mask of the Shapeshifter",
+      "Wapira's Crown",
+      "Warped Headband of Intellect",
+      "Covert Cowl",
+      "Dark Justiciar Helmet",
+      "Hat of Storm Scion's Power",
+      "Assassin of Bhaal Cowl",
+      "Birthright",
+      "Helldusk Helmet",
+      "Helmet of Grit"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Circlet of Blasting",
+      "Circlet of Psionic Revenge",
+      "Devilfoil Mask",
+      "Shadow of Menzoberranzan",
+      "Circle of Bones",
+      "Flawed Helldusk Helmet",
+      "Marksmanship Hat",
+      "Bonespike Helmet",
+      "Hat of the Sharp Caster",
+      "Horns of the Berserker",
+      "Pyroquickness Hat"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Helmet",
+      "Key of the Ancients",
+      "The Lifebringer",
+      "Whispering Mask",
+      "Browbeaten Circlet",
+      "Coldbrim Hat",
+      "Gibus of the Worshipful Servant",
+      "Sarevok's Horned Helmet",
+      "Shapeshifter Hat",
+      "Steelwatcher Helmet",
+      "The Pointy Hat"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Hat",
+      "Leather Helmet",
+      "Dark Justiciar Mask",
+      "Helmet of Smiting",
+      "Circlet of Mental Anguish",
+      "Hat of Uninhibited Kushigo",
+      "Jannath's Hat",
+      "Scabby Pugilist Circlet"
+    ]
+  }
+]

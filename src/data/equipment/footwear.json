@@ -1,0 +1,896 @@
+[
+  {
+    "name": "Boots of Aid and Comfort",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Boots_of_Aid_and_Comfort",
+    "image": "https://bg3.wiki/w/images/thumb/3/30/Boots_of_Aid_and_Comfort_Unfaded_Icon.png/50px-Boots_of_Aid_and_Comfort_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.55,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "The Comeback",
+        "src": "https://bg3.wiki/wiki/The_Comeback",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Boots of Aid and Comfort",
+      "location": "Sold by Grat the Trader. 💰",
+      "area": "Goblin Camp"
+    }
+  },
+  {
+    "name": "Boots of Stormy Clamour",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Boots_of_Stormy_Clamour",
+    "image": "https://bg3.wiki/w/images/thumb/f/fe/Boots_of_Stormy_Clamour_Unfaded_Icon.png/50px-Boots_of_Stormy_Clamour_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.55,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Arcane Echomalefaction",
+        "src": "https://bg3.wiki/wiki/Arcane_Echomalefaction",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Boots of Stormy Clamour",
+      "location": "Sold by Omeluum. 💰",
+      "area": "Myconid Colony"
+    }
+  },
+  {
+    "name": "Boots of Very Fast Blinking",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Boots_of_Very_Fast_Blinking",
+    "image": "https://bg3.wiki/w/images/thumb/e/e4/Shoes_Bard_Unfaded_Icon.png/50px-Shoes_Bard_Unfaded_Icon.png",
+    "price": 1,
+    "weight": 0.55,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Disrobing Blinkstep",
+        "src": "https://bg3.wiki/wiki/Disrobing_Blinkstep",
+        "image": "https://bg3.wiki/w/images/thumb/1/1f/Misty_Step_Icon.webp/40px-Misty_Step_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Boots of Very Fast Blinking",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Cinder Shoes",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Cinder_Shoes",
+    "image": "https://bg3.wiki/w/images/thumb/4/4a/Boots_Leather_1_Unfaded_Icon.png/50px-Boots_Leather_1_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.55,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Cinders",
+        "src": "https://bg3.wiki/wiki/Cinders",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Cinder Shoes",
+      "location": "Sold by Blurg. 💰",
+      "area": "Myconid Colony"
+    }
+  },
+  {
+    "name": "Hoarfrost Boots",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Hoarfrost_Boots",
+    "image": "https://bg3.wiki/w/images/thumb/7/7c/Hoarfrost_Boots_Unfaded_Icon.png/50px-Hoarfrost_Boots_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.55,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Hoarfrost Balance",
+        "src": "https://bg3.wiki/wiki/Hoarfrost_Balance",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Hoarfrost Boots",
+      "location": "Found inside a cabinet in Inquisitor's Chamber.",
+      "area": "Crèche Y'llek"
+    }
+  },
+  {
+    "name": "Mystra's Grace",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Mystra%27s_Grace",
+    "image": "https://bg3.wiki/w/images/thumb/4/4a/Boots_Leather_1_Unfaded_Icon.png/50px-Boots_Leather_1_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.55,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Feather Fall",
+        "src": "https://bg3.wiki/wiki/Feather_Fall",
+        "image": "https://bg3.wiki/w/images/thumb/0/00/Feather_Fall_Icon.webp/40px-Feather_Fall_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Mystra's Grace",
+      "location": "Found in the Chest of the Mundane on the northern balcony.",
+      "area": "Arcane Tower"
+    }
+  },
+  {
+    "name": "Spiderstep Boots",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Spiderstep_Boots",
+    "image": "https://bg3.wiki/w/images/thumb/b/b5/Spiderstep_Boots_Unfaded_Icon.png/50px-Spiderstep_Boots_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.55,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Spider Step",
+        "src": "https://bg3.wiki/wiki/Spider_Step",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Spiderstep Boots",
+      "location": "Found in a heavy chest.",
+      "area": "Whispering Depths"
+    }
+  },
+  {
+    "name": "Tyrannical Jackboots",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Tyrannical_Jackboots",
+    "image": "https://bg3.wiki/w/images/thumb/1/11/Tyrannical_Jackboots_Unfaded_Icon.png/50px-Tyrannical_Jackboots_Unfaded_Icon.png",
+    "price": 100,
+    "weight": 0.55,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Scintillating",
+        "src": "https://bg3.wiki/wiki/Scintillating",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Tyrannical Jackboots",
+      "location": "Wyrm's Rock"
+    }
+  },
+  {
+    "name": "Varsh Ko'kuu's Boots",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Varsh_Ko%27kuu%27s_Boots",
+    "image": "https://bg3.wiki/w/images/thumb/f/f8/Shoes_A_Unfaded_Icon.png/50px-Shoes_A_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.55,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Caretaker's Care",
+        "src": "https://bg3.wiki/wiki/Caretaker%27s_Care",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Varsh Ko'kuu's Boots",
+      "location": "Dropped as loot or given to you by Varsh Ko'kuu. 🎁",
+      "area": "Crèche Y'llek"
+    }
+  },
+  {
+    "name": "Acrobat Shoes",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Acrobat_Shoes",
+    "image": "https://bg3.wiki/w/images/thumb/5/56/Acrobat_Shoes_Unfaded_Icon.png/50px-Acrobat_Shoes_Unfaded_Icon.png",
+    "price": 35,
+    "weight": 0.55,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Acrobatics +1",
+        "image": "https://bg3.wiki/w/images/thumb/5/57/Acrobatics_Icon.png/25px-Acrobatics_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Advantage on Dexterity  Saving throws.",
+        "image": "https://bg3.wiki/w/images/thumb/f/fc/Advantage_Icon.png/35px-Advantage_Icon.png",
+        "type": "list"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Acrobat Shoes",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Boots of Apparent Death",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Boots_of_Apparent_Death",
+    "image": "https://bg3.wiki/w/images/thumb/f/f8/Shoes_A_Unfaded_Icon.png/50px-Shoes_A_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.55,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Feign Death",
+        "src": "https://bg3.wiki/wiki/Feign_Death",
+        "image": "https://bg3.wiki/w/images/thumb/f/fe/Feign_Death_Icon.webp/40px-Feign_Death_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Boots of Apparent Death",
+      "location": "Shadow-Cursed Lands"
+    }
+  },
+  {
+    "name": "Boots of Arcane Bolstering",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Boots_of_Arcane_Bolstering",
+    "image": "https://bg3.wiki/w/images/thumb/5/5e/Boots_of_Arcane_Bolstering_Unfaded_Icon.png/50px-Boots_of_Arcane_Bolstering_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.55,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Rapid Caster",
+        "src": "https://bg3.wiki/wiki/Rapid_Caster",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Boots of Arcane Bolstering",
+      "location": "Moonrise Towers"
+    }
+  },
+  {
+    "name": "Boots of Brilliance",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Boots_of_Brilliance",
+    "image": "https://bg3.wiki/w/images/thumb/8/89/Boots_of_Brilliance_Unfaded_Icon.png/50px-Boots_of_Brilliance_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.55,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Restore Bardic Inspiration",
+        "src": "https://bg3.wiki/wiki/Restore_Bardic_Inspiration",
+        "image": "https://bg3.wiki/w/images/thumb/f/f8/Restore_Bardic_Inspiration_Icon.webp/40px-Restore_Bardic_Inspiration_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Boots of Brilliance",
+      "location": "Gauntlet of Shar"
+    }
+  },
+  {
+    "name": "Boots of Genial Striding",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Boots_of_Genial_Striding",
+    "image": "https://bg3.wiki/w/images/thumb/f/f3/Boots_of_Genial_Striding_Unfaded_Icon.png/50px-Boots_of_Genial_Striding_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.55,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Genial Strider",
+        "src": "https://bg3.wiki/wiki/Genial_Strider",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Boots of Genial Striding",
+      "location": "Sold by Blurg. 💰",
+      "area": "Myconid Colony"
+    }
+  },
+  {
+    "name": "Boots of Speed",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Boots_of_Speed",
+    "image": "https://bg3.wiki/w/images/thumb/3/33/Boots_of_Speed_Unfaded_Icon.png/50px-Boots_of_Speed_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.55,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Click Heels",
+        "src": "https://bg3.wiki/wiki/Click_Heels",
+        "image": "https://bg3.wiki/w/images/thumb/8/8e/Dash_bonus_action_Icon.webp/40px-Dash_bonus_action_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Boots of Speed",
+      "location": "Cure the duergar poison affecting Thulla, she will give you the boots as a reward.",
+      "area": "Myconid Colony"
+    }
+  },
+  {
+    "name": "Boots of Uninhibited Kushigo",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Boots_of_Uninhibited_Kushigo",
+    "image": "https://bg3.wiki/w/images/thumb/1/1e/Boots_of_Uninhibited_Kushigo_Unfaded_Icon.png/50px-Boots_of_Uninhibited_Kushigo_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.55,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Experienced And Deadly",
+        "src": "https://bg3.wiki/wiki/Experienced_And_Deadly",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Boots of Uninhibited Kushigo",
+      "location": "Astral Plane"
+    }
+  },
+  {
+    "name": "Evasive Shoes",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Evasive_Shoes",
+    "image": "https://bg3.wiki/w/images/thumb/b/be/Shoes_G_Magic_Unfaded_Icon.png/50px-Shoes_G_Magic_Unfaded_Icon.png",
+    "price": 95,
+    "weight": 0.55,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Acrobatics +1",
+        "image": "https://bg3.wiki/w/images/thumb/5/57/Acrobatics_Icon.png/25px-Acrobatics_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Armour Class +1",
+        "image": "https://bg3.wiki/w/images/thumb/a/ae/Armour_Class_Icon.png/25px-Armour_Class_Icon.png",
+        "type": "list"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Evasive Shoes",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Linebreaker Boots",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Linebreaker_Boots",
+    "image": "https://bg3.wiki/w/images/thumb/f/f2/Linebreaker_Boots_Unfaded_Icon.png/50px-Linebreaker_Boots_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.55,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Adrenaline Rush",
+        "src": "https://bg3.wiki/wiki/Adrenaline_Rush",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Linebreaker Boots",
+      "location": "Dropped as loot by Beastmaster Zurk. 🎁",
+      "area": "Shattered Sanctum"
+    }
+  },
+  {
+    "name": "Slinging Shoes",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Slinging_Shoes",
+    "image": "https://bg3.wiki/w/images/thumb/3/34/Slinging_Shoes_Unfaded_Icon.png/50px-Slinging_Shoes_Unfaded_Icon.png",
+    "price": 35,
+    "weight": 0.55,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Dexterity  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Shoe Slinger",
+        "src": "https://bg3.wiki/wiki/Shoe_Slinger",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Slinging Shoes",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Spaceshunt Boots",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Spaceshunt_Boots",
+    "image": "https://bg3.wiki/w/images/thumb/4/42/Spaceshunt_Boots_Unfaded_Icon.png/50px-Spaceshunt_Boots_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.55,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Dimension Door",
+        "src": "https://bg3.wiki/wiki/Dimension_Door",
+        "image": "https://bg3.wiki/w/images/thumb/d/da/Dimension_Door_Icon.webp/40px-Dimension_Door_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Spaceshunt Boots",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Springstep Boots",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Springstep_Boots",
+    "image": "https://bg3.wiki/w/images/thumb/a/a6/Springstep_Boots_Unfaded_Icon.png/50px-Springstep_Boots_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.55,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Swift Strides",
+        "src": "https://bg3.wiki/wiki/Swift_Strides",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Springstep Boots",
+      "location": "Found in Dror Ragzlin's treasure pile.",
+      "area": "Shattered Sanctum"
+    }
+  },
+  {
+    "name": "Swiresy Shoes",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Swiresy_Shoes",
+    "image": "https://bg3.wiki/w/images/thumb/a/a9/Shoes_D_Unfaded_Icon.png/50px-Shoes_D_Unfaded_Icon.png",
+    "price": 35,
+    "weight": 0.55,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Acrobatics +1",
+        "image": "https://bg3.wiki/w/images/thumb/5/57/Acrobatics_Icon.png/25px-Acrobatics_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Refined Vaulting",
+        "src": "https://bg3.wiki/wiki/Refined_Vaulting",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Swiresy Shoes",
+      "location": "Sold by Grat the Trader. 💰",
+      "area": "Goblin Camp"
+    }
+  },
+  {
+    "name": "The Watersparkers",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/The_Watersparkers",
+    "image": "https://bg3.wiki/w/images/thumb/1/10/The_Watersparkers_Unfaded_Icon.png/50px-The_Watersparkers_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.55,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Electrify Water",
+        "src": "https://bg3.wiki/wiki/Electrify_Water",
+        "type": "passive"
+      },
+      {
+        "name": "Watersparks",
+        "src": "https://bg3.wiki/wiki/Watersparks",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "The Watersparkers",
+      "location": "Found in a chest near Minthara.",
+      "area": "Shattered Sanctum"
+    }
+  },
+  {
+    "name": "Bonespike Boots",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Bonespike_Boots",
+    "image": "https://bg3.wiki/w/images/thumb/0/0b/Bonespike_Boots_Unfaded_Icon.png/50px-Bonespike_Boots_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.55,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Brutal Leap",
+        "src": "https://bg3.wiki/wiki/Brutal_Leap",
+        "image": "https://bg3.wiki/w/images/thumb/6/6a/Brutal_Leap_Icon.webp/40px-Brutal_Leap_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Evasive Instinct",
+        "src": "https://bg3.wiki/wiki/Evasive_Instinct",
+        "type": "passive"
+      },
+      {
+        "name": "Refined Vaulting",
+        "src": "https://bg3.wiki/wiki/Refined_Vaulting",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Bonespike Boots",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Helldusk Boots",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Helldusk_Boots",
+    "image": "https://bg3.wiki/w/images/thumb/4/49/Helldusk_Boots_Unfaded_Icon.png/50px-Helldusk_Boots_Unfaded_Icon.png",
+    "price": 450,
+    "weight": 2,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Hellcrawler",
+        "src": "https://bg3.wiki/wiki/Hellcrawler",
+        "image": "https://bg3.wiki/w/images/thumb/b/b0/Hellcrawler_Icon.webp/40px-Hellcrawler_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Steadfast",
+        "src": "https://bg3.wiki/wiki/Steadfast",
+        "type": "passive"
+      },
+      {
+        "name": "Infernal Evasion",
+        "src": "https://bg3.wiki/wiki/Infernal_Evasion",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Helldusk Boots",
+      "location": "Wyrm's Crossing"
+    }
+  },
+  {
+    "name": "Disintegrating Night Walkers",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Disintegrating_Night_Walkers",
+    "image": "https://bg3.wiki/w/images/thumb/4/42/Disintegrating_Nightwalkers_Unfaded_Icon.png/50px-Disintegrating_Nightwalkers_Unfaded_Icon.png",
+    "price": 360,
+    "weight": 0.55,
+    "rarity": "story",
+    "effects": [
+      {
+        "name": "Misty Step",
+        "src": "https://bg3.wiki/wiki/Misty_Step",
+        "image": "https://bg3.wiki/w/images/thumb/1/1f/Misty_Step_Icon.webp/40px-Misty_Step_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Night Walker",
+        "src": "https://bg3.wiki/wiki/Night_Walker",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Disintegrating Night Walkers",
+      "location": "Dropped as loot by Nere. 🎁",
+      "area": "Grymforge"
+    }
+  },
+  {
+    "name": "Boots of Elemental Momentum",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Boots_of_Elemental_Momentum",
+    "image": "https://bg3.wiki/w/images/thumb/f/f8/Boots_of_Elemental_Momentum_Unfaded_Icon.png/50px-Boots_of_Elemental_Momentum_Unfaded_Icon.png",
+    "price": 90,
+    "weight": 2,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Athletics +1",
+        "image": "https://bg3.wiki/w/images/thumb/3/30/Athletics_Icon.png/25px-Athletics_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Elemental Momentum",
+        "src": "https://bg3.wiki/wiki/Elemental_Momentum",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "location": {
+      "act": 1,
+      "name": "Boots of Elemental Momentum",
+      "location": "Sold by Lady Esther. 💰",
+      "area": "Rosymorn Monastery Trail"
+    }
+  },
+  {
+    "name": "Boots of Striding",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Boots_of_Striding",
+    "image": "https://bg3.wiki/w/images/thumb/f/fb/Boots_Metal_F_Unfaded_Icon.png/50px-Boots_Metal_F_Unfaded_Icon.png",
+    "price": 90,
+    "weight": 2,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Athletics +1",
+        "image": "https://bg3.wiki/w/images/thumb/3/30/Athletics_Icon.png/25px-Athletics_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Focused Stride",
+        "src": "https://bg3.wiki/wiki/Focused_Stride",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "location": {
+      "act": 1,
+      "name": "Boots of Striding",
+      "location": "Dropped as loot by Minthara. 🎁",
+      "area": "Shattered Sanctum"
+    }
+  },
+  {
+    "name": "Blackguard's Greaves",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Blackguard%27s_Greaves",
+    "image": "https://bg3.wiki/w/images/thumb/9/9b/Boots_Metal_1_Unfaded_Icon.png/50px-Boots_Metal_1_Unfaded_Icon.png",
+    "price": 640,
+    "weight": 2,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Athletics +1",
+        "image": "https://bg3.wiki/w/images/thumb/3/30/Athletics_Icon.png/25px-Athletics_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Strider Movement",
+        "src": "https://bg3.wiki/wiki/Strider_Movement",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "location": {
+      "act": 3,
+      "name": "Blackguard's Greaves",
+      "location": "Murder Tribunal"
+    }
+  },
+  {
+    "name": "Dark Justiciar Boots",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Dark_Justiciar_Boots",
+    "image": "https://bg3.wiki/w/images/thumb/9/9b/Boots_Metal_1_Unfaded_Icon.png/50px-Boots_Metal_1_Unfaded_Icon.png",
+    "price": 240,
+    "weight": 2,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Dexterity  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Shadow Teleportation",
+        "src": "https://bg3.wiki/wiki/Shadow_Teleportation",
+        "image": "https://bg3.wiki/w/images/thumb/e/e9/Shadow_Step_Icon.webp/40px-Shadow_Step_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "medium",
+    "location": {
+      "act": 2,
+      "name": "Dark Justiciar Boots",
+      "location": "Gauntlet of Shar"
+    }
+  },
+  {
+    "name": "The Speedy Lightfeet",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/The_Speedy_Lightfeet",
+    "image": "https://bg3.wiki/w/images/thumb/1/1a/The_Speedy_Lightfeet_Unfaded_Icon.png/50px-The_Speedy_Lightfeet_Unfaded_Icon.png",
+    "price": 240,
+    "weight": 2,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Athletics +1",
+        "image": "https://bg3.wiki/w/images/thumb/3/30/Athletics_Icon.png/25px-Athletics_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Speedy Sparks",
+        "src": "https://bg3.wiki/wiki/Speedy_Sparks",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "location": {
+      "act": 1,
+      "name": "The Speedy Lightfeet",
+      "location": "Found inside a Heavy Chest in the cellar behind the windmill.",
+      "area": "Blighted Village"
+    }
+  },
+  {
+    "name": "Unwanted Masterwork Greaves",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Unwanted_Masterwork_Greaves",
+    "image": "https://bg3.wiki/w/images/thumb/9/9b/Boots_Metal_1_Unfaded_Icon.png/50px-Boots_Metal_1_Unfaded_Icon.png",
+    "price": 240,
+    "weight": 2,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Athletics +1",
+        "image": "https://bg3.wiki/w/images/thumb/3/30/Athletics_Icon.png/25px-Athletics_Icon.png",
+        "type": "list"
+      }
+    ],
+    "armorType": "medium",
+    "location": {
+      "act": 3,
+      "name": "Unwanted Masterwork Greaves",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Vital Conduit Boots",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Vital_Conduit_Boots",
+    "image": "https://bg3.wiki/w/images/thumb/1/1f/Boots_Metal_Githyanki_Magic_Unfaded_Icon.png/50px-Boots_Metal_Githyanki_Magic_Unfaded_Icon.png",
+    "price": 240,
+    "weight": 2,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Athletics +1",
+        "image": "https://bg3.wiki/w/images/thumb/3/30/Athletics_Icon.png/25px-Athletics_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Vital Conduit",
+        "src": "https://bg3.wiki/wiki/Vital_Conduit",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "location": {
+      "act": 1,
+      "name": "Vital Conduit Boots",
+      "location": "Sold by A'jak'nir Jeera. 💰",
+      "area": "Crèche Y'llek"
+    }
+  },
+  {
+    "name": "Boots of Persistence",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Boots_of_Persistence",
+    "image": "https://bg3.wiki/w/images/thumb/c/c8/Boots_of_Persistence_Unfaded_Icon.png/50px-Boots_of_Persistence_Unfaded_Icon.png",
+    "price": 1300,
+    "weight": 2,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Dexterity  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Legendary Mobility",
+        "src": "https://bg3.wiki/wiki/Legendary_Mobility",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "location": {
+      "act": 3,
+      "name": "Boots of Persistence",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Boots of Psionic Movement",
+    "type": "Footwear",
+    "url": "https://bg3.wiki/wiki/Boots_of_Psionic_Movement",
+    "image": "https://bg3.wiki/w/images/thumb/3/36/Boots_Metal_Githyanki_B_Magic_Unfaded_Icon.png/50px-Boots_Metal_Githyanki_B_Magic_Unfaded_Icon.png",
+    "price": 450,
+    "weight": 2,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Dexterity  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Githborn: Flying Boots",
+        "src": "https://bg3.wiki/wiki/Githborn:_Flying_Boots",
+        "image": "https://bg3.wiki/w/images/thumb/f/f3/Fly_Icon.webp/40px-Fly_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Flying Strike",
+        "src": "https://bg3.wiki/wiki/Flying_Strike",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "location": {
+      "act": 3,
+      "name": "Boots of Psionic Movement",
+      "location": "Knights of the Shield Hideout"
+    }
+  }
+]

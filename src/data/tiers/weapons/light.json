@@ -1,0 +1,69 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "Shortsword +1",
+      "Steelforged Sword",
+      "Knife of the Undermountain King",
+      "Shortsword of First Blood",
+      "Justiciar's Scimitar",
+      "Render of Mind and Body",
+      "Sword of Life Stealing",
+      "Ambusher",
+      "Bloodthirst",
+      "Crimson Mischief",
+      "Rhapsody"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Scimitar +1",
+      "Hunter's Dagger",
+      "Sussur Dagger",
+      "The Baneful",
+      "Ritual Dagger of Shar",
+      "Thorn Blade",
+      "Dolor Amarus"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Speedy Reply",
+      "Worgfang",
+      "Slicing Shortsword",
+      "Sylvan Scimitar",
+      "Belm",
+      "Cold Snap"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Dagger +1",
+      "Assassin's Touch",
+      "Ritual Dagger",
+      "Sword of Clutching Umbra",
+      "Fleshrender",
+      "Kurwin's Cauteriser",
+      "Stillmaker"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Adamantine Scimitar",
+      "Artificial Leech (+1)",
+      "Syringe (+1)",
+      "Trepan (+1)",
+      "Dagger +2",
+      "Scimitar +2",
+      "Shortsword +2",
+      "Dread Iron Dagger",
+      "Gleamdance Dagger",
+      "Murderous Cut",
+      "Salty Scimitar(rrr)"
+    ]
+  }
+]

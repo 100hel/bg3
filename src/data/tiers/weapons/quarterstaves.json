@@ -1,0 +1,55 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "Corellon's Grace",
+      "Melf's First Staff",
+      "Mourning Frost",
+      "Markoheshkir",
+      "Staff of Cherished Necromancy",
+      "Staff of Spellpower"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Staff of Arcane Blessing",
+      "The Spellsparkler",
+      "Caitiff Staff",
+      "Staff of Interruption",
+      "Staff of the Emperor"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Cacophony",
+      "Gold Wyrmling Staff",
+      "Incandescent Staff",
+      "Hollow's Staff",
+      "Woe"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Nature's Snare",
+      "Pale Oak",
+      "Despair of Athkatla",
+      "Harper Sacredstriker",
+      "Staff of the Ram"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Quarterstaff +1",
+      "Creation's Echo",
+      "Rain Dancer",
+      "Staff of Crones",
+      "Bigboy's Chew Toy",
+      "Quarterstaff +2",
+      "Staff of a Mumbling Wizard"
+    ]
+  }
+]

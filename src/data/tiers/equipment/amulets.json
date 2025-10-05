@@ -1,0 +1,80 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "Broodmother's Revenge",
+      "Moondrop Pendant",
+      "Pearl of Power Amulet",
+      "Psychic Spark",
+      "Silver Pendant",
+      "Amulet of Restoration",
+      "Amulet of the Harpers",
+      "Spellcrux Amulet",
+      "Spineshudder Amulet",
+      "Amulet of Greater Health",
+      "Amulet of the Devout",
+      "Khalid's Gift"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Amulet of Misty Step",
+      "Komira's Locket",
+      "Necklace of Elemental Augmentation",
+      "Sentient Amulet (Rare)",
+      "The Amulet of Lost Voices",
+      "Strange Tendril Amulet",
+      "Surgeon's Subjugation Amulet",
+      "Corvid Token",
+      "Tressym Collar",
+      "Unflinching Protector Amulet"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Aberration Hunters' Amulet",
+      "Amulet of Branding",
+      "Amulet of Silvanus",
+      "Amulet of the Unworthy",
+      "Envoy's Amulet",
+      "Periapt of Wound Closure",
+      "The Ever-Seeing Eye",
+      "Hammergrim Mist Amulet",
+      "Amulet of Bhaal",
+      "Amulet of Elemental Torment",
+      "Amulet of the Drunkard",
+      "Fey Semblance Amulet",
+      "Sentient Amulet (Very Rare)"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Absolute's Talisman",
+      "Champion's Chain",
+      "The Blast Pendant",
+      "The Spectator Eyes",
+      "Uncovered Mysteries",
+      "Shar's Temptation",
+      "Amulet of Windrider",
+      "Chancer's Carcanet",
+      "Spell Savant Amulet"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Amulet",
+      "Dog Collar",
+      "Amulet of Selûne's Chosen",
+      "Beastmaster's Chain",
+      "Tarnished Charm",
+      "Fireheart",
+      "Frost Prince",
+      "Absolute Confidence Amulet",
+      "Kill Collar"
+    ]
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "Caustic Band",
+      "Crusher's Ring",
+      "Ring of Evasion",
+      "Ring of Flinging",
+      "Ring of Protection",
+      "Shapeshifter's Boon Ring",
+      "Strange Conduit Ring",
+      "The Whispering Promise",
+      "Callous Glow Ring",
+      "Coruscation Ring",
+      "Risky Ring",
+      "Shadow-Cloaked Ring",
+      "Snowburst Ring",
+      "Band of the Mystic Scoundrel",
+      "Crypt Lord Ring",
+      "Ring of Feywild Sparks",
+      "Ring of Regeneration"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Bracing Band",
+      "Ring of Absolute Force",
+      "Ring of Arcane Synergy",
+      "Ring of Salving",
+      "Smuggler's Ring",
+      "The Sparkswall",
+      "Eversight Ring",
+      "Killer's Sweetheart",
+      "Ring of Spiteful Thunder"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Fetish of Callarduran Smoothhands",
+      "Guiding Light",
+      "Mage's Friend",
+      "Ring of Poison Resistance",
+      "Ring of Geniality",
+      "Poisoner's Ring",
+      "Ring of Mental Inhibition",
+      "Ring of Shadows",
+      "Shadow Blade Ring",
+      "Shifting Corpus Ring",
+      "True Love's Caress",
+      "True Love's Embrace",
+      "Burnished Ring",
+      "Djinni Ring",
+      "Ring of Truthfulness"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Explorer's Ring",
+      "Ring of Elemental Infusion",
+      "Ring of Jumping",
+      "Spurred Band",
+      "Firzu's Ring of Trading",
+      "Ring of Free Action",
+      "Ring of Self Immolation",
+      "Ring of Twilight",
+      "After Death Do Us Part",
+      "Ring of Blink",
+      "Till Death Do Us Part"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Ring",
+      "Mattis's Rings",
+      "Ring of Colour Spray",
+      "Ring of Mind-Shielding",
+      "Tarnished Ring",
+      "Family Ring",
+      "Ring of Exalted Marrow",
+      "Guild Ring",
+      "Keepsake Ring",
+      "Orphic Ring",
+      "Seemingly Gleaming Ring"
+    ]
+  }
+]

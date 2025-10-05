@@ -1,0 +1,51 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "Adamantine Splint Armour",
+      "Dwarven Splintmail",
+      "Reaper's Embrace",
+      "Armour of Persistence",
+      "Helldusk Armour"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Armour of Devotion",
+      "Rippling Force Mail",
+      "Emblazoned Plate of the Marshal"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Chain Mail +1",
+      "Plate Armour",
+      "Splint Armour +1",
+      "Plate Armour +1",
+      "Plate Armour +2",
+      "Blackguard's Plate"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Chain Mail",
+      "Chain Mail +2",
+      "Flawed Helldusk Armour",
+      "Protective Plate",
+      "Cerebral Citadel Armour"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Ring Mail Armour",
+      "Splint Armour",
+      "Ring Mail Armour +1",
+      "Ring Mail Armour +2",
+      "Splint Armour +2"
+    ]
+  }
+]

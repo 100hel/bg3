@@ -1,0 +1,73 @@
+@import 'tailwindcss';
+
+:root {
+  --background: #110d0a;
+  --color-text: #e4d9c1;
+  --color-text-secondary: #a78164;
+  --color-header: #ffb936;
+  --color-header-secondary: #ffedc9;
+  --color-description: #9e9e9e;
+  --color-gray: #8c8c8c;
+  --color-gray-dark: #4b4b4b;
+  --color-button-background: #373635;
+  --color-button-background-hover: #163542;
+  --color-button-text: #e3d8c0;
+  --color-button-border-hover: #d1b575;
+
+  --color-uncommon: #00bd3b;
+  --color-uncommon-active: #16bf43;
+  --color-rare: #02bbf8;
+  --color-rare-active: #69d1ef;
+  --color-veryRare: #d0007d;
+  --color-veryRare-active: #e270a0;
+  --color-legendary: #d29000;
+  --color-legendary-active: #81662b;
+  --color-story: #ff5b00;
+  --color-story-active: #ce6022;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--color-text);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-header: var(--color-header);
+  --color-header-secondary: var(--color-header-secondary);
+  --color-description: var(--color-description);
+  --color-gray: var(--color-gray);
+  --color-gray-dark: var(--color-gray-dark);
+  --color-button-background: var(--color-button-background);
+  --color-button-background-hover: var(--color-button-background-hover);
+  --color-button-text: var(--color-button-text);
+  --color-button-text-hover: var(--color-button-text-hover);
+  --color-button-border-hover: var(--color-button-border-hover);
+
+  --color-uncommon: var(--color-uncommon);
+  --color-uncommon-active: var(--color-uncommon-active);
+  --color-rare: var(--color-rare);
+  --color-rare-active: var(--color-rare-active);
+  --color-veryRare: var(--color-veryRare);
+  --color-veryRare-active: var(--color-veryRare-active);
+  --color-legendary: var(--color-legendary);
+  --color-legendary-active: var(--color-legendary-active);
+  --color-story: var(--color-story);
+  --color-story-active: var(--color-story-active);
+
+  --color-psychic: #cc77aa;
+  --color-physical: #8c8c8c;
+  --color-force: #cc3333;
+  --color-fire: #ee5500;
+  --color-radiant: #ccaa00;
+  --color-acid: #80b000;
+  --color-poison: #44bb00;
+  --color-necrotic: #40b050;
+  --color-healing: #30bbbb;
+  --color-cold: #3399cc;
+  --color-lightning: #3366cc;
+  --color-thunder: #8844bb;
+}
+
+body {
+  background: var(--background);
+  color: var(--color-text);
+  font-family: Arial, Helvetica, sans-serif;
+}

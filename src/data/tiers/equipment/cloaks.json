@@ -1,0 +1,44 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "The Deathstalker Mantle",
+      "Cloak of Protection",
+      "Cloak of Displacement",
+      "Cloak of the Weave"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Cloak of Cunning Brume",
+      "Vivacious Cloak",
+      "Mantle of the Holy Warrior",
+      "Shade-Slayer Cloak"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Cloak of Elemental Absorption",
+      "Fleshmelter Cloak",
+      "Nymph Cloak"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Derivation Cloak",
+      "Reverse Rain Cloak"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Cloak",
+      "Thunderskin Cloak",
+      "Cindermoth Cloak",
+      "Wavemother's Cloak"
+    ]
+  }
+]

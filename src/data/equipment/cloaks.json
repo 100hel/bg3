@@ -1,0 +1,354 @@
+[
+  {
+    "name": "Cindermoth Cloak",
+    "type": "Cloaks",
+    "url": "https://bg3.wiki/wiki/Cindermoth_Cloak",
+    "image": "https://bg3.wiki/w/images/thumb/a/ad/Cindermoth_Cloak_Unfaded_Icon.png/50px-Cindermoth_Cloak_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Flaming Shroud",
+        "src": "https://bg3.wiki/wiki/Flaming_Shroud",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Cindermoth Cloak",
+      "location": "Lower City Sewers"
+    }
+  },
+  {
+    "name": "Cloak of Cunning Brume",
+    "type": "Cloaks",
+    "url": "https://bg3.wiki/wiki/Cloak_of_Cunning_Brume",
+    "image": "https://bg3.wiki/w/images/thumb/2/25/Cloak_of_Cunning_Brume_Unfaded_Icon.png/50px-Cloak_of_Cunning_Brume_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Cunning Brume",
+        "src": "https://bg3.wiki/wiki/Cunning_Brume",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Cloak of Cunning Brume",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Cloak of Elemental Absorption",
+    "type": "Cloaks",
+    "url": "https://bg3.wiki/wiki/Cloak_of_Elemental_Absorption",
+    "image": "https://bg3.wiki/w/images/thumb/2/25/Cloak_of_Elemental_Absorption_Unfaded_Icon.png/50px-Cloak_of_Elemental_Absorption_Unfaded_Icon.png",
+    "price": 115,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Absorb Elements",
+        "src": "https://bg3.wiki/wiki/Absorb_Elements",
+        "image": "https://bg3.wiki/w/images/thumb/a/a4/Absorb_Elements_Icon.webp/40px-Absorb_Elements_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Cloak of Elemental Absorption",
+      "location": "Moonrise Towers"
+    }
+  },
+  {
+    "name": "Cloak of Protection",
+    "type": "Cloaks",
+    "url": "https://bg3.wiki/wiki/Cloak_of_Protection",
+    "image": "https://bg3.wiki/w/images/thumb/d/da/Cloak_Of_Protection_Unfaded_Icon.png/50px-Cloak_Of_Protection_Unfaded_Icon.png",
+    "price": 200,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Armour Class +1",
+        "image": "https://bg3.wiki/w/images/thumb/a/ae/Armour_Class_Icon.png/25px-Armour_Class_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Saving throw +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Cloak of Protection",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Fleshmelter Cloak",
+    "type": "Cloaks",
+    "url": "https://bg3.wiki/wiki/Fleshmelter_Cloak",
+    "image": "https://bg3.wiki/w/images/thumb/f/f7/Fleshmelter_Cloak_Unfaded_Icon.png/50px-Fleshmelter_Cloak_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Caustic Reprisal",
+        "src": "https://bg3.wiki/wiki/Caustic_Reprisal",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Fleshmelter Cloak",
+      "location": "House of Healing"
+    }
+  },
+  {
+    "name": "Reverse Rain Cloak",
+    "type": "Cloaks",
+    "url": "https://bg3.wiki/wiki/Reverse_Rain_Cloak",
+    "image": "https://bg3.wiki/w/images/thumb/e/ef/Reverse_Rain_Cloak_Unfaded_Icon.png/50px-Reverse_Rain_Cloak_Unfaded_Icon.png",
+    "price": 1,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Wet",
+        "src": "https://bg3.wiki/wiki/Wet_(Condition)",
+        "image": "https://bg3.wiki/w/images/thumb/9/9d/Wet_Condition_Icon.webp/40px-Wet_Condition_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Reverse Rain Cloak",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Thunderskin Cloak",
+    "type": "Cloaks",
+    "url": "https://bg3.wiki/wiki/Thunderskin_Cloak",
+    "image": "https://bg3.wiki/w/images/thumb/b/bb/Thunderskin_Cloak_Unfaded_Icon.png/50px-Thunderskin_Cloak_Unfaded_Icon.png",
+    "price": 75,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Dazing Echo",
+        "src": "https://bg3.wiki/wiki/Dazing_Echo",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Thunderskin Cloak",
+      "location": "Moonrise Towers"
+    }
+  },
+  {
+    "name": "Vivacious Cloak",
+    "type": "Cloaks",
+    "url": "https://bg3.wiki/wiki/Vivacious_Cloak",
+    "image": "https://bg3.wiki/w/images/thumb/0/04/Vivacious_Cloak_Unfaded_Icon.png/50px-Vivacious_Cloak_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Arcane Vivaciousness",
+        "src": "https://bg3.wiki/wiki/Arcane_Vivaciousness",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Vivacious Cloak",
+      "location": "Grand Mausoleum"
+    }
+  },
+  {
+    "name": "Cloak of Displacement",
+    "type": "Cloaks",
+    "url": "https://bg3.wiki/wiki/Cloak_of_Displacement",
+    "image": "https://bg3.wiki/w/images/thumb/b/bb/Cloak_of_Displacement_Unfaded_Icon.png/50px-Cloak_of_Displacement_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Displacement",
+        "src": "https://bg3.wiki/wiki/Displacement",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Cloak of Displacement",
+      "location": "Wyrm's Crossing"
+    }
+  },
+  {
+    "name": "Derivation Cloak",
+    "type": "Cloaks",
+    "url": "https://bg3.wiki/wiki/Derivation_Cloak",
+    "image": "https://bg3.wiki/w/images/thumb/0/02/Derivation_Cloak_Unfaded_Icon.png/50px-Derivation_Cloak_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Deadly Derivation",
+        "src": "https://bg3.wiki/wiki/Deadly_Derivation",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Derivation Cloak",
+      "location": "Moonrise Tower"
+    }
+  },
+  {
+    "name": "The Deathstalker Mantle",
+    "type": "Cloaks",
+    "url": "https://bg3.wiki/wiki/The_Deathstalker_Mantle",
+    "image": "https://bg3.wiki/w/images/thumb/2/27/The_Deathstalker_Mantle_Unfaded_Icon.png/50px-The_Deathstalker_Mantle_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "The Shadow Itself",
+        "src": "https://bg3.wiki/wiki/The_Shadow_Itself",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "The Deathstalker Mantle",
+      "location": "Given to a player using The Dark Urge Origin by Sceleritas Fel.",
+      "area": "The Dark Urge Origin"
+    }
+  },
+  {
+    "name": "Wavemother's Cloak",
+    "type": "Cloaks",
+    "url": "https://bg3.wiki/wiki/Wavemother%27s_Cloak",
+    "image": "https://bg3.wiki/w/images/thumb/0/0c/Wavemother%27s_Cloak_Unfaded_Icon.png/50px-Wavemother%27s_Cloak_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Damp Aegis",
+        "src": "https://bg3.wiki/wiki/Damp_Aegis",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Wavemother's Cloak",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Cloak of the Weave",
+    "type": "Cloaks",
+    "url": "https://bg3.wiki/wiki/Cloak_of_the_Weave",
+    "image": "https://bg3.wiki/w/images/thumb/0/0c/Cloak_of_the_Weave_Unfaded_Icon.png/50px-Cloak_of_the_Weave_Unfaded_Icon.png",
+    "price": 300,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Absorb Elements",
+        "src": "https://bg3.wiki/wiki/Absorb_Elements",
+        "image": "https://bg3.wiki/w/images/thumb/a/a4/Absorb_Elements_Icon.webp/40px-Absorb_Elements_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Arcane Enchantment",
+        "src": "https://bg3.wiki/wiki/Arcane_Enchantment_(%2B1)",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Cloak of the Weave",
+      "location": "Devil's Fee"
+    }
+  },
+  {
+    "name": "Mantle of the Holy Warrior",
+    "type": "Cloaks",
+    "url": "https://bg3.wiki/wiki/Mantle_of_the_Holy_Warrior",
+    "image": "https://bg3.wiki/w/images/thumb/b/b2/Mantle_of_the_Holy_Warrior_Unfaded_Icon.png/50px-Mantle_of_the_Holy_Warrior_Unfaded_Icon.png",
+    "price": 630,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Crusader's Mantle",
+        "src": "https://bg3.wiki/wiki/Crusader%27s_Mantle",
+        "image": "https://bg3.wiki/w/images/thumb/4/4d/Crusader%27s_Mantle_Icon.webp/40px-Crusader%27s_Mantle_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Mantle of the Holy Warrior",
+      "location": "Stormshore Tabernacle"
+    }
+  },
+  {
+    "name": "Nymph Cloak",
+    "type": "Cloaks",
+    "url": "https://bg3.wiki/wiki/Nymph_Cloak",
+    "image": "https://bg3.wiki/w/images/thumb/7/78/Nymph_Cloak_Unfaded_Icon.png/50px-Nymph_Cloak_Unfaded_Icon.png",
+    "price": 360,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Dominate Person",
+        "src": "https://bg3.wiki/wiki/Dominate_Person",
+        "image": "https://bg3.wiki/w/images/thumb/1/1d/Dominate_Person_Icon.webp/40px-Dominate_Person_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Nymph Cloak",
+      "location": "The Counting House"
+    }
+  },
+  {
+    "name": "Shade-Slayer Cloak",
+    "type": "Cloaks",
+    "url": "https://bg3.wiki/wiki/Shade-Slayer_Cloak",
+    "image": "https://bg3.wiki/w/images/thumb/1/18/Shade-Slayer_Cloak_Unfaded_Icon.png/50px-Shade-Slayer_Cloak_Unfaded_Icon.png",
+    "price": 360,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Stealthy Critical",
+        "src": "https://bg3.wiki/wiki/Stealthy_Critical",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Shade-Slayer Cloak",
+      "location": "Lower City Sewers"
+    }
+  }
+]

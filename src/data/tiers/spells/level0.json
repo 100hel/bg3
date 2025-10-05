@@ -1,0 +1,52 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "Booming Blade",
+      "Eldritch Blast",
+      "Guidance",
+      "Minor Illusion",
+      "Ray of Frost",
+      "Shillelagh"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Blade Ward",
+      "Bone Chill",
+      "Fire Bolt",
+      "Friends",
+      "Light",
+      "Mage Hand",
+      "Toll the Dead"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Produce Flame",
+      "Resistance",
+      "Thorn Whip"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Acid Splash",
+      "Shocking Grasp",
+      "Thaumaturgy",
+      "Vicious Mockery"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Bursting Sinew",
+      "Dancing Lights",
+      "Poison Spray",
+      "Sacred Flame",
+      "True Strike"
+    ]
+  }
+]

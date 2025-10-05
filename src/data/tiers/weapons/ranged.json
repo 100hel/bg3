@@ -1,0 +1,57 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "Hand Crossbow +1",
+      "Bow of Awareness",
+      "Titanstring Bow",
+      "Darkfire Shortbow",
+      "Hellfire Hand Crossbow",
+      "Ne'er Misser",
+      "Hellrider Longbow",
+      "The Dead Shot",
+      "Vicious Shortbow"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Bow of the Banshee",
+      "Harold",
+      "Least Expected",
+      "Hand Crossbow +2",
+      "Blightbringer",
+      "Gontr Mael"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Gandrel's Aspiration",
+      "Giantbreaker",
+      "Hunting Shortbow",
+      "Hellfire Engine Crossbow"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Crossbow of Arcane Force",
+      "Firestoker",
+      "Fabricated Arbalest"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Shortbow +1",
+      "Longbow +1",
+      "Light Crossbow +1",
+      "Heavy Crossbow +1",
+      "Spellthief",
+      "The Joltshooter",
+      "Longbow +2",
+      "The Long Arm of the Gur"
+    ]
+  }
+]

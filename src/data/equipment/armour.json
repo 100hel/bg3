@@ -1,0 +1,1646 @@
+[
+  {
+    "name": "Blazer of Benevolence",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Blazer_of_Benevolence",
+    "image": "https://bg3.wiki/w/images/thumb/9/9b/Blazer_of_Benevolence_Unfaded_Icon.png/50px-Blazer_of_Benevolence_Unfaded_Icon.png",
+    "price": 160,
+    "weight": 4.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Remedial Rhymes",
+        "src": "https://bg3.wiki/wiki/Remedial_Rhymes",
+        "type": "passive"
+      }
+    ],
+    "armorType": "light",
+    "armorClass": "11",
+    "location": {
+      "act": 1,
+      "name": "Blazer of Benevolence",
+      "location": "Quest Reward by Volo.",
+      "area": "Goblin Camp"
+    }
+  },
+  {
+    "name": "Leather Armour +1",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Leather_Armour_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/d/d2/Leather_Armour_PlusOne_Unfaded_Icon.png/50px-Leather_Armour_PlusOne_Unfaded_Icon.png",
+    "price": 130,
+    "weight": 4.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Stealthy",
+        "src": "https://bg3.wiki/wiki/Stealthy",
+        "type": "passive"
+      }
+    ],
+    "armorType": "light",
+    "armorClass": "12"
+  },
+  {
+    "name": "Padded Armour +1",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Padded_Armour_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/7/77/Padded_Armour_PlusOne_B_Unfaded_Icon.png/50px-Padded_Armour_PlusOne_B_Unfaded_Icon.png",
+    "price": 105,
+    "weight": 3.6,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Superior Padding",
+        "src": "https://bg3.wiki/wiki/Superior_Padding_(-1)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "light",
+    "armorClass": "12"
+  },
+  {
+    "name": "Scarlet Leather Armour",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Scarlet_Leather_Armour",
+    "image": "https://bg3.wiki/w/images/thumb/c/c6/Scarlet_Leather_Armour_Unfaded_Icon.png/50px-Scarlet_Leather_Armour_Unfaded_Icon.png",
+    "price": 160,
+    "weight": 4.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Stealthy",
+        "src": "https://bg3.wiki/wiki/Stealthy",
+        "type": "passive"
+      }
+    ],
+    "armorType": "light",
+    "armorClass": "12",
+    "location": {
+      "act": 3,
+      "name": "Scarlet Leather Armour",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Studded Leather Armour +1",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Studded_Leather_Armour_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/9/9a/Studded_Leather_Armour_%2B1_Unfaded_Icon.png/50px-Studded_Leather_Armour_%2B1_Unfaded_Icon.png",
+    "price": 260,
+    "weight": 5.85,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Superior Padding",
+        "src": "https://bg3.wiki/wiki/Superior_Padding_(-1)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "light",
+    "armorClass": "13"
+  },
+  {
+    "name": "Drow Studded Leather Armour",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Drow_Studded_Leather_Armour",
+    "image": "https://bg3.wiki/w/images/thumb/1/1f/Drow_Studded_Leather_Armour_Unfaded_Icon.png/50px-Drow_Studded_Leather_Armour_Unfaded_Icon.png",
+    "price": 1000,
+    "weight": 5.85,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Stealth +1",
+        "image": "https://bg3.wiki/w/images/thumb/b/b9/Stealth_Icon.png/25px-Stealth_Icon.png",
+        "type": "list"
+      }
+    ],
+    "armorType": "light",
+    "armorClass": "12",
+    "location": {
+      "act": 1,
+      "name": "Drow Studded Leather Armour",
+      "location": "Looted from a Heavy Chest at Lolth's Cultist's cache, climbing up a high spot near the entrance of The Festering Cove.",
+      "area": "The Festering Cove"
+    }
+  },
+  {
+    "name": "Leather Armour +2",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Leather_Armour_%2B2",
+    "image": "https://bg3.wiki/w/images/thumb/2/23/Leather_Armour_PlusTwo_Unfaded_Icon.png/50px-Leather_Armour_PlusTwo_Unfaded_Icon.png",
+    "price": 380,
+    "weight": 4.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Stealthy",
+        "src": "https://bg3.wiki/wiki/Stealthy",
+        "type": "passive"
+      },
+      {
+        "name": "Balance",
+        "src": "https://bg3.wiki/wiki/Balance",
+        "type": "passive"
+      }
+    ],
+    "armorType": "light",
+    "armorClass": "13"
+  },
+  {
+    "name": "Padded Armour +2",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Padded_Armour_%2B2",
+    "image": "https://bg3.wiki/w/images/thumb/6/6f/Padded_Armour_PlusTwo_Unfaded_Icon.png/50px-Padded_Armour_PlusTwo_Unfaded_Icon.png",
+    "price": 310,
+    "weight": 3.6,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Superior Padding",
+        "src": "https://bg3.wiki/wiki/Superior_Padding_(-2)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "light",
+    "armorClass": "13"
+  },
+  {
+    "name": "Penumbral Armour",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Penumbral_Armour",
+    "image": "https://bg3.wiki/w/images/thumb/2/2d/Penumbral_Armour_Unfaded_Icon.png/50px-Penumbral_Armour_Unfaded_Icon.png",
+    "price": 1000,
+    "weight": 5.85,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Stealthier",
+        "src": "https://bg3.wiki/wiki/Stealthier",
+        "type": "passive"
+      }
+    ],
+    "armorType": "light",
+    "armorClass": "12",
+    "location": {
+      "act": 2,
+      "name": "Penumbral Armour",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Shadeclinger Armour",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Shadeclinger_Armour",
+    "image": "https://bg3.wiki/w/images/thumb/c/c6/Scarlet_Leather_Armour_Unfaded_Icon.png/50px-Scarlet_Leather_Armour_Unfaded_Icon.png",
+    "price": 130,
+    "weight": 4.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Stealth +1",
+        "image": "https://bg3.wiki/w/images/thumb/b/b9/Stealth_Icon.png/25px-Stealth_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Shadeclinger",
+        "src": "https://bg3.wiki/wiki/Shadeclinger",
+        "type": "passive"
+      }
+    ],
+    "armorType": "light",
+    "armorClass": "12",
+    "location": {
+      "act": 2,
+      "name": "Shadeclinger Armour",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Spidersilk Armour",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Spidersilk_Armour",
+    "image": "https://bg3.wiki/w/images/thumb/d/da/Spidersilk_Armour_Unfaded_Icon.png/50px-Spidersilk_Armour_Unfaded_Icon.png",
+    "price": 1150,
+    "weight": 5.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Advantage on Constitution  Saving throws",
+        "image": "https://bg3.wiki/w/images/thumb/f/fc/Advantage_Icon.png/35px-Advantage_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Stealthy",
+        "src": "https://bg3.wiki/wiki/Stealthy",
+        "type": "passive"
+      }
+    ],
+    "armorType": "light",
+    "armorClass": "12",
+    "location": {
+      "act": 1,
+      "name": "Spidersilk Armour",
+      "location": "Dropped as loot by Minthara. 🎁",
+      "area": "Shattered Sanctum"
+    }
+  },
+  {
+    "name": "Studded Leather Armour +2",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Studded_Leather_Armour_%2B2",
+    "image": "https://bg3.wiki/w/images/thumb/6/65/Studded_Leather_Armour_PlusTwo_Unfaded_Icon.png/50px-Studded_Leather_Armour_PlusTwo_Unfaded_Icon.png",
+    "price": 770,
+    "weight": 5.85,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Superior Padding",
+        "src": "https://bg3.wiki/wiki/Superior_Padding_(-1)",
+        "type": "passive"
+      },
+      {
+        "name": "Ambusher",
+        "src": "https://bg3.wiki/wiki/Ambusher_(%2B1)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "light",
+    "armorClass": "14"
+  },
+  {
+    "name": "Armour of Landfall",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Armour_of_Landfall",
+    "image": "https://bg3.wiki/w/images/thumb/b/b3/Armour_of_Landfall_Unfaded_Icon.png/50px-Armour_of_Landfall_Unfaded_Icon.png",
+    "price": 1700,
+    "weight": 4.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Advantage on Constitution  Saving throws.",
+        "image": "https://bg3.wiki/w/images/thumb/f/fc/Advantage_Icon.png/35px-Advantage_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Plant Growth",
+        "src": "https://bg3.wiki/wiki/Plant_Growth",
+        "image": "https://bg3.wiki/w/images/thumb/a/ad/Plant_Growth_Icon.webp/40px-Plant_Growth_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "High Spellcasting",
+        "src": "https://bg3.wiki/wiki/High_Spellcasting_(%2B1)",
+        "type": "passive"
+      },
+      {
+        "name": "Green Bed Regeneration",
+        "src": "https://bg3.wiki/wiki/Green_Bed_Regeneration",
+        "type": "passive"
+      }
+    ],
+    "armorType": "light",
+    "armorClass": "13",
+    "location": {
+      "act": 3,
+      "name": "Armour of Landfall",
+      "location": "Sorcerous Sundries"
+    }
+  },
+  {
+    "name": "Armour of Moonbasking",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Armour_of_Moonbasking",
+    "image": "https://bg3.wiki/w/images/thumb/b/b3/Armour_of_Landfall_Unfaded_Icon.png/50px-Armour_of_Landfall_Unfaded_Icon.png",
+    "price": 1400,
+    "weight": 4.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Lunar Bestial Vitality",
+        "src": "https://bg3.wiki/wiki/Lunar_Bestial_Vitality",
+        "type": "passive"
+      },
+      {
+        "name": "Lunar Bestial Fortitude",
+        "src": "https://bg3.wiki/wiki/Lunar_Bestial_Fortitude",
+        "type": "passive"
+      }
+    ],
+    "armorType": "light",
+    "armorClass": "11",
+    "location": {
+      "act": 3,
+      "name": "Armour of Moonbasking",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Armour of the Sporekeeper",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Armour_of_the_Sporekeeper",
+    "image": "https://bg3.wiki/w/images/thumb/b/b3/Armour_of_Landfall_Unfaded_Icon.png/50px-Armour_of_Landfall_Unfaded_Icon.png",
+    "price": 1050,
+    "weight": 4.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Malefic Funghi",
+        "src": "https://bg3.wiki/wiki/Malefic_Funghi",
+        "type": "passive"
+      },
+      {
+        "name": "Spore Sacks",
+        "src": "https://bg3.wiki/wiki/Spore_Sacks",
+        "type": "passive"
+      }
+    ],
+    "armorType": "light",
+    "armorClass": "13",
+    "location": {
+      "act": 3,
+      "name": "Armour of the Sporekeeper",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Bhaalist Armour",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Bhaalist_Armour",
+    "image": "https://bg3.wiki/w/images/thumb/0/00/Bhaalist_Armour_Unfaded_Icon.png/50px-Bhaalist_Armour_Unfaded_Icon.png",
+    "price": 2000,
+    "weight": 5.85,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Aura of Murder",
+        "src": "https://bg3.wiki/wiki/Aura_of_Murder_(passive_feature)",
+        "image": "https://bg3.wiki/w/images/thumb/a/ac/Aura_of_Murder_Icon.webp/40px-Aura_of_Murder_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Ambusher",
+        "src": "https://bg3.wiki/wiki/Ambusher_(%2B2)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "light",
+    "armorClass": "14",
+    "location": {
+      "act": 3,
+      "name": "Bhaalist Armour",
+      "location": "Murder Tribunal"
+    }
+  },
+  {
+    "name": "Elegant Studded Leather",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Elegant_Studded_Leather",
+    "image": "https://bg3.wiki/w/images/thumb/c/c7/Elegant_Studded_Leather_Unfaded_Icon.png/50px-Elegant_Studded_Leather_Unfaded_Icon.png",
+    "price": 2000,
+    "weight": 5.85,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Advantage on Stealth checks.",
+        "image": "https://bg3.wiki/w/images/thumb/f/fc/Advantage_Icon.png/35px-Advantage_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Shield",
+        "src": "https://bg3.wiki/wiki/Shield_(spell)",
+        "image": "https://bg3.wiki/w/images/thumb/c/cf/Shield_spell_Icon.webp/40px-Shield_spell_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Ambusher",
+        "src": "https://bg3.wiki/wiki/Ambusher_(%2B2)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "light",
+    "armorClass": "14",
+    "location": {
+      "act": 3,
+      "name": "Elegant Studded Leather",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Breastplate +1",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Breastplate_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/0/06/Breastplate_PlusOne_Unfaded_Icon.png/50px-Breastplate_PlusOne_Unfaded_Icon.png",
+    "price": 200,
+    "weight": 9,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Superior Plate",
+        "src": "https://bg3.wiki/wiki/Superior_Plate_(-1)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "15"
+  },
+  {
+    "name": "Chain Shirt +1",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Chain_Shirt_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/1/15/Chain_Shirt_PlusOne_Unfaded_Icon.png/50px-Chain_Shirt_PlusOne_Unfaded_Icon.png",
+    "price": 130,
+    "weight": 9,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Superior Material",
+        "src": "https://bg3.wiki/wiki/Superior_Material_(-1)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "14"
+  },
+  {
+    "name": "Dark Justiciar Mail",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Dark_Justiciar_Mail",
+    "image": "https://bg3.wiki/w/images/thumb/9/98/Dark_Justiciar_Mail_Unfaded_Icon.png/50px-Dark_Justiciar_Mail_Unfaded_Icon.png",
+    "price": 280,
+    "weight": 9,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Nightsinger's Reply",
+        "src": "https://bg3.wiki/wiki/Nightsinger%27s_Reply",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "13",
+    "location": {
+      "act": 1,
+      "name": "Dark Justiciar Mail",
+      "location": "Looted from a skeleton north of the Underdark - Grymforge Ancient Rune Circle.\n\nLooted from a skeleton south of the Ancient Forge Ancient Rune Circle.",
+      "area": "Grymforge"
+    }
+  },
+  {
+    "name": "Half Plate Armour +1",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Half_Plate_Armour_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/5/57/Half_Plate_PlusOne_Unfaded_Icon.png/50px-Half_Plate_PlusOne_Unfaded_Icon.png",
+    "price": 360,
+    "weight": 12,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Superior Plate",
+        "src": "https://bg3.wiki/wiki/Superior_Plate_(-1)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "16"
+  },
+  {
+    "name": "Half Plate Armour +1",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Half_Plate_Armour_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/7/7f/Armour_of_Agility_Unfaded_Icon.png/50px-Armour_of_Agility_Unfaded_Icon.png",
+    "price": 360,
+    "weight": 12,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Superior Plate",
+        "src": "https://bg3.wiki/wiki/Superior_Plate_(-1)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "16"
+  },
+  {
+    "name": "Hedge Wanderer Armour",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Hedge_Wanderer_Armour",
+    "image": "https://bg3.wiki/w/images/thumb/7/73/Hide_Armour_PlusOne_Unfaded_Icon.png/50px-Hide_Armour_PlusOne_Unfaded_Icon.png",
+    "price": 130,
+    "weight": 5.4,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Nature +1.",
+        "image": "https://bg3.wiki/w/images/thumb/f/fe/Nature_Icon.png/25px-Nature_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Balance",
+        "src": "https://bg3.wiki/wiki/Balance",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "13",
+    "location": {
+      "act": 1,
+      "name": "Hedge Wanderer Armour",
+      "location": "Sold by Arron. 💰",
+      "area": "Druid Grove"
+    }
+  },
+  {
+    "name": "Hide Armour +1",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Hide_Armour_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/7/73/Hide_Armour_PlusOne_Unfaded_Icon.png/50px-Hide_Armour_PlusOne_Unfaded_Icon.png",
+    "price": 105,
+    "weight": 5.4,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Balance",
+        "src": "https://bg3.wiki/wiki/Balance",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "13"
+  },
+  {
+    "name": "Luminous Armour",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Luminous_Armour",
+    "image": "https://bg3.wiki/w/images/thumb/6/6b/Luminous_Armour_Unfaded_Icon.png/50px-Luminous_Armour_Unfaded_Icon.png",
+    "price": 250,
+    "weight": 9,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Radiating Shockwave",
+        "src": "https://bg3.wiki/wiki/Radiating_Shockwave",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "15",
+    "location": {
+      "act": 1,
+      "name": "Luminous Armour",
+      "location": "Found in a locked and trapped Opulent Chest behind a hidden door revealed by a Perception check, or it can be accessed by jumping from the room with the waypoint.",
+      "area": "Selûnite Outpost"
+    }
+  },
+  {
+    "name": "Scale Mail +1",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Scale_Mail_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/c/c0/Scale_Mail_B_PlusOne_Unfaded_Icon.png/50px-Scale_Mail_B_PlusOne_Unfaded_Icon.png",
+    "price": 160,
+    "weight": 12,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Superior Material",
+        "src": "https://bg3.wiki/wiki/Superior_Material_(-1)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "15"
+  },
+  {
+    "name": "Slippery Chain Shirt",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Slippery_Chain_Shirt",
+    "image": "https://bg3.wiki/w/images/thumb/1/15/Chain_Shirt_PlusOne_Unfaded_Icon.png/50px-Chain_Shirt_PlusOne_Unfaded_Icon.png",
+    "price": 130,
+    "weight": 9,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Cautious Healer",
+        "src": "https://bg3.wiki/wiki/Cautious_Healer",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "13",
+    "location": {
+      "act": 1,
+      "name": "Slippery Chain Shirt",
+      "location": "Found in a chest hidden on a cliff.",
+      "area": "The Festering Cove"
+    }
+  },
+  {
+    "name": "The Oak Father's Embrace",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/The_Oak_Father%27s_Embrace",
+    "image": "https://bg3.wiki/w/images/thumb/7/73/Hide_Armour_PlusOne_Unfaded_Icon.png/50px-Hide_Armour_PlusOne_Unfaded_Icon.png",
+    "price": 130,
+    "weight": 5.4,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Order of Nature",
+        "src": "https://bg3.wiki/wiki/Order_of_Nature",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "13",
+    "location": {
+      "act": 1,
+      "name": "The Oak Father's Embrace",
+      "location": "Found on a headless skeleton.",
+      "area": "Owlbear Nest"
+    }
+  },
+  {
+    "name": "Barkskin Armour",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Barkskin_Armour",
+    "image": "https://bg3.wiki/w/images/thumb/7/73/Hide_Armour_PlusOne_Unfaded_Icon.png/50px-Hide_Armour_PlusOne_Unfaded_Icon.png",
+    "price": 420,
+    "weight": 5.4,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Advantage on Constitution  Saving throws.",
+        "image": "https://bg3.wiki/w/images/thumb/f/fc/Advantage_Icon.png/35px-Advantage_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Forest Aegis",
+        "src": "https://bg3.wiki/wiki/Forest_Aegis",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "12",
+    "location": {
+      "act": 2,
+      "name": "Barkskin Armour",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Breastplate +2",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Breastplate_%2B2",
+    "image": "https://bg3.wiki/w/images/thumb/1/19/Breastplate_PlusTwo_Unfaded_Icon.png/50px-Breastplate_PlusTwo_Unfaded_Icon.png",
+    "price": 600,
+    "weight": 9,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Superior Plate",
+        "src": "https://bg3.wiki/wiki/Superior_Plate_(-1)",
+        "type": "passive"
+      },
+      {
+        "name": "Balance",
+        "src": "https://bg3.wiki/wiki/Balance",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "16"
+  },
+  {
+    "name": "Chain Shirt +2",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Chain_Shirt_%2B2",
+    "image": "https://bg3.wiki/w/images/thumb/8/8b/Chain_Shirt_PlusTwo_Unfaded_Icon.png/50px-Chain_Shirt_PlusTwo_Unfaded_Icon.png",
+    "price": 210,
+    "weight": 9,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Superior Material",
+        "src": "https://bg3.wiki/wiki/Superior_Material_(-1)",
+        "type": "passive"
+      },
+      {
+        "name": "Balance",
+        "src": "https://bg3.wiki/wiki/Balance",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "15"
+  },
+  {
+    "name": "Dark Justiciar Half-Plate (Rare)",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate_(Rare)",
+    "image": "https://bg3.wiki/w/images/thumb/1/16/Dark_Justiciar_Half-Plate_Unfaded_Icon.png/50px-Dark_Justiciar_Half-Plate_Unfaded_Icon.png",
+    "price": 1450,
+    "weight": 12,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Advantage on Constitution  Saving throws.",
+        "image": "https://bg3.wiki/w/images/thumb/f/fc/Advantage_Icon.png/35px-Advantage_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Shar's Aegis",
+        "src": "https://bg3.wiki/wiki/Shar%27s_Aegis",
+        "image": "https://bg3.wiki/w/images/thumb/8/83/Shield_of_Faith_Icon.webp/40px-Shield_of_Faith_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Shar's Umbrae",
+        "src": "https://bg3.wiki/wiki/Shar%27s_Umbrae",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "16",
+    "location": {
+      "act": 2,
+      "name": "Dark Justiciar Half-Plate (Rare)",
+      "location": "Gauntlet of Shar"
+    }
+  },
+  {
+    "name": "Elven Chain",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Elven_Chain",
+    "image": "https://bg3.wiki/w/images/thumb/e/e6/Elven_Chain_Unfaded_Icon.png/50px-Elven_Chain_Unfaded_Icon.png",
+    "price": 510,
+    "weight": 9,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Elven Chain",
+        "src": "https://bg3.wiki/wiki/Elven_Chain_(passive_feature)",
+        "type": "passive"
+      },
+      {
+        "name": "Elven Agility",
+        "src": "https://bg3.wiki/wiki/Elven_Agility",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "14",
+    "location": {
+      "act": 3,
+      "name": "Elven Chain",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Half Plate Armour +2",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Half_Plate_Armour_%2B2",
+    "image": "https://bg3.wiki/w/images/thumb/c/ca/Half_Plate_Armour_PlusTwo_Unfaded_Icon.png/50px-Half_Plate_Armour_PlusTwo_Unfaded_Icon.png",
+    "price": 1100,
+    "weight": 12,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Superior Plate",
+        "src": "https://bg3.wiki/wiki/Superior_Plate_(-2)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "17"
+  },
+  {
+    "name": "Hide Armour +2",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Hide_Armour_%2B2",
+    "image": "https://bg3.wiki/w/images/thumb/3/30/Hide_Armour_PlusTwo_Unfaded_Icon.png/50px-Hide_Armour_PlusTwo_Unfaded_Icon.png",
+    "price": 310,
+    "weight": 5.4,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Balance",
+        "src": "https://bg3.wiki/wiki/Balance",
+        "type": "passive"
+      },
+      {
+        "name": "Ambusher",
+        "src": "https://bg3.wiki/wiki/Ambusher_(%2B1)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "14"
+  },
+  {
+    "name": "Psionic Ward Armour",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Psionic_Ward_Armour",
+    "image": "https://bg3.wiki/w/images/thumb/f/fe/Psionic_Ward_Armour_Unfaded_Icon.png/50px-Psionic_Ward_Armour_Unfaded_Icon.png",
+    "price": 1450,
+    "weight": 12,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Psionic Ward",
+        "src": "https://bg3.wiki/wiki/Psionic_Ward_(passive_feature)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "15",
+    "location": {
+      "act": 2,
+      "name": "Psionic Ward Armour",
+      "location": "Reithwin Town"
+    }
+  },
+  {
+    "name": "Scale Mail +2",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Scale_Mail_%2B2",
+    "image": "https://bg3.wiki/w/images/thumb/a/a0/Scale_Mail_PlusTwo_Unfaded_Icon.png/50px-Scale_Mail_PlusTwo_Unfaded_Icon.png",
+    "price": 480,
+    "weight": 12,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Superior Material",
+        "src": "https://bg3.wiki/wiki/Superior_Material_(-1)",
+        "type": "passive"
+      },
+      {
+        "name": "Ambusher",
+        "src": "https://bg3.wiki/wiki/Ambusher_(%2B1)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "16"
+  },
+  {
+    "name": "The Jolty Vest",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/The_Jolty_Vest",
+    "image": "https://bg3.wiki/w/images/thumb/d/d7/The_Jolty_Vest_Unfaded_Icon.png/50px-The_Jolty_Vest_Unfaded_Icon.png",
+    "price": 510,
+    "weight": 9,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Superior Material",
+        "src": "https://bg3.wiki/wiki/Superior_Material_(-1)",
+        "type": "passive"
+      },
+      {
+        "name": "Countershock",
+        "src": "https://bg3.wiki/wiki/Countershock",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "14",
+    "location": {
+      "act": 1,
+      "name": "The Jolty Vest",
+      "location": "Sold by Brem. Only available after completing Quest by Zarys. 💰",
+      "area": "Zhentarim Hideout"
+    }
+  },
+  {
+    "name": "Unwanted Masterwork Scalemail",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Unwanted_Masterwork_Scalemail",
+    "image": "https://bg3.wiki/w/images/thumb/4/45/Unwanted_Masterwork_Scalemail_Unfaded_Icon.png/50px-Unwanted_Masterwork_Scalemail_Unfaded_Icon.png",
+    "price": 640,
+    "weight": 12,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Resistance to Fire damage",
+        "image": "https://bg3.wiki/w/images/thumb/8/84/Fire_Damage_Icon.png/25px-Fire_Damage_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Exotic Material",
+        "src": "https://bg3.wiki/wiki/Exotic_Material",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "16",
+    "location": {
+      "act": 3,
+      "name": "Unwanted Masterwork Scalemail",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Yuan-Ti Scale Mail",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Yuan-Ti_Scale_Mail",
+    "image": "https://bg3.wiki/w/images/thumb/a/a0/Scale_Mail_PlusTwo_Unfaded_Icon.png/50px-Scale_Mail_PlusTwo_Unfaded_Icon.png",
+    "price": 640,
+    "weight": 12,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Exotic Material",
+        "src": "https://bg3.wiki/wiki/Exotic_Material",
+        "type": "passive"
+      },
+      {
+        "name": "Ambusher",
+        "src": "https://bg3.wiki/wiki/Ambusher_(%2B1)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "15",
+    "location": {
+      "act": 2,
+      "name": "Yuan-Ti Scale Mail",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Adamantine Scale Mail",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Adamantine_Scale_Mail",
+    "image": "https://bg3.wiki/w/images/thumb/d/dd/Adamantine_Scale_Mail_Unfaded_Icon.png/50px-Adamantine_Scale_Mail_Unfaded_Icon.png",
+    "price": 1300,
+    "weight": 12,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Attackers can't land Critical Hits on the wearer.",
+        "type": "list"
+      },
+      {
+        "name": "Magical Plate",
+        "src": "https://bg3.wiki/wiki/Magical_Plate_(-1)",
+        "type": "passive"
+      },
+      {
+        "name": "Adamantine Backlash",
+        "src": "https://bg3.wiki/wiki/Adamantine_Backlash",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "16",
+    "location": {
+      "act": 1,
+      "name": "Adamantine Scale Mail",
+      "location": "Forged in The Adamantine Forge with a Scale Mail Mould and Mithral Ore.",
+      "area": "The Adamantine Forge"
+    }
+  },
+  {
+    "name": "Armour of Agility",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Armour_of_Agility",
+    "image": "https://bg3.wiki/w/images/thumb/7/7f/Armour_of_Agility_Unfaded_Icon.png/50px-Armour_of_Agility_Unfaded_Icon.png",
+    "price": 2900,
+    "weight": 12,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Saving throws +2.",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Exotic Material",
+        "src": "https://bg3.wiki/wiki/Exotic_Material",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "17",
+    "location": {
+      "act": 3,
+      "name": "Armour of Agility",
+      "location": "Stormshore Armoury"
+    }
+  },
+  {
+    "name": "Dark Justiciar Half-Plate (Very Rare)",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Dark_Justiciar_Half-Plate_(Very_Rare)",
+    "image": "https://bg3.wiki/w/images/thumb/9/98/Dark_Justiciar_Mail_Unfaded_Icon.png/50px-Dark_Justiciar_Mail_Unfaded_Icon.png",
+    "price": 2900,
+    "weight": 12,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Advantage on Constitution  Saving throws.",
+        "image": "https://bg3.wiki/w/images/thumb/f/fc/Advantage_Icon.png/35px-Advantage_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Shar's Aegis",
+        "src": "https://bg3.wiki/wiki/Shar%27s_Aegis",
+        "image": "https://bg3.wiki/w/images/thumb/8/83/Shield_of_Faith_Icon.webp/40px-Shield_of_Faith_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Shar's Umbrae",
+        "src": "https://bg3.wiki/wiki/Shar%27s_Umbrae",
+        "type": "passive"
+      },
+      {
+        "name": "Shar's Protection",
+        "src": "https://bg3.wiki/wiki/Shar%27s_Protection",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "17",
+    "location": {
+      "act": 2,
+      "name": "Dark Justiciar Half-Plate (Very Rare)",
+      "location": "Gauntlet of Shar"
+    }
+  },
+  {
+    "name": "Flame Enamelled Armour",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Flame_Enamelled_Armour",
+    "image": "https://bg3.wiki/w/images/thumb/3/3c/Half_Plate_Armour_Flaming_Fist_Unfaded_Icon.png/50px-Half_Plate_Armour_Flaming_Fist_Unfaded_Icon.png",
+    "price": 2900,
+    "weight": 12,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Fire Shield: Warm",
+        "src": "https://bg3.wiki/wiki/Fire_Shield:_Warm",
+        "image": "https://bg3.wiki/w/images/thumb/a/a6/Fire_Shield_Warm_Icon.webp/40px-Fire_Shield_Warm_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Seldom Caught Unawares",
+        "src": "https://bg3.wiki/wiki/Seldom_Caught_Unawares_(%2B2)",
+        "type": "passive"
+      },
+      {
+        "name": "Endurance by Fire",
+        "src": "https://bg3.wiki/wiki/Endurance_by_Fire",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "16",
+    "location": {
+      "act": 3,
+      "name": "Flame Enamelled Armour",
+      "location": "Wyrm's Rock"
+    }
+  },
+  {
+    "name": "Sharpened Snare Cuirass",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Sharpened_Snare_Cuirass",
+    "image": "https://bg3.wiki/w/images/thumb/3/30/Hide_Armour_PlusTwo_Unfaded_Icon.png/50px-Hide_Armour_PlusTwo_Unfaded_Icon.png",
+    "price": 830,
+    "weight": 5.4,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Exotic Material",
+        "src": "https://bg3.wiki/wiki/Exotic_Material",
+        "type": "passive"
+      },
+      {
+        "name": "Sharpened Snare",
+        "src": "https://bg3.wiki/wiki/Sharpened_Snare",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "armorClass": "14",
+    "location": {
+      "act": 2,
+      "name": "Sharpened Snare Cuirass",
+      "location": "Moonrise Tower"
+    }
+  },
+  {
+    "name": "Chain Mail +1",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Chain_Mail_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/a/ac/Chain_Mail_PlusOne_Unfaded_Icon.png/50px-Chain_Mail_PlusOne_Unfaded_Icon.png",
+    "price": 260,
+    "weight": 18,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Superior Material",
+        "src": "https://bg3.wiki/wiki/Superior_Material_(-1)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "heavy",
+    "armorClass": "17"
+  },
+  {
+    "name": "Plate Armour +1",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Plate_Armour_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/5/54/Plate_Armour_PlusOne_Unfaded_Icon.png/50px-Plate_Armour_PlusOne_Unfaded_Icon.png",
+    "price": 800,
+    "weight": 20,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Superior Plate",
+        "src": "https://bg3.wiki/wiki/Superior_Plate_(-1)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "heavy",
+    "armorClass": "19"
+  },
+  {
+    "name": "Protective Plate",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Protective_Plate",
+    "image": "https://bg3.wiki/w/images/thumb/e/eb/Plate_Armour_Unfaded_Icon.png/50px-Plate_Armour_Unfaded_Icon.png",
+    "price": 1000,
+    "weight": 20,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Grants Resistance to Necrotic damage",
+        "image": "https://bg3.wiki/w/images/thumb/3/39/Necrotic_Damage_Icon.png/25px-Necrotic_Damage_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Does not give disadvantage on stealth checks.",
+        "type": "list"
+      }
+    ],
+    "armorType": "heavy",
+    "armorClass": "18",
+    "location": {
+      "act": 2,
+      "name": "Protective Plate",
+      "location": "House of Healing"
+    }
+  },
+  {
+    "name": "Ring Mail Armour +1",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Ring_Mail_Armour_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/5/5a/Ring_Mail_Armour_PlusOne_Unfaded_Icon.png/50px-Ring_Mail_Armour_PlusOne_Unfaded_Icon.png",
+    "price": 200,
+    "weight": 17,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Body Aid",
+        "src": "https://bg3.wiki/wiki/Body_Aid",
+        "type": "passive"
+      }
+    ],
+    "armorType": "heavy",
+    "armorClass": "15"
+  },
+  {
+    "name": "Splint Armour +1",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Splint_Armour_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/8/85/Splint_Mail_PlusOne_Unfaded_Icon.png/50px-Splint_Mail_PlusOne_Unfaded_Icon.png",
+    "price": 480,
+    "weight": 19,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Superior Plate",
+        "src": "https://bg3.wiki/wiki/Superior_Plate_(-1)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "heavy",
+    "armorClass": "18"
+  },
+  {
+    "name": "Armour of Devotion",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Armour_of_Devotion",
+    "image": "https://bg3.wiki/w/images/thumb/8/82/Armour_of_Devotion_Unfaded_Icon.png/50px-Armour_of_Devotion_Unfaded_Icon.png",
+    "price": 3200,
+    "weight": 20,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Eternal Devotion",
+        "src": "https://bg3.wiki/wiki/Eternal_Devotion",
+        "image": "https://bg3.wiki/w/images/thumb/0/0d/Eternal_Devotion_Icon.webp/40px-Eternal_Devotion_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "heavy",
+    "armorClass": "18",
+    "location": {
+      "act": 2,
+      "name": "Armour of Devotion",
+      "location": "Moonrise Tower"
+    }
+  },
+  {
+    "name": "Cerebral Citadel Armour",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Cerebral_Citadel_Armour",
+    "image": "https://bg3.wiki/w/images/thumb/3/3c/Cerebral_Citadel_Armour_Unfaded_Icon.png/50px-Cerebral_Citadel_Armour_Unfaded_Icon.png",
+    "price": 3200,
+    "weight": 20,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Frightened Immunity",
+        "src": "https://bg3.wiki/wiki/Frightened_Immunity",
+        "type": "passive"
+      },
+      {
+        "name": "Illithid Protection",
+        "src": "https://bg3.wiki/wiki/Illithid_Protection",
+        "type": "passive"
+      }
+    ],
+    "armorType": "heavy",
+    "armorClass": "18",
+    "location": {
+      "act": 3,
+      "name": "Cerebral Citadel Armour",
+      "location": "Emperor's Old Hideout"
+    }
+  },
+  {
+    "name": "Chain Mail +2",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Chain_Mail_%2B2",
+    "image": "https://bg3.wiki/w/images/thumb/8/8b/Chain_Mail_PlusTwo_Unfaded_Icon.png/50px-Chain_Mail_PlusTwo_Unfaded_Icon.png",
+    "price": 770,
+    "weight": 18,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Superior Material",
+        "src": "https://bg3.wiki/wiki/Superior_Material_(-2)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "heavy",
+    "armorClass": "18"
+  },
+  {
+    "name": "Dwarven Splintmail",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Dwarven_Splintmail",
+    "image": "https://bg3.wiki/w/images/thumb/8/85/Splint_Mail_PlusOne_Unfaded_Icon.png/50px-Splint_Mail_PlusOne_Unfaded_Icon.png",
+    "price": 1900,
+    "weight": 19,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Constitution +2 (Max 20)",
+        "image": "https://bg3.wiki/w/images/thumb/6/6b/Constitution_Small_Icon.png/25px-Constitution_Small_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Superior Plate",
+        "src": "https://bg3.wiki/wiki/Superior_Plate_(-1)",
+        "type": "passive"
+      },
+      {
+        "name": "Body Aid",
+        "src": "https://bg3.wiki/wiki/Body_Aid",
+        "type": "passive"
+      }
+    ],
+    "armorType": "heavy",
+    "armorClass": "19",
+    "location": {
+      "act": 2,
+      "name": "Dwarven Splintmail",
+      "location": "Moonrise Tower"
+    }
+  },
+  {
+    "name": "Flawed Helldusk Armour",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Flawed_Helldusk_Armour",
+    "image": "https://bg3.wiki/w/images/thumb/2/24/Flawed_Helldusk_Armour_Unfaded_Icon.png/50px-Flawed_Helldusk_Armour_Unfaded_Icon.png",
+    "price": 3200,
+    "weight": 20,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Lesser Infernal Retribution",
+        "src": "https://bg3.wiki/wiki/Lesser_Infernal_Retribution",
+        "type": "passive"
+      },
+      {
+        "name": "Superior Plate",
+        "src": "https://bg3.wiki/wiki/Superior_Plate_(-1)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "heavy",
+    "armorClass": "18",
+    "location": {
+      "act": 2,
+      "name": "Flawed Helldusk Armour",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Plate Armour +2",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Plate_Armour_%2B2",
+    "image": "https://bg3.wiki/w/images/thumb/a/a6/Plate_Armour_PlusTwo_Unfaded_Icon.png/50px-Plate_Armour_PlusTwo_Unfaded_Icon.png",
+    "price": 2400,
+    "weight": 20,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Exceptional Plate",
+        "src": "https://bg3.wiki/wiki/Exceptional_Plate",
+        "type": "passive"
+      }
+    ],
+    "armorType": "heavy",
+    "armorClass": "20"
+  },
+  {
+    "name": "Ring Mail Armour +2",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Ring_Mail_Armour_%2B2",
+    "image": "https://bg3.wiki/w/images/thumb/1/17/Ring_Mail_Armour_PlusTwo_Unfaded_Icon.png/50px-Ring_Mail_Armour_PlusTwo_Unfaded_Icon.png",
+    "price": 600,
+    "weight": 17,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Superior Material",
+        "src": "https://bg3.wiki/wiki/Superior_Material_(-1)",
+        "type": "passive"
+      },
+      {
+        "name": "Body Aid",
+        "src": "https://bg3.wiki/wiki/Body_Aid",
+        "type": "passive"
+      }
+    ],
+    "armorType": "heavy",
+    "armorClass": "16"
+  },
+  {
+    "name": "Rippling Force Mail",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Rippling_Force_Mail",
+    "image": "https://bg3.wiki/w/images/thumb/f/fa/Rippling_Force_Mail_Unfaded_Icon.png/50px-Rippling_Force_Mail_Unfaded_Icon.png",
+    "price": 1000,
+    "weight": 18,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Force Absorption",
+        "src": "https://bg3.wiki/wiki/Force_Absorption",
+        "type": "passive"
+      }
+    ],
+    "armorType": "heavy",
+    "armorClass": "17",
+    "location": {
+      "act": 2,
+      "name": "Rippling Force Mail",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Splint Armour +2",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Splint_Armour_%2B2",
+    "image": "https://bg3.wiki/w/images/thumb/d/d8/Splint_Armour_PlusTwo_Unfaded_Icon.png/50px-Splint_Armour_PlusTwo_Unfaded_Icon.png",
+    "price": 1450,
+    "weight": 19,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Superior Plate",
+        "src": "https://bg3.wiki/wiki/Superior_Plate_(-1)",
+        "type": "passive"
+      },
+      {
+        "name": "Body Aid",
+        "src": "https://bg3.wiki/wiki/Body_Aid",
+        "type": "passive"
+      }
+    ],
+    "armorType": "heavy",
+    "armorClass": "19"
+  },
+  {
+    "name": "Adamantine Splint Armour",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Adamantine_Splint_Armour",
+    "image": "https://bg3.wiki/w/images/thumb/2/20/Adamantine_Splint_Mail_Unfaded_Icon.png/50px-Adamantine_Splint_Mail_Unfaded_Icon.png",
+    "price": 3800,
+    "weight": 19,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Attackers can't land Critical Hits on the wearer.",
+        "type": "list"
+      },
+      {
+        "name": "Magical Plate",
+        "src": "https://bg3.wiki/wiki/Magical_Plate_(-2)",
+        "type": "passive"
+      },
+      {
+        "name": "Intense Adamantine Backlash",
+        "src": "https://bg3.wiki/wiki/Intense_Adamantine_Backlash",
+        "type": "passive"
+      }
+    ],
+    "armorType": "heavy",
+    "armorClass": "18",
+    "location": {
+      "act": 1,
+      "name": "Adamantine Splint Armour",
+      "location": "Forged in The Adamantine Forge with a Splint Mould and Mithral Ore.",
+      "area": "The Adamantine Forge"
+    }
+  },
+  {
+    "name": "Armour of Persistence",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Armour_of_Persistence",
+    "image": "https://bg3.wiki/w/images/thumb/6/61/Armour_of_Persistence_Unfaded_Icon.png/50px-Armour_of_Persistence_Unfaded_Icon.png",
+    "price": 6400,
+    "weight": 20,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Magical Plate",
+        "src": "https://bg3.wiki/wiki/Magical_Plate_(-2)",
+        "type": "passive"
+      },
+      {
+        "name": "Legendary Persistence",
+        "src": "https://bg3.wiki/wiki/Legendary_Persistence",
+        "type": "passive"
+      }
+    ],
+    "armorType": "heavy",
+    "armorClass": "20",
+    "location": {
+      "act": 3,
+      "name": "Armour of Persistence",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Blackguard's Plate",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Blackguard%27s_Plate",
+    "image": "https://bg3.wiki/w/images/thumb/a/a6/Plate_Armour_PlusTwo_Unfaded_Icon.png/50px-Plate_Armour_PlusTwo_Unfaded_Icon.png",
+    "price": 6400,
+    "weight": 20,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Advantage on Wisdom  Saving throws.",
+        "image": "https://bg3.wiki/w/images/thumb/f/fc/Advantage_Icon.png/35px-Advantage_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Magical Plate",
+        "src": "https://bg3.wiki/wiki/Magical_Plate_(-1)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "heavy",
+    "armorClass": "19",
+    "location": {
+      "act": 3,
+      "name": "Blackguard's Plate",
+      "location": "Murder Tribunal"
+    }
+  },
+  {
+    "name": "Emblazoned Plate of the Marshal",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Emblazoned_Plate_of_the_Marshal",
+    "image": "https://bg3.wiki/w/images/thumb/0/0e/Emblazoned_Plate_of_the_Marshal_Unfaded_Icon.png/50px-Emblazoned_Plate_of_the_Marshal_Unfaded_Icon.png",
+    "price": 6400,
+    "weight": 20,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Fire Shield",
+        "src": "https://bg3.wiki/wiki/Fire_Shield",
+        "image": "https://bg3.wiki/w/images/thumb/e/e0/Fire_Shield_Icon.webp/40px-Fire_Shield_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Magical Plate",
+        "src": "https://bg3.wiki/wiki/Magical_Plate_(-2)",
+        "type": "passive"
+      },
+      {
+        "name": "Endurance by Fire",
+        "src": "https://bg3.wiki/wiki/Endurance_by_Fire",
+        "type": "passive"
+      }
+    ],
+    "armorType": "heavy",
+    "armorClass": "19",
+    "location": {
+      "act": 3,
+      "name": "Emblazoned Plate of the Marshal",
+      "location": "Wyrm's Rock"
+    }
+  },
+  {
+    "name": "Reaper's Embrace",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Reaper%27s_Embrace",
+    "image": "https://bg3.wiki/w/images/thumb/c/c9/Reaper%27s_Embrace_Unfaded_Icon.png/50px-Reaper%27s_Embrace_Unfaded_Icon.png",
+    "price": 6400,
+    "weight": 20,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Howl of the Dead",
+        "src": "https://bg3.wiki/wiki/Howl_of_the_Dead",
+        "image": "https://bg3.wiki/w/images/thumb/5/51/Howl_of_the_Dead_Icon.webp/40px-Howl_of_the_Dead_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Magical Plate",
+        "src": "https://bg3.wiki/wiki/Magical_Plate_(-2)",
+        "type": "passive"
+      },
+      {
+        "name": "Reaper's Rigidity",
+        "src": "https://bg3.wiki/wiki/Reaper%27s_Rigidity",
+        "image": "https://bg3.wiki/w/images/thumb/a/a0/Reaper%27s_Rigidity_Icon.webp/40px-Reaper%27s_Rigidity_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "heavy",
+    "armorClass": "19",
+    "location": {
+      "act": 2,
+      "name": "Reaper's Embrace",
+      "location": "Moonrise Tower"
+    }
+  },
+  {
+    "name": "Helldusk Armour",
+    "type": "Armour",
+    "url": "https://bg3.wiki/wiki/Helldusk_Armour",
+    "image": "https://bg3.wiki/w/images/thumb/a/ae/Helldusk_Armour_Unfaded_Icon.png/50px-Helldusk_Armour_Unfaded_Icon.png",
+    "price": 8000,
+    "weight": 20,
+    "rarity": "legendary",
+    "effects": [
+      {
+        "name": "Fly",
+        "src": "https://bg3.wiki/wiki/Fly_(bonus_action)",
+        "image": "https://bg3.wiki/w/images/thumb/f/f3/Fly_Icon.webp/40px-Fly_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Helldusk Armour",
+        "src": "https://bg3.wiki/wiki/Helldusk_Armour_(passive_feature)",
+        "type": "passive"
+      },
+      {
+        "name": "Infernal Retribution",
+        "src": "https://bg3.wiki/wiki/Infernal_Retribution",
+        "type": "passive"
+      },
+      {
+        "name": "Prime Aegis of Fire",
+        "src": "https://bg3.wiki/wiki/Prime_Aegis_of_Fire",
+        "type": "passive"
+      }
+    ],
+    "armorType": "heavy",
+    "armorClass": "21",
+    "location": {
+      "act": 3,
+      "name": "Helldusk Armour",
+      "location": "House of Hope"
+    }
+  }
+]

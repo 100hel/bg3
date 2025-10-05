@@ -1,0 +1,1376 @@
+[
+  {
+    "name": "Bracing Band",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Bracing_Band",
+    "image": "https://bg3.wiki/w/images/thumb/a/ac/Ring_E_Silver_A_1_Unfaded_Icon.png/50px-Ring_E_Silver_A_1_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Personal Space",
+        "src": "https://bg3.wiki/wiki/Personal_Space",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Bracing Band",
+      "location": "Optional Quest Reward by Sergeant Thrinn.",
+      "area": "Grymforge"
+    }
+  },
+  {
+    "name": "Callous Glow Ring",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Callous_Glow_Ring",
+    "image": "https://bg3.wiki/w/images/thumb/5/51/Ring_E_Gold_A_1_Unfaded_Icon.png/50px-Ring_E_Gold_A_1_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Callous Glow",
+        "src": "https://bg3.wiki/wiki/Callous_Glow",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Callous Glow Ring",
+      "location": "Gauntlet of Shar"
+    }
+  },
+  {
+    "name": "Caustic Band",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Caustic_Band",
+    "image": "https://bg3.wiki/w/images/thumb/f/fb/Ring_F_Silver_A_1_Unfaded_Icon.png/50px-Ring_F_Silver_A_1_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Malefic Excretion",
+        "src": "https://bg3.wiki/wiki/Malefic_Excretion",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Caustic Band",
+      "location": "Sold by Derryth Bonecloak. 💰",
+      "area": "Myconid Colony"
+    }
+  },
+  {
+    "name": "Coruscation Ring",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Coruscation_Ring",
+    "image": "https://bg3.wiki/w/images/thumb/d/d1/Ring_A_Simple_Gold_1_Unfaded_Icon.png/50px-Ring_A_Simple_Gold_1_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Arcane Radiance",
+        "src": "https://bg3.wiki/wiki/Arcane_Radiance",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Coruscation Ring",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Crusher's Ring",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Crusher%27s_Ring",
+    "image": "https://bg3.wiki/w/images/thumb/1/1f/Crushers_Ring_Unfaded_Icon.png/50px-Crushers_Ring_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Movement Speed increased by 3m / 10ft.",
+        "type": "list"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Crusher's Ring",
+      "location": "Dropped as loot by Crusher or steal it when he makes you kiss his foot. 🎁",
+      "area": "Goblin Camp"
+    }
+  },
+  {
+    "name": "Djinni Ring",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Djinni_Ring",
+    "image": "https://bg3.wiki/w/images/thumb/d/dd/Ring_D_1_Unfaded_Icon.png/50px-Ring_D_1_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Mage Hand",
+        "src": "https://bg3.wiki/wiki/Mage_Hand",
+        "image": "https://bg3.wiki/w/images/thumb/f/f9/Mage_Hand_Icon.webp/40px-Mage_Hand_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Djinni Ring",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Eversight Ring",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Eversight_Ring",
+    "image": "https://bg3.wiki/w/images/thumb/c/c8/Ring_I_Silver_A_1_Unfaded_Icon.png/50px-Ring_I_Silver_A_1_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Blind Immunity",
+        "src": "https://bg3.wiki/wiki/Blind_Immunity",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Eversight Ring",
+      "location": "House of Healing"
+    }
+  },
+  {
+    "name": "Explorer's Ring",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Explorer%27s_Ring",
+    "image": "https://bg3.wiki/w/images/thumb/8/81/Explorers_Ring_Unfaded_Icon.png/50px-Explorers_Ring_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Nature +1",
+        "image": "https://bg3.wiki/w/images/thumb/f/fe/Nature_Icon.png/25px-Nature_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Survival +1",
+        "image": "https://bg3.wiki/w/images/thumb/2/2d/Survival_Icon.png/25px-Survival_Icon.png",
+        "type": "list"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Explorer's Ring",
+      "location": "Found on a skeleton atop the stones surrounding the Bibberbang field north of the Dread Hollow.",
+      "area": "Underdark"
+    }
+  },
+  {
+    "name": "Family Ring",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Family_Ring",
+    "image": "https://bg3.wiki/w/images/thumb/6/61/Ring_A_Gem_A_Gold_1_Unfaded_Icon.png/50px-Ring_A_Gem_A_Gold_1_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Death Saving Throws +2",
+        "type": "list"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Family Ring",
+      "location": "Ruined Battlefield"
+    }
+  },
+  {
+    "name": "Firzu's Ring of Trading",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Firzu%27s_Ring_of_Trading",
+    "image": "https://bg3.wiki/w/images/thumb/7/7e/Ring_I_Unfaded_Icon.png/50px-Ring_I_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Deception +1",
+        "image": "https://bg3.wiki/w/images/thumb/1/1c/Deception_Icon.png/25px-Deception_Icon.png",
+        "type": "list"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Firzu's Ring of Trading",
+      "location": "House of Healing"
+    }
+  },
+  {
+    "name": "Mage's Friend",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Mage%27s_Friend",
+    "image": "https://bg3.wiki/w/images/thumb/5/5a/Ring_C_Silver_A_Unfaded_Icon.png/50px-Ring_C_Silver_A_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Arcana +1",
+        "image": "https://bg3.wiki/w/images/thumb/a/af/Arcana_Icon.png/25px-Arcana_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Religion +1",
+        "image": "https://bg3.wiki/w/images/thumb/1/1a/Religion_Icon.png/25px-Religion_Icon.png",
+        "type": "list"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Mage's Friend",
+      "location": "Found in a chest at the foot of the bed on the 4th floor.",
+      "area": "Arcane Tower"
+    }
+  },
+  {
+    "name": "Poisoner's Ring",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Poisoner%27s_Ring",
+    "image": "https://bg3.wiki/w/images/thumb/9/96/Ring_G_Gold_A_1_Unfaded_Icon.png/50px-Ring_G_Gold_A_1_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Virulent Venom",
+        "src": "https://bg3.wiki/wiki/Virulent_Venom",
+        "image": "https://bg3.wiki/w/images/thumb/0/01/Virulent_Venom_Icon.webp/40px-Virulent_Venom_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Poisoner's Ring",
+      "location": "Moonrise Towers"
+    }
+  },
+  {
+    "name": "Ring of Absolute Force",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Ring_of_Absolute_Force",
+    "image": "https://bg3.wiki/w/images/thumb/a/a3/Ring_of_Absolute_Force_Unfaded_Icon.png/50px-Ring_of_Absolute_Force_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Thunderwave",
+        "src": "https://bg3.wiki/wiki/Thunderwave",
+        "image": "https://bg3.wiki/w/images/thumb/0/04/Thunderwave_Icon.webp/40px-Thunderwave_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Absolute's Tempest",
+        "src": "https://bg3.wiki/wiki/Absolute%27s_Tempest",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Ring of Absolute Force",
+      "location": "Dropped as loot by Sergeant Thrinn. 🎁",
+      "area": "Grymforge"
+    }
+  },
+  {
+    "name": "Ring of Colour Spray",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Ring_of_Colour_Spray",
+    "image": "https://bg3.wiki/w/images/thumb/f/f4/Ring_D_Unfaded_Icon.png/50px-Ring_D_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Colour Spray",
+        "src": "https://bg3.wiki/wiki/Colour_Spray",
+        "image": "https://bg3.wiki/w/images/thumb/2/24/Colour_Spray_Icon.webp/40px-Colour_Spray_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Ring of Colour Spray",
+      "location": "Found in the Harpy's' Nest.",
+      "area": "Secluded Cove"
+    }
+  },
+  {
+    "name": "Ring of Elemental Infusion",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Ring_of_Elemental_Infusion",
+    "image": "https://bg3.wiki/w/images/thumb/2/2b/Ring_H_Gold_A_1_Unfaded_Icon.png/50px-Ring_H_Gold_A_1_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Elemental Infusion",
+        "src": "https://bg3.wiki/wiki/Elemental_Infusion",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Ring of Elemental Infusion",
+      "location": "Dropped as loot by Gish Umr'a'ac. 🎁",
+      "area": "Crèche Y'llek"
+    }
+  },
+  {
+    "name": "Ring of Flinging",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Ring_of_Flinging",
+    "image": "https://bg3.wiki/w/images/thumb/5/5a/Ring_C_Silver_A_Unfaded_Icon.png/50px-Ring_C_Silver_A_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Throwing Boost",
+        "src": "https://bg3.wiki/wiki/Throwing_Boost",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Ring of Flinging",
+      "location": "Sold by Arron. 💰",
+      "area": "Druid Grove"
+    }
+  },
+  {
+    "name": "Ring of Geniality",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Ring_of_Geniality",
+    "image": "https://bg3.wiki/w/images/thumb/5/58/Ring_H_Silver_A_1_Unfaded_Icon.png/50px-Ring_H_Silver_A_1_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Persuasion +1",
+        "image": "https://bg3.wiki/w/images/thumb/f/f7/Persuasion_Icon.png/25px-Persuasion_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Deception +1",
+        "image": "https://bg3.wiki/w/images/thumb/1/1c/Deception_Icon.png/25px-Deception_Icon.png",
+        "type": "list"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Ring of Geniality",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Ring of Jumping",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Ring_of_Jumping",
+    "image": "https://bg3.wiki/w/images/thumb/3/37/Ring_of_Jumping_Unfaded_Icon.png/50px-Ring_of_Jumping_Unfaded_Icon.png",
+    "price": 55,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Enhance Leap",
+        "src": "https://bg3.wiki/wiki/Enhance_Leap",
+        "image": "https://bg3.wiki/w/images/thumb/4/46/Enhance_Leap_Icon.webp/40px-Enhance_Leap_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Ring of Jumping",
+      "location": "Sold by Derryth Bonecloak. 💰",
+      "area": "Myconid Colony"
+    }
+  },
+  {
+    "name": "Ring of Mental Inhibition",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Ring_of_Mental_Inhibition",
+    "image": "https://bg3.wiki/w/images/thumb/1/14/Ring_B_1_Unfaded_Icon.png/50px-Ring_B_1_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Mental Inhibition",
+        "src": "https://bg3.wiki/wiki/Mental_Inhibition",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Ring of Mental Inhibition",
+      "location": "Shadow-Cursed Lands"
+    }
+  },
+  {
+    "name": "Ring of Salving",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Ring_of_Salving",
+    "image": "https://bg3.wiki/w/images/thumb/e/e9/Ring_D_Silver_A_1_Unfaded_Icon.png/50px-Ring_D_Silver_A_1_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Saviour's Allure",
+        "src": "https://bg3.wiki/wiki/Saviour%27s_Allure",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Ring of Salving",
+      "location": "Sold by Omeluum. 💰",
+      "area": "Myconid Colony"
+    }
+  },
+  {
+    "name": "Ring of Self Immolation",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Ring_of_Self_Immolation",
+    "image": "https://bg3.wiki/w/images/thumb/5/5a/Ring_C_Silver_A_Unfaded_Icon.png/50px-Ring_C_Silver_A_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Self Immolation",
+        "src": "https://bg3.wiki/wiki/Self_Immolation",
+        "image": "https://bg3.wiki/w/images/thumb/7/70/Self_Immolation_Icon.webp/40px-Self_Immolation_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Ring of Self Immolation",
+      "location": "Ruined Battlefield"
+    }
+  },
+  {
+    "name": "Ring of Shadows",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Ring_of_Shadows",
+    "image": "https://bg3.wiki/w/images/thumb/5/5f/Ring_I_Gold_A_1_Unfaded_Icon.png/50px-Ring_I_Gold_A_1_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Pass Without Trace",
+        "src": "https://bg3.wiki/wiki/Pass_Without_Trace",
+        "image": "https://bg3.wiki/w/images/thumb/2/2b/Pass_Without_Trace_Icon.webp/40px-Pass_Without_Trace_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Ring of Shadows",
+      "location": "Shadow-Cursed Lands"
+    }
+  },
+  {
+    "name": "Ring of Spiteful Thunder",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Ring_of_Spiteful_Thunder",
+    "image": "https://bg3.wiki/w/images/thumb/b/bf/Ring_D_Gold_A_1_Unfaded_Icon.png/50px-Ring_D_Gold_A_1_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Spiteful Thunder",
+        "src": "https://bg3.wiki/wiki/Spiteful_Thunder",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Ring of Spiteful Thunder",
+      "location": "Moonrise Towers"
+    }
+  },
+  {
+    "name": "Seemingly Gleaming Ring",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Seemingly_Gleaming_Ring",
+    "image": "https://bg3.wiki/w/images/thumb/f/f2/Ring_H_1_Unfaded_Icon.png/50px-Ring_H_1_Unfaded_Icon.png",
+    "price": 45,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Charisma  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Wisdom  Saving throws -1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Seemingly Gleaming Ring",
+      "location": "Wyrm's Crossing"
+    }
+  },
+  {
+    "name": "Shadow Blade Ring",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Shadow_Blade_Ring",
+    "image": "https://bg3.wiki/w/images/thumb/d/dd/Ring_D_1_Unfaded_Icon.png/50px-Ring_D_1_Unfaded_Icon.png",
+    "price": 105,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Shadow Blade",
+        "src": "https://bg3.wiki/wiki/Shadow_Blade",
+        "image": "https://bg3.wiki/w/images/thumb/6/6e/Shadow_Blade_Icon.webp/40px-Shadow_Blade_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Shadow Blade Ring",
+      "location": "Shadow-Cursed Lands"
+    }
+  },
+  {
+    "name": "Shadow-Cloaked Ring",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Shadow-Cloaked_Ring",
+    "image": "https://bg3.wiki/w/images/thumb/4/42/Ring_B_Gem_B_Gold_1_Unfaded_Icon.png/50px-Ring_B_Gem_B_Gold_1_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Shadowthief",
+        "src": "https://bg3.wiki/wiki/Shadowthief",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Shadow-Cloaked Ring",
+      "location": "Ruined Battlefield"
+    }
+  },
+  {
+    "name": "Shapeshifter's Boon Ring",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Shapeshifter%27s_Boon_Ring",
+    "image": "https://bg3.wiki/w/images/thumb/8/8c/Ring_B_Gold_A_1_Unfaded_Icon.png/50px-Ring_B_Gold_A_1_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Shapeshifter's Boon",
+        "src": "https://bg3.wiki/wiki/Shapeshifter%27s_Boon",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Shapeshifter's Boon Ring",
+      "location": "Dropped as loot by the Strange Ox. 🎁",
+      "area": "Druid Grove"
+    }
+  },
+  {
+    "name": "Smuggler's Ring",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Smuggler%27s_Ring",
+    "image": "https://bg3.wiki/w/images/thumb/c/ce/Ring_I_1_Unfaded_Icon.png/50px-Ring_I_1_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Stealth +2",
+        "image": "https://bg3.wiki/w/images/thumb/b/b9/Stealth_Icon.png/25px-Stealth_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Sleight of Hand +2",
+        "image": "https://bg3.wiki/w/images/thumb/4/46/Sleight_of_Hand_Icon.png/25px-Sleight_of_Hand_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Charisma -1",
+        "image": "https://bg3.wiki/w/images/thumb/8/8f/Charisma_Small_Icon.png/25px-Charisma_Small_Icon.png",
+        "type": "list"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Smuggler's Ring",
+      "location": "Found on a Skeleton, hidden in a bush on the lower path following the river, near the broken bridge section at The Risen Road.",
+      "area": "The Risen Road"
+    }
+  },
+  {
+    "name": "Snowburst Ring",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Snowburst_Ring",
+    "image": "https://bg3.wiki/w/images/thumb/6/61/Ring_A_Gem_A_Gold_1_Unfaded_Icon.png/50px-Ring_A_Gem_A_Gold_1_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Snowburst",
+        "src": "https://bg3.wiki/wiki/Snowburst",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Snowburst Ring",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Spurred Band",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Spurred_Band",
+    "image": "https://bg3.wiki/w/images/thumb/b/b9/Spurred_Band_Unfaded_Icon.png/50px-Spurred_Band_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Frantic Urgency",
+        "src": "https://bg3.wiki/wiki/Frantic_Urgency",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Spurred Band",
+      "location": "Found on a skeleton.",
+      "area": "Whispering Depths"
+    }
+  },
+  {
+    "name": "Strange Conduit Ring",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Strange_Conduit_Ring",
+    "image": "https://bg3.wiki/w/images/thumb/f/fb/Ring_F_Silver_A_1_Unfaded_Icon.png/50px-Ring_F_Silver_A_1_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Strange Conduit",
+        "src": "https://bg3.wiki/wiki/Strange_Conduit",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Strange Conduit Ring",
+      "location": "Found inside a chest in Inquisitor's Chamber.",
+      "area": "Crèche Y'llek"
+    }
+  },
+  {
+    "name": "Sunwalker's Gift",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Sunwalker%27s_Gift",
+    "image": "https://bg3.wiki/w/images/thumb/5/58/Ring_H_Silver_A_1_Unfaded_Icon.png/50px-Ring_H_Silver_A_1_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Sunwalker's Gift",
+        "src": "https://bg3.wiki/wiki/Sunwalker%27s_Gift_(passive_feature)",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Sunwalker's Gift",
+      "location": "Sold by Blurg. 💰",
+      "area": "Myconid Colony"
+    }
+  },
+  {
+    "name": "The Sparkswall",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/The_Sparkswall",
+    "image": "https://bg3.wiki/w/images/thumb/e/e2/The_Sparkswall_Unfaded_Icon.png/50px-The_Sparkswall_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Resistance to Lightning damage.",
+        "image": "https://bg3.wiki/w/images/thumb/3/31/Lightning_Damage_Icon.png/25px-Lightning_Damage_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Spark Blocker",
+        "src": "https://bg3.wiki/wiki/Spark_Blocker",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "The Sparkswall",
+      "location": "Found in a gilded chest in the Arcane Tower's basement.",
+      "area": "Arcane Tower"
+    }
+  },
+  {
+    "name": "The Whispering Promise",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/The_Whispering_Promise",
+    "image": "https://bg3.wiki/w/images/thumb/5/55/Ring_F_1_Unfaded_Icon.png/50px-Ring_F_1_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Blessed Mercy",
+        "src": "https://bg3.wiki/wiki/Blessed_Mercy",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "The Whispering Promise",
+      "location": "Sold by main Merchants, item in Merchant Item Pool. 💰",
+      "area": "Goblin Camp"
+    }
+  },
+  {
+    "name": "After Death Do Us Part",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/After_Death_Do_Us_Part",
+    "image": "https://bg3.wiki/w/images/thumb/3/3c/Partner_Ring_B_Unfaded_Icon.png/50px-Partner_Ring_B_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "After Death Do Us Part",
+        "src": "https://bg3.wiki/wiki/After_Death_Do_Us_Part_(passive_feature)",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "After Death Do Us Part",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Band of the Mystic Scoundrel",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Band_of_the_Mystic_Scoundrel",
+    "image": "https://bg3.wiki/w/images/thumb/5/51/Ring_E_Gold_A_1_Unfaded_Icon.png/50px-Ring_E_Gold_A_1_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Illusion Quickening",
+        "src": "https://bg3.wiki/wiki/Illusion_Quickening",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Band of the Mystic Scoundrel",
+      "location": "Jungle"
+    }
+  },
+  {
+    "name": "Fetish of Callarduran Smoothhands",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Fetish_of_Callarduran_Smoothhands",
+    "image": "https://bg3.wiki/w/images/thumb/8/83/Fetish_of_Callarduran_Smoothhands_Unfaded_Icon.png/50px-Fetish_of_Callarduran_Smoothhands_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Invisibility",
+        "src": "https://bg3.wiki/wiki/Invisibility_(spell)",
+        "image": "https://bg3.wiki/w/images/thumb/4/4e/Invisibility_spell_Icon.webp/40px-Invisibility_spell_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Invisibility",
+        "src": "https://bg3.wiki/wiki/Invisibility_(spell)",
+        "image": "https://bg3.wiki/w/images/thumb/4/4e/Invisibility_spell_Icon.webp/40px-Invisibility_spell_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Fetish of Callarduran Smoothhands",
+      "location": "Found on one of the dead deep gnomes that a pair of duergar are throwing into the lake.",
+      "area": "Grymforge"
+    }
+  },
+  {
+    "name": "Keepsake Ring",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Keepsake_Ring",
+    "image": "https://bg3.wiki/w/images/thumb/6/61/Ring_A_Gem_A_Gold_1_Unfaded_Icon.png/50px-Ring_A_Gem_A_Gold_1_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Dominate Beast",
+        "src": "https://bg3.wiki/wiki/Dominate_Beast",
+        "image": "https://bg3.wiki/w/images/thumb/8/83/Dominate_Beast_Icon.webp/40px-Dominate_Beast_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Keepsake Ring",
+      "location": "Emperor's Old Hideout"
+    }
+  },
+  {
+    "name": "Ring of Arcane Synergy",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Ring_of_Arcane_Synergy",
+    "image": "https://bg3.wiki/w/images/thumb/5/5f/Ring_B_Silver_A_1_Unfaded_Icon.png/50px-Ring_B_Silver_A_1_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Synergetic Cantrips",
+        "src": "https://bg3.wiki/wiki/Synergetic_Cantrips",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Ring of Arcane Synergy",
+      "location": "Dropped as loot by Gish Far'Aag. 🎁",
+      "area": "Crèche Y'llek"
+    }
+  },
+  {
+    "name": "Ring of Blink",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Ring_of_Blink",
+    "image": "https://bg3.wiki/w/images/thumb/6/61/Ring_A_Gem_A_Gold_1_Unfaded_Icon.png/50px-Ring_A_Gem_A_Gold_1_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Blink",
+        "src": "https://bg3.wiki/wiki/Blink",
+        "image": "https://bg3.wiki/w/images/thumb/b/b3/Blink_Icon.webp/40px-Blink_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Ring of Blink",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Ring of Exalted Marrow",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Ring_of_Exalted_Marrow",
+    "image": "https://bg3.wiki/w/images/thumb/f/fb/Ring_of_Exalted_Marrow_Unfaded_Icon.png/50px-Ring_of_Exalted_Marrow_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Exhort the Risen",
+        "src": "https://bg3.wiki/wiki/Exhort_the_Risen",
+        "image": "https://bg3.wiki/w/images/thumb/5/5e/Command_Halt_Undead_Icon.webp/40px-Command_Halt_Undead_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Ghoulish Touch",
+        "src": "https://bg3.wiki/wiki/Ghoulish_Touch",
+        "image": "https://bg3.wiki/w/images/thumb/3/34/Generic_Physical_Icon.webp/40px-Generic_Physical_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Ring of Exalted Marrow",
+      "location": "Moonrise Tower"
+    }
+  },
+  {
+    "name": "Ring of Free Action",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Ring_of_Free_Action",
+    "image": "https://bg3.wiki/w/images/thumb/d/df/Ring_of_Free_Action_Unfaded_Icon.png/50px-Ring_of_Free_Action_Unfaded_Icon.png",
+    "price": 160,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Unwavering",
+        "src": "https://bg3.wiki/wiki/Unwavering",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Ring of Free Action",
+      "location": "Moonrise Tower"
+    }
+  },
+  {
+    "name": "Ring of Mind-Shielding",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Ring_of_Mind-Shielding",
+    "image": "https://bg3.wiki/w/images/thumb/8/85/Ring_G_Silver_A_1_Unfaded_Icon.png/50px-Ring_G_Silver_A_1_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Shelter",
+        "src": "https://bg3.wiki/wiki/Shelter",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Ring of Mind-Shielding",
+      "location": "Sold by Omeluum or by trading information about the Nautiloid. 💰",
+      "area": "Myconid Colony"
+    }
+  },
+  {
+    "name": "Ring of Poison Resistance",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Ring_of_Poison_Resistance",
+    "image": "https://bg3.wiki/w/images/thumb/1/13/Ring_G_1_Unfaded_Icon.png/50px-Ring_G_1_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Resistance to Poison damage.",
+        "image": "https://bg3.wiki/w/images/thumb/5/55/Poison_Damage_Icon.png/25px-Poison_Damage_Icon.png",
+        "type": "list"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Ring of Poison Resistance",
+      "location": "Found on a skeleton inside a sarcophagus just before the Worg Pens.",
+      "area": "Shattered Sanctum"
+    }
+  },
+  {
+    "name": "Ring of Protection",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Ring_of_Protection",
+    "image": "https://bg3.wiki/w/images/thumb/1/10/Ring_of_Protection_Unfaded_Icon.png/50px-Ring_of_Protection_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Armour Class +1",
+        "image": "https://bg3.wiki/w/images/thumb/a/ae/Armour_Class_Icon.png/25px-Armour_Class_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Saving throw +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Ring of Protection",
+      "location": "Quest Reward by Mol.",
+      "area": "Druid Grove"
+    }
+  },
+  {
+    "name": "Ring of Truthfulness",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Ring_of_Truthfulness",
+    "image": "https://bg3.wiki/w/images/thumb/b/b7/Ring_C_Gold_A_1_Unfaded_Icon.png/50px-Ring_C_Gold_A_1_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Ring of Veracity",
+        "src": "https://bg3.wiki/wiki/Ring_of_Veracity",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Ring of Truthfulness",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Ring of Twilight",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Ring_of_Twilight",
+    "image": "https://bg3.wiki/w/images/thumb/c/c8/Ring_I_Silver_A_1_Unfaded_Icon.png/50px-Ring_I_Silver_A_1_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Treader by Twilight",
+        "src": "https://bg3.wiki/wiki/Treader_by_Twilight",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Ring of Twilight",
+      "location": "Ruined Battlefield"
+    }
+  },
+  {
+    "name": "Risky Ring",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Risky_Ring",
+    "image": "https://bg3.wiki/w/images/thumb/5/51/Ring_E_Gold_A_1_Unfaded_Icon.png/50px-Ring_E_Gold_A_1_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Risky Attack",
+        "src": "https://bg3.wiki/wiki/Risky_Attack",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Risky Ring",
+      "location": "Moonrise Tower"
+    }
+  },
+  {
+    "name": "Shifting Corpus Ring",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Shifting_Corpus_Ring",
+    "image": "https://bg3.wiki/w/images/thumb/d/d1/Ring_A_Simple_Gold_1_Unfaded_Icon.png/50px-Ring_A_Simple_Gold_1_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Invisibility",
+        "src": "https://bg3.wiki/wiki/Invisibility_(spell)",
+        "image": "https://bg3.wiki/w/images/thumb/4/4e/Invisibility_spell_Icon.webp/40px-Invisibility_spell_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Invisibility",
+        "src": "https://bg3.wiki/wiki/Invisibility_(spell)",
+        "image": "https://bg3.wiki/w/images/thumb/4/4e/Invisibility_spell_Icon.webp/40px-Invisibility_spell_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Blur",
+        "src": "https://bg3.wiki/wiki/Blur",
+        "image": "https://bg3.wiki/w/images/thumb/0/0d/Blur_Icon.webp/40px-Blur_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Shifting Corpus Ring",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Till Death Do Us Part",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Till_Death_Do_Us_Part",
+    "image": "https://bg3.wiki/w/images/thumb/6/60/Partner_Ring_A_Unfaded_Icon.png/50px-Partner_Ring_A_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Beacon of Hope",
+        "src": "https://bg3.wiki/wiki/Beacon_of_Hope",
+        "image": "https://bg3.wiki/w/images/thumb/5/5d/Beacon_of_Hope_Icon.webp/40px-Beacon_of_Hope_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Till Death Do Us Part",
+      "location": "Lady Jannath's Estate"
+    }
+  },
+  {
+    "name": "True Love's Caress",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/True_Love%27s_Caress",
+    "image": "https://bg3.wiki/w/images/thumb/1/14/Ring_B_1_Unfaded_Icon.png/50px-Ring_B_1_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Fond Caress",
+        "src": "https://bg3.wiki/wiki/Fond_Caress",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "True Love's Caress",
+      "location": "Shadow-Cursed Lands"
+    }
+  },
+  {
+    "name": "True Love's Embrace",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/True_Love%27s_Embrace",
+    "image": "https://bg3.wiki/w/images/thumb/1/14/Ring_B_1_Unfaded_Icon.png/50px-Ring_B_1_Unfaded_Icon.png",
+    "price": 70,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Intimate Embrace",
+        "src": "https://bg3.wiki/wiki/Intimate_Embrace",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "True Love's Embrace",
+      "location": "House of Healing"
+    }
+  },
+  {
+    "name": "Burnished Ring",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Burnished_Ring",
+    "image": "https://bg3.wiki/w/images/thumb/6/61/Ring_A_Gem_A_Gold_1_Unfaded_Icon.png/50px-Ring_A_Gem_A_Gold_1_Unfaded_Icon.png",
+    "price": 360,
+    "weight": 0.05,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Paralyzing Ray",
+        "src": "https://bg3.wiki/wiki/Paralyzing_Ray",
+        "image": "https://bg3.wiki/w/images/thumb/c/c1/Generic_Damage_Icon.webp/40px-Generic_Damage_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Burnished Ring",
+      "location": "House of Hope"
+    }
+  },
+  {
+    "name": "Crypt Lord Ring",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Crypt_Lord_Ring",
+    "image": "https://bg3.wiki/w/images/thumb/5/5f/Ring_I_Gold_A_1_Unfaded_Icon.png/50px-Ring_I_Gold_A_1_Unfaded_Icon.png",
+    "price": 1000,
+    "weight": 0.05,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Create Undead",
+        "src": "https://bg3.wiki/wiki/Create_Undead",
+        "image": "https://bg3.wiki/w/images/thumb/d/da/Create_Undead_Icon.webp/40px-Create_Undead_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Crypt Lord Ring",
+      "location": "Philgrave’s Mansion"
+    }
+  },
+  {
+    "name": "Killer's Sweetheart",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Killer%27s_Sweetheart",
+    "image": "https://bg3.wiki/w/images/thumb/5/5f/Ring_I_Gold_A_1_Unfaded_Icon.png/50px-Ring_I_Gold_A_1_Unfaded_Icon.png",
+    "price": 140,
+    "weight": 0.05,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Executioner",
+        "src": "https://bg3.wiki/wiki/Executioner",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Killer's Sweetheart",
+      "location": "Gauntlet of Shar"
+    }
+  },
+  {
+    "name": "Orphic Ring",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Orphic_Ring",
+    "image": "https://bg3.wiki/w/images/thumb/4/42/Ring_B_Gem_B_Gold_1_Unfaded_Icon.png/50px-Ring_B_Gem_B_Gold_1_Unfaded_Icon.png",
+    "price": 360,
+    "weight": 0.05,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Confusion",
+        "src": "https://bg3.wiki/wiki/Confusion",
+        "image": "https://bg3.wiki/w/images/thumb/7/7b/Confusion_Icon.webp/40px-Confusion_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Orphic Ring",
+      "location": "Astral Plane"
+    }
+  },
+  {
+    "name": "Ring of Evasion",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Ring_of_Evasion",
+    "image": "https://bg3.wiki/w/images/thumb/0/03/Ring_of_Evasion_Unfaded_Icon.png/50px-Ring_of_Evasion_Unfaded_Icon.png",
+    "price": 140,
+    "weight": 0.05,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Dextrous Evasion",
+        "src": "https://bg3.wiki/wiki/Dextrous_Evasion",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Ring of Evasion",
+      "location": "Given by Tara during the first Long Rest following completion of the Escape the Nautiloid quest (only when playing as the Gale Origin).",
+      "area": "Campsite"
+    }
+  },
+  {
+    "name": "Ring of Feywild Sparks",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Ring_of_Feywild_Sparks",
+    "image": "https://bg3.wiki/w/images/thumb/2/2b/Ring_H_Gold_A_1_Unfaded_Icon.png/50px-Ring_H_Gold_A_1_Unfaded_Icon.png",
+    "price": 140,
+    "weight": 0.05,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "You gain a +1 bonus to Spell Save DC.",
+        "type": "list"
+      },
+      {
+        "name": "Feywild Sparks",
+        "src": "https://bg3.wiki/wiki/Feywild_Sparks",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Ring of Feywild Sparks",
+      "location": "The Blushing Mermaid"
+    }
+  },
+  {
+    "name": "Ring of Regeneration",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Ring_of_Regeneration",
+    "image": "https://bg3.wiki/w/images/thumb/e/e2/Ring_of_Regeneration_Unfaded_Icon.png/50px-Ring_of_Regeneration_Unfaded_Icon.png",
+    "price": 360,
+    "weight": 0.05,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Combat Regeneration",
+        "src": "https://bg3.wiki/wiki/Combat_Regeneration",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Ring of Regeneration",
+      "location": "Sorcerous Sundries"
+    }
+  },
+  {
+    "name": "Guiding Light",
+    "type": "Rings",
+    "url": "https://bg3.wiki/wiki/Guiding_Light",
+    "image": "https://bg3.wiki/w/images/thumb/b/bf/Ring_D_Gold_A_1_Unfaded_Icon.png/50px-Ring_D_Gold_A_1_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.05,
+    "rarity": "story",
+    "effects": [
+      {
+        "name": "Light",
+        "src": "https://bg3.wiki/wiki/Light",
+        "image": "https://bg3.wiki/w/images/thumb/5/5c/Light_Icon.webp/40px-Light_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Guiding Light",
+      "location": "Dropped as loot by Bernard or given to you as a reward. 🎁",
+      "area": "Arcane Tower"
+    }
+  }
+]

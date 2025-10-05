@@ -1,0 +1,69 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "Aid",
+      "Cloud of Daggers",
+      "Darkness",
+      "Hold Person",
+      "Misty Step",
+      "Shadow Blade",
+      "Spike Growth",
+      "Spiritual Weapon"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Flaming Sphere",
+      "Heat Metal",
+      "Invisibility",
+      "Magic Weapon",
+      "Moonbeam",
+      "Scorching Ray",
+      "Silence"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Blindness",
+      "Blur",
+      "Calm Emotions",
+      "Crown of Madness",
+      "Detect Thoughts",
+      "Enhance Ability",
+      "Lesser Restoration",
+      "Mirror Image",
+      "Warding Bond",
+      "Web"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Arcane Lock",
+      "Enlarge/Reduce",
+      "Knock",
+      "Pass Without Trace",
+      "Protection from Poison",
+      "Ray of Enfeeblement",
+      "Shatter"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Barkskin",
+      "Branding Smite",
+      "Darkvision",
+      "Enthrall",
+      "Flame Blade",
+      "Gust of Wind",
+      "Melf's Acid Arrow",
+      "Phantasmal Force",
+      "Prayer of Healing",
+      "See Invisibility"
+    ]
+  }
+]

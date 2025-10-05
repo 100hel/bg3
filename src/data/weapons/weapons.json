@@ -1,0 +1,7062 @@
+[
+  {
+    "name": "Assassin's Shortsword",
+    "type": "Shortswords",
+    "url": "https://bg3.wiki/wiki/Assassin%27s_Shortsword",
+    "image": "https://bg3.wiki/w/images/thumb/2/27/Shortsword_PlusOne_Unfaded_Icon.png/50px-Shortsword_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Advantage on Stealth Checks.",
+        "image": "https://bg3.wiki/w/images/thumb/f/fc/Advantage_Icon.png/35px-Advantage_Icon.png",
+        "type": "list"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Assassin's Shortsword",
+      "location": "House of Healing"
+    }
+  },
+  {
+    "name": "Githyanki Shortsword (+1)",
+    "type": "Shortswords",
+    "url": "https://bg3.wiki/wiki/Githyanki_Shortsword_(%2B1)",
+    "image": "https://bg3.wiki/w/images/thumb/f/fe/Githyanki_Shortsword_Plus_One_Unfaded_Icon.png/50px-Githyanki_Shortsword_Plus_One_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Githyanki Shortsword (+1)",
+      "location": "Carried by numerous Githyanki",
+      "area": "Crèche Y'llek"
+    }
+  },
+  {
+    "name": "Render of Mind and Body",
+    "type": "Shortswords",
+    "url": "https://bg3.wiki/wiki/Render_of_Mind_and_Body",
+    "image": "https://bg3.wiki/w/images/thumb/2/27/Shortsword_PlusOne_Unfaded_Icon.png/50px-Shortsword_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Psychic Steel Virtuoso",
+        "src": "https://bg3.wiki/wiki/Psychic_Steel_Virtuoso",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Render of Mind and Body",
+      "location": "Moonrise Towers"
+    }
+  },
+  {
+    "name": "Shortsword +1",
+    "type": "Shortswords",
+    "url": "https://bg3.wiki/wiki/Shortsword_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/2/27/Shortsword_PlusOne_Unfaded_Icon.png/50px-Shortsword_PlusOne_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ]
+  },
+  {
+    "name": "Shortsword of First Blood",
+    "type": "Shortswords",
+    "url": "https://bg3.wiki/wiki/Shortsword_of_First_Blood",
+    "image": "https://bg3.wiki/w/images/thumb/2/27/Shortsword_PlusOne_Unfaded_Icon.png/50px-Shortsword_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Break the Unbroken",
+        "src": "https://bg3.wiki/wiki/Break_the_Unbroken",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d6"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Shortsword of First Blood",
+      "location": "Found on the corpse of an executed Deep Gnome in the Underdark, at the entrance of the Decrepit Village.",
+      "area": "Underdark"
+    }
+  },
+  {
+    "name": "Steelforged Sword",
+    "type": "Shortswords",
+    "url": "https://bg3.wiki/wiki/Steelforged_Sword",
+    "image": "https://bg3.wiki/w/images/thumb/2/27/Shortsword_PlusOne_Unfaded_Icon.png/50px-Shortsword_PlusOne_Unfaded_Icon.png",
+    "price": 60,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Steelforged Sword",
+      "location": "This weapon can be found in a locked chest in the abandoned workshop in the Blighted Village, across from the Ancient Rune Circle.",
+      "area": "Blighted Village"
+    }
+  },
+  {
+    "name": "Trepan (+1)",
+    "type": "Shortswords",
+    "url": "https://bg3.wiki/wiki/Trepan_(%2B1)",
+    "image": "https://bg3.wiki/w/images/thumb/8/8c/Trepan_Unfaded_Icon.png/50px-Trepan_Unfaded_Icon.png",
+    "price": 16,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Trephination",
+        "src": "https://bg3.wiki/wiki/Trephination",
+        "image": "https://bg3.wiki/w/images/thumb/2/25/Pierce_the_Weak_Icon.webp/40px-Pierce_the_Weak_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ]
+  },
+  {
+    "name": "Ambusher",
+    "type": "Shortswords",
+    "url": "https://bg3.wiki/wiki/Ambusher",
+    "image": "https://bg3.wiki/w/images/thumb/2/27/Shortsword_PlusOne_Unfaded_Icon.png/50px-Shortsword_PlusOne_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.9,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Sentinel Weapon",
+        "src": "https://bg3.wiki/wiki/Sentinel_Weapon",
+        "type": "passive"
+      },
+      {
+        "name": "Ambusher's Streak",
+        "src": "https://bg3.wiki/wiki/Ambusher%27s_Streak",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Ambusher",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Fleshrender",
+    "type": "Shortswords",
+    "url": "https://bg3.wiki/wiki/Fleshrender",
+    "image": "https://bg3.wiki/w/images/thumb/2/29/Fleshrender_Unfaded_Icon.png/50px-Fleshrender_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.9,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Part the Flesh",
+        "src": "https://bg3.wiki/wiki/Part_the_Flesh",
+        "image": "https://bg3.wiki/w/images/thumb/9/94/Part_the_Flesh_Icon.webp/40px-Part_the_Flesh_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Fleshrender",
+      "location": "Murder Tribunal"
+    }
+  },
+  {
+    "name": "Shortsword +2",
+    "type": "Shortswords",
+    "url": "https://bg3.wiki/wiki/Shortsword_%2B2",
+    "image": "https://bg3.wiki/w/images/thumb/8/8f/Shortsword_PlusTwo_Unfaded_Icon.png/50px-Shortsword_PlusTwo_Unfaded_Icon.png",
+    "price": 95,
+    "weight": 0.9,
+    "rarity": "rare",
+    "effects": [],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2"
+    ],
+    "damageType": [
+      "Piercing"
+    ]
+  },
+  {
+    "name": "Slicing Shortsword",
+    "type": "Shortswords",
+    "url": "https://bg3.wiki/wiki/Slicing_Shortsword",
+    "image": "https://bg3.wiki/w/images/thumb/2/27/Shortsword_PlusOne_Unfaded_Icon.png/50px-Shortsword_PlusOne_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.9,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Deepflesh Slice",
+        "src": "https://bg3.wiki/wiki/Deepflesh_Slice",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Slicing Shortsword",
+      "location": "Moonrise Tower"
+    }
+  },
+  {
+    "name": "Sword of Clutching Umbra",
+    "type": "Shortswords",
+    "url": "https://bg3.wiki/wiki/Sword_of_Clutching_Umbra",
+    "image": "https://bg3.wiki/w/images/thumb/2/27/Shortsword_PlusOne_Unfaded_Icon.png/50px-Shortsword_PlusOne_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.9,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Shadowsoaked Blow",
+        "src": "https://bg3.wiki/wiki/Shadowsoaked_Blow",
+        "image": "https://bg3.wiki/w/images/thumb/f/ff/Shadowsoaked_Blow_Icon.webp/40px-Shadowsoaked_Blow_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Sword of Clutching Umbra",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "The Baneful",
+    "type": "Shortswords",
+    "url": "https://bg3.wiki/wiki/The_Baneful",
+    "image": "https://bg3.wiki/w/images/thumb/f/fe/Githyanki_Shortsword_Plus_One_Unfaded_Icon.png/50px-Githyanki_Shortsword_Plus_One_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.9,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Favoured Weapon",
+        "src": "https://bg3.wiki/wiki/Favoured_Weapon",
+        "type": "passive"
+      },
+      {
+        "name": "Baneful Bond",
+        "src": "https://bg3.wiki/wiki/Baneful_Bond",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "The Baneful",
+      "location": "Sold by Blurg. 💰",
+      "area": "Myconid Colony"
+    }
+  },
+  {
+    "name": "Knife of the Undermountain King",
+    "type": "Shortswords",
+    "url": "https://bg3.wiki/wiki/Knife_of_the_Undermountain_King",
+    "image": "https://bg3.wiki/w/images/thumb/2/22/Knife_of_the_Undermountain_King_Unfaded_Icon.png/50px-Knife_of_the_Undermountain_King_Unfaded_Icon.png",
+    "price": 480,
+    "weight": 0.9,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Organ Rearranger",
+        "src": "https://bg3.wiki/wiki/Organ_Rearranger",
+        "type": "passive"
+      },
+      {
+        "name": "Shadow Blade",
+        "src": "https://bg3.wiki/wiki/Shadow_Blade_(passive_feature)",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Knife of the Undermountain King",
+      "location": "Sold by A'jak'nir Jeera. 💰",
+      "area": "Crèche Y'llek"
+    }
+  },
+  {
+    "name": "Sword of Life Stealing",
+    "type": "Shortswords",
+    "url": "https://bg3.wiki/wiki/Sword_of_Life_Stealing",
+    "image": "https://bg3.wiki/w/images/thumb/8/8f/Shortsword_PlusTwo_Unfaded_Icon.png/50px-Shortsword_PlusTwo_Unfaded_Icon.png",
+    "price": 480,
+    "weight": 0.9,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Life Stealing Critical",
+        "src": "https://bg3.wiki/wiki/Life_Stealing_Critical",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Sword of Life Stealing",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Crimson Mischief",
+    "type": "Shortswords",
+    "url": "https://bg3.wiki/wiki/Crimson_Mischief",
+    "image": "https://bg3.wiki/w/images/thumb/0/09/Crimson_Mischief_Item_Icon.png/50px-Crimson_Mischief_Item_Icon.png",
+    "price": 640,
+    "weight": 0.9,
+    "rarity": "legendary",
+    "effects": [
+      {
+        "name": "Prey Upon the Weak",
+        "src": "https://bg3.wiki/wiki/Prey_Upon_the_Weak",
+        "type": "passive"
+      },
+      {
+        "name": "Redvein Savagery",
+        "src": "https://bg3.wiki/wiki/Redvein_Savagery",
+        "type": "passive"
+      },
+      {
+        "name": "Crimson Weapon",
+        "src": "https://bg3.wiki/wiki/Crimson_Weapon",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2",
+      "1d4"
+    ],
+    "damageType": [
+      "Piercing",
+      "Necrotic"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Crimson Mischief",
+      "location": "The Temple of Bhaal"
+    }
+  },
+  {
+    "name": "Kurwin's Cauteriser",
+    "type": "Scimitars",
+    "url": "https://bg3.wiki/wiki/Kurwin%27s_Cauteriser",
+    "image": "https://bg3.wiki/w/images/thumb/1/1f/Scimitar_PlusOne_Unfaded_Icon.png/50px-Scimitar_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 1.35,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Cauteriser",
+        "src": "https://bg3.wiki/wiki/Cauteriser",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1",
+      "1d4"
+    ],
+    "damageType": [
+      "Slashing",
+      "Fire"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Kurwin's Cauteriser",
+      "location": "Graveyard"
+    }
+  },
+  {
+    "name": "Scimitar +1",
+    "type": "Scimitars",
+    "url": "https://bg3.wiki/wiki/Scimitar_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/1/1f/Scimitar_PlusOne_Unfaded_Icon.png/50px-Scimitar_PlusOne_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 1.35,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ]
+  },
+  {
+    "name": "Speedy Reply",
+    "type": "Scimitars",
+    "url": "https://bg3.wiki/wiki/Speedy_Reply",
+    "image": "https://bg3.wiki/w/images/thumb/e/e8/Speedy_Reply_Scimitar_Unfaded_Icon.png/50px-Speedy_Reply_Scimitar_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 1.35,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Nimble Attack",
+        "src": "https://bg3.wiki/wiki/Nimble_Attack",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d6"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Speedy Reply",
+      "location": "Found on the body of a dead caravan agent on The Risen Road, near the cave where gnolls are attacking the caravan's survivors.",
+      "area": "The Risen Road"
+    }
+  },
+  {
+    "name": "Sylvan Scimitar",
+    "type": "Scimitars",
+    "url": "https://bg3.wiki/wiki/Sylvan_Scimitar",
+    "image": "https://bg3.wiki/w/images/thumb/1/1f/Scimitar_PlusOne_Unfaded_Icon.png/50px-Scimitar_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 1.35,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Melee Caster",
+        "src": "https://bg3.wiki/wiki/Melee_Caster",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Sylvan Scimitar",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Adamantine Scimitar",
+    "type": "Scimitars",
+    "url": "https://bg3.wiki/wiki/Adamantine_Scimitar",
+    "image": "https://bg3.wiki/w/images/thumb/f/f5/Adamantine_Scimitar_Unfaded_Icon.png/50px-Adamantine_Scimitar_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 1.35,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Diamondsbane",
+        "src": "https://bg3.wiki/wiki/Diamondsbane",
+        "type": "passive"
+      },
+      {
+        "name": "Lethal Weapon",
+        "src": "https://bg3.wiki/wiki/Lethal_Weapon_(Slashing)",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Adamantine Scimitar",
+      "location": "Forged in The Adamantine Forge with a Scimitar Mould and Mithral Ore.",
+      "area": "The Adamantine Forge"
+    }
+  },
+  {
+    "name": "Salty Scimitar(rrr)",
+    "type": "Scimitars",
+    "url": "https://bg3.wiki/wiki/Salty_Scimitar(rrr)",
+    "image": "https://bg3.wiki/w/images/thumb/9/94/Scimitar_PlusTwo_Unfaded_Icon.png/50px-Scimitar_PlusTwo_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 1.35,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Command",
+        "src": "https://bg3.wiki/wiki/Command",
+        "image": "https://bg3.wiki/w/images/thumb/7/7f/Command_Halt_Icon.webp/40px-Command_Halt_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Salty Scimitar(rrr)",
+      "location": "The Blushing Mermaid"
+    }
+  },
+  {
+    "name": "Scimitar +2",
+    "type": "Scimitars",
+    "url": "https://bg3.wiki/wiki/Scimitar_%2B2",
+    "image": "https://bg3.wiki/w/images/thumb/9/94/Scimitar_PlusTwo_Unfaded_Icon.png/50px-Scimitar_PlusTwo_Unfaded_Icon.png",
+    "price": 95,
+    "weight": 1.35,
+    "rarity": "rare",
+    "effects": [],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2"
+    ],
+    "damageType": [
+      "Slashing"
+    ]
+  },
+  {
+    "name": "Thorn Blade",
+    "type": "Scimitars",
+    "url": "https://bg3.wiki/wiki/Thorn_Blade",
+    "image": "https://bg3.wiki/w/images/thumb/1/1f/Scimitar_PlusOne_Unfaded_Icon.png/50px-Scimitar_PlusOne_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 1.35,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Poisonous Synergy",
+        "src": "https://bg3.wiki/wiki/Poisonous_Synergy",
+        "type": "passive"
+      },
+      {
+        "name": "Ensnaring Strike (Melee)",
+        "src": "https://bg3.wiki/wiki/Ensnaring_Strike_(Melee)",
+        "image": "https://bg3.wiki/w/images/thumb/5/50/Ensnaring_Strike_Melee_Icon.webp/40px-Ensnaring_Strike_Melee_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Thorn Blade",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Belm",
+    "type": "Scimitars",
+    "url": "https://bg3.wiki/wiki/Belm",
+    "image": "https://bg3.wiki/w/images/thumb/0/0a/The_Clover_Unfaded_Icon.png/50px-The_Clover_Unfaded_Icon.png",
+    "price": 480,
+    "weight": 1.35,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Perfectly Balanced Strike",
+        "src": "https://bg3.wiki/wiki/Perfectly_Balanced_Strike",
+        "image": "https://bg3.wiki/w/images/thumb/8/8b/Dueller%27s_Enthusiasm_Icon.webp/40px-Dueller%27s_Enthusiasm_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Whirlwind Attack",
+        "src": "https://bg3.wiki/wiki/Whirlwind_Attack_(Weapon_Action)",
+        "image": "https://bg3.wiki/w/images/thumb/9/90/Whirlwind_Attack_Icon.webp/40px-Whirlwind_Attack_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Belm",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Justiciar's Scimitar",
+    "type": "Scimitars",
+    "url": "https://bg3.wiki/wiki/Justiciar%27s_Scimitar",
+    "image": "https://bg3.wiki/w/images/thumb/9/97/Justiciar%27s_Scimitar_Unfaded_Icon.png/50px-Justiciar%27s_Scimitar_Unfaded_Icon.png",
+    "price": 480,
+    "weight": 1.35,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Shadow-Blinding",
+        "src": "https://bg3.wiki/wiki/Shadow-Blinding",
+        "type": "passive"
+      },
+      {
+        "name": "Shadow Blade",
+        "src": "https://bg3.wiki/wiki/Shadow_Blade_(passive_feature)",
+        "type": "passive"
+      },
+      {
+        "name": "Shadowsoaked Blow",
+        "src": "https://bg3.wiki/wiki/Shadowsoaked_Blow",
+        "image": "https://bg3.wiki/w/images/thumb/f/ff/Shadowsoaked_Blow_Icon.webp/40px-Shadowsoaked_Blow_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Justiciar's Scimitar",
+      "location": "Gauntlet of Shar"
+    }
+  },
+  {
+    "name": "Artificial Leech (+1)",
+    "type": "Daggers",
+    "url": "https://bg3.wiki/wiki/Artificial_Leech_(%2B1)",
+    "image": "https://bg3.wiki/w/images/thumb/0/00/Artificial_Leech_Unfaded_Icon.png/50px-Artificial_Leech_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.45,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Bloodletting",
+        "src": "https://bg3.wiki/wiki/Bloodletting",
+        "image": "https://bg3.wiki/w/images/thumb/d/d8/Slash_Icon.webp/40px-Slash_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d4 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ]
+  },
+  {
+    "name": "Assassin's Touch",
+    "type": "Daggers",
+    "url": "https://bg3.wiki/wiki/Assassin%27s_Touch",
+    "image": "https://bg3.wiki/w/images/thumb/6/67/Dagger_Unfaded_Icon.png/50px-Dagger_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.45,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Deathly Slumber",
+        "src": "https://bg3.wiki/wiki/Deathly_Slumber",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d4 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Assassin's Touch",
+      "location": "Quest Reward by Sazza.",
+      "area": "Druid Grove"
+    }
+  },
+  {
+    "name": "Dagger +1",
+    "type": "Daggers",
+    "url": "https://bg3.wiki/wiki/Dagger_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/6/61/Dagger_PlusOne_Unfaded_Icon.png/50px-Dagger_PlusOne_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.45,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d4 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ]
+  },
+  {
+    "name": "Hunter's Dagger",
+    "type": "Daggers",
+    "url": "https://bg3.wiki/wiki/Hunter%27s_Dagger",
+    "image": "https://bg3.wiki/w/images/thumb/6/61/Dagger_PlusOne_Unfaded_Icon.png/50px-Dagger_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.45,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Rupturing",
+        "src": "https://bg3.wiki/wiki/Rupturing",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d4 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Hunter's Dagger",
+      "location": "Sold by Roah Moonglow. 💰",
+      "area": "Shattered Sanctum"
+    }
+  },
+  {
+    "name": "Murderous Cut",
+    "type": "Daggers",
+    "url": "https://bg3.wiki/wiki/Murderous_Cut",
+    "image": "https://bg3.wiki/w/images/thumb/8/83/Rusty_Dagger_Unfaded_Icon.png/50px-Rusty_Dagger_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.45,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Prey Upon the Weak",
+        "src": "https://bg3.wiki/wiki/Prey_Upon_the_Weak",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d4 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Murderous Cut",
+      "location": "Drop From Bhaal Cultists"
+    }
+  },
+  {
+    "name": "Ritual Dagger",
+    "type": "Daggers",
+    "url": "https://bg3.wiki/wiki/Ritual_Dagger",
+    "image": "https://bg3.wiki/w/images/thumb/6/61/Dagger_PlusOne_Unfaded_Icon.png/50px-Dagger_PlusOne_Unfaded_Icon.png",
+    "price": 320,
+    "weight": 0.45,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "The Pain Maiden's Blessing",
+        "src": "https://bg3.wiki/wiki/The_Pain_Maiden%27s_Blessing",
+        "type": "passive"
+      },
+      {
+        "name": "Blood Sacrifice",
+        "src": "https://bg3.wiki/wiki/Blood_Sacrifice",
+        "image": "https://bg3.wiki/w/images/thumb/5/55/Blood_Sacrifice_Icon.webp/40px-Blood_Sacrifice_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d4"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Ritual Dagger",
+      "location": "Found on the table next to Abdirak.",
+      "area": "Shattered Sanctum"
+    }
+  },
+  {
+    "name": "Ritual Dagger of Shar",
+    "type": "Daggers",
+    "url": "https://bg3.wiki/wiki/Ritual_Dagger_of_Shar",
+    "image": "https://bg3.wiki/w/images/thumb/6/61/Dagger_PlusOne_Unfaded_Icon.png/50px-Dagger_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.45,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d4 + 1",
+      "1d4"
+    ],
+    "damageType": [
+      "Piercing",
+      "Necrotic"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Ritual Dagger of Shar",
+      "location": "Sharran Sanctuary"
+    }
+  },
+  {
+    "name": "Syringe (+1)",
+    "type": "Daggers",
+    "url": "https://bg3.wiki/wiki/Syringe_(%2B1)",
+    "image": "https://bg3.wiki/w/images/thumb/1/18/Syringe_Unfaded_Icon.png/50px-Syringe_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.45,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Inject Nostrum",
+        "src": "https://bg3.wiki/wiki/Inject_Nostrum",
+        "image": "https://bg3.wiki/w/images/thumb/1/1b/Dipped_Poison_Attack_Icon.webp/40px-Dipped_Poison_Attack_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d4 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ]
+  },
+  {
+    "name": "Worgfang",
+    "type": "Daggers",
+    "url": "https://bg3.wiki/wiki/Worgfang",
+    "image": "https://bg3.wiki/w/images/thumb/5/51/Worgfang_Unfaded_Icon.png/50px-Worgfang_Unfaded_Icon.png",
+    "price": 260,
+    "weight": 0.45,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Goblin's Undoing",
+        "src": "https://bg3.wiki/wiki/Goblin%27s_Undoing",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d4"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Worgfang",
+      "location": "Found in a pile of bones in one of the cells within the Worg Pens.",
+      "area": "Shattered Sanctum"
+    }
+  },
+  {
+    "name": "Cold Snap",
+    "type": "Daggers",
+    "url": "https://bg3.wiki/wiki/Cold_Snap",
+    "image": "https://bg3.wiki/w/images/thumb/2/2c/Dagger_PlusTwo_Unfaded_Icon.png/50px-Dagger_PlusTwo_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.45,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Chilling Counter",
+        "src": "https://bg3.wiki/wiki/Chilling_Counter",
+        "type": "passive"
+      },
+      {
+        "name": "Armour Class +1 (Off-Hand Only)",
+        "image": "https://bg3.wiki/w/images/thumb/a/ae/Armour_Class_Icon.png/25px-Armour_Class_Icon.png",
+        "type": "list"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d4",
+      "1d4"
+    ],
+    "damageType": [
+      "Piercing",
+      "Cold"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Cold Snap",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Dagger +2",
+    "type": "Daggers",
+    "url": "https://bg3.wiki/wiki/Dagger_%2B2",
+    "image": "https://bg3.wiki/w/images/thumb/2/2c/Dagger_PlusTwo_Unfaded_Icon.png/50px-Dagger_PlusTwo_Unfaded_Icon.png",
+    "price": 95,
+    "weight": 0.45,
+    "rarity": "rare",
+    "effects": [],
+    "enchantment": "+2",
+    "damage": [
+      "1d4 + 2"
+    ],
+    "damageType": [
+      "Piercing"
+    ]
+  },
+  {
+    "name": "Dolor Amarus",
+    "type": "Daggers",
+    "url": "https://bg3.wiki/wiki/Dolor_Amarus",
+    "image": "https://bg3.wiki/w/images/thumb/9/9b/Dolor_Amarus_Unfaded_Icon.png/50px-Dolor_Amarus_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.45,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Dolor Amarus",
+        "src": "https://bg3.wiki/wiki/Dolor_Amarus_(passive_feature)",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d4 + 2"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Dolor Amarus",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Dread Iron Dagger",
+    "type": "Daggers",
+    "url": "https://bg3.wiki/wiki/Dread_Iron_Dagger",
+    "image": "https://bg3.wiki/w/images/thumb/6/61/Dagger_PlusOne_Unfaded_Icon.png/50px-Dagger_PlusOne_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.45,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Dread Iron Ambush",
+        "src": "https://bg3.wiki/wiki/Dread_Iron_Ambush",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d4 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Dread Iron Dagger",
+      "location": "Murder Tribunal"
+    }
+  },
+  {
+    "name": "Gleamdance Dagger",
+    "type": "Daggers",
+    "url": "https://bg3.wiki/wiki/Gleamdance_Dagger",
+    "image": "https://bg3.wiki/w/images/thumb/2/2c/Dagger_PlusTwo_Unfaded_Icon.png/50px-Dagger_PlusTwo_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.45,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Gleamdance Dagger: Glowing",
+        "src": "https://bg3.wiki/wiki/Gleamdance_Dagger:_Glowing",
+        "image": "https://bg3.wiki/w/images/thumb/5/5c/Light_Icon.webp/40px-Light_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Gleamdancer",
+        "src": "https://bg3.wiki/wiki/Gleamdancer",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d4 + 2"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Gleamdance Dagger",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Sussur Dagger",
+    "type": "Daggers",
+    "url": "https://bg3.wiki/wiki/Sussur_Dagger",
+    "image": "https://bg3.wiki/w/images/thumb/8/83/Sussur_Dagger_Unfaded_Icon.png/50px-Sussur_Dagger_Unfaded_Icon.png",
+    "price": 80,
+    "weight": 0.45,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Silences the target on hit if it fails a DC 12  Constitution saving throw.",
+        "image": "https://bg3.wiki/w/images/thumb/b/b6/Silenced_Condition_Icon.webp/25px-Silenced_Condition_Icon.webp.png",
+        "type": "list"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d4 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Sussur Dagger",
+      "location": "Quest Rewards by combining a Dagger with Sussur Tree Bark in the Blacksmith's Forge found in one of the buildings in the village.",
+      "area": "Blighted Village"
+    }
+  },
+  {
+    "name": "Rhapsody",
+    "type": "Daggers",
+    "url": "https://bg3.wiki/wiki/Rhapsody",
+    "image": "https://bg3.wiki/w/images/thumb/e/e7/Rhapsody_Unfaded_Icon.png/50px-Rhapsody_Unfaded_Icon.png",
+    "price": 480,
+    "weight": 0.45,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Scarlet Remittance",
+        "src": "https://bg3.wiki/wiki/Scarlet_Remittance",
+        "type": "passive"
+      },
+      {
+        "name": "Sweet Bloodletting",
+        "src": "https://bg3.wiki/wiki/Sweet_Bloodletting",
+        "type": "passive"
+      },
+      {
+        "name": "At 3 stacks of Scarlet Remittance:",
+        "type": "passive"
+      },
+      {
+        "name": "Scarlet Feast",
+        "src": "https://bg3.wiki/wiki/Scarlet_Feast",
+        "image": "https://bg3.wiki/w/images/thumb/5/51/Scarlet_Feast_Icon.webp/40px-Scarlet_Feast_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d4 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Rhapsody",
+      "location": "Cazador's Dungeon"
+    }
+  },
+  {
+    "name": "Stillmaker",
+    "type": "Daggers",
+    "url": "https://bg3.wiki/wiki/Stillmaker",
+    "image": "https://bg3.wiki/w/images/thumb/7/7d/Stillmaker_Unfaded_Icon.png/50px-Stillmaker_Unfaded_Icon.png",
+    "price": 480,
+    "weight": 0.45,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Hold Person",
+        "src": "https://bg3.wiki/wiki/Hold_Person",
+        "image": "https://bg3.wiki/w/images/thumb/7/75/Hold_Person_Icon.webp/40px-Hold_Person_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d4 + 2"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Stillmaker",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Bloodthirst",
+    "type": "Daggers",
+    "url": "https://bg3.wiki/wiki/Bloodthirst",
+    "image": "https://bg3.wiki/w/images/thumb/b/b0/Bloodthirst_Unfaded_Icon.png/50px-Bloodthirst_Unfaded_Icon.png",
+    "price": 640,
+    "weight": 0.45,
+    "rarity": "legendary",
+    "effects": [
+      {
+        "name": "Improved Critical",
+        "src": "https://bg3.wiki/wiki/Improved_Critical",
+        "type": "passive"
+      },
+      {
+        "name": "Exploit Weakness",
+        "src": "https://bg3.wiki/wiki/Exploit_Weakness",
+        "type": "passive"
+      },
+      {
+        "name": "True Strike Riposte",
+        "src": "https://bg3.wiki/wiki/True_Strike_Riposte",
+        "type": "passive"
+      },
+      {
+        "name": "True Strike",
+        "src": "https://bg3.wiki/wiki/True_Strike",
+        "image": "https://bg3.wiki/w/images/thumb/4/47/True_Strike_Icon.webp/40px-True_Strike_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Bound Weapon",
+        "image": "https://bg3.wiki/w/images/thumb/8/83/Bound_Weapon_Condition_Icon.webp/25px-Bound_Weapon_Condition_Icon.webp.png",
+        "type": "list"
+      },
+      {
+        "name": "Armour Class +1 (Off-Hand Only)",
+        "image": "https://bg3.wiki/w/images/thumb/a/ae/Armour_Class_Icon.png/25px-Armour_Class_Icon.png",
+        "type": "list"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d4 + 2"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Bloodthirst",
+      "location": "The Temple of Bhaal"
+    }
+  },
+  {
+    "name": "Rapier +1",
+    "type": "Rapiers",
+    "url": "https://bg3.wiki/wiki/Rapier_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/d/d7/Rapier_PlusOne_Unfaded_Icon.png/50px-Rapier_PlusOne_Unfaded_Icon.png",
+    "price": 85,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ]
+  },
+  {
+    "name": "Rupturing Blade",
+    "type": "Rapiers",
+    "url": "https://bg3.wiki/wiki/Rupturing_Blade",
+    "image": "https://bg3.wiki/w/images/thumb/d/d7/Rapier_PlusOne_Unfaded_Icon.png/50px-Rapier_PlusOne_Unfaded_Icon.png",
+    "price": 130,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Searing Blood",
+        "src": "https://bg3.wiki/wiki/Searing_Blood",
+        "image": "https://bg3.wiki/w/images/thumb/d/d0/Searing_Blood_Icon.webp/40px-Searing_Blood_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Rupturing Blade",
+      "location": "Sold by Brem. Only available after completing Quest by Zarys. 💰",
+      "area": "Zhentarim Hideout"
+    }
+  },
+  {
+    "name": "Sword of Screams",
+    "type": "Rapiers",
+    "url": "https://bg3.wiki/wiki/Sword_of_Screams",
+    "image": "https://bg3.wiki/w/images/thumb/d/d7/Rapier_PlusOne_Unfaded_Icon.png/50px-Rapier_PlusOne_Unfaded_Icon.png",
+    "price": 130,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "",
+    "damage": [
+      "1d8",
+      "1d4"
+    ],
+    "damageType": [
+      "Piercing",
+      "Psychic"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Sword of Screams",
+      "location": "Dropped as loot by Nere. 🎁",
+      "area": "Grymforge"
+    }
+  },
+  {
+    "name": "Harmonic Dueller",
+    "type": "Rapiers",
+    "url": "https://bg3.wiki/wiki/Harmonic_Dueller",
+    "image": "https://bg3.wiki/w/images/thumb/d/d7/Rapier_PlusOne_Unfaded_Icon.png/50px-Rapier_PlusOne_Unfaded_Icon.png",
+    "price": 380,
+    "weight": 0.9,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Mellow Harmony",
+        "src": "https://bg3.wiki/wiki/Mellow_Harmony",
+        "image": "https://bg3.wiki/w/images/thumb/b/b0/Mellow_Harmony_Icon.webp/40px-Mellow_Harmony_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Harmonic Dueller",
+      "location": "Wyrm's Crossing"
+    }
+  },
+  {
+    "name": "Rapier +2",
+    "type": "Rapiers",
+    "url": "https://bg3.wiki/wiki/Rapier_%2B2",
+    "image": "https://bg3.wiki/w/images/thumb/7/72/Rapier_PlusTwo_Unfaded_Icon.png/50px-Rapier_PlusTwo_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.9,
+    "rarity": "rare",
+    "effects": [],
+    "enchantment": "+2",
+    "damage": [
+      "1d8 + 2"
+    ],
+    "damageType": [
+      "Piercing"
+    ]
+  },
+  {
+    "name": "Infernal Rapier",
+    "type": "Rapiers",
+    "url": "https://bg3.wiki/wiki/Infernal_Rapier",
+    "image": "https://bg3.wiki/w/images/thumb/5/5a/Infernal_Rapier_Unfaded_Icon.png/50px-Infernal_Rapier_Unfaded_Icon.png",
+    "price": 960,
+    "weight": 0.9,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "High Spellcasting",
+        "src": "https://bg3.wiki/wiki/High_Spellcasting_(%2B1)",
+        "type": "passive"
+      },
+      {
+        "name": "Melee Caster",
+        "src": "https://bg3.wiki/wiki/Melee_Caster",
+        "type": "passive"
+      },
+      {
+        "name": "Planar Ally: Cambion",
+        "src": "https://bg3.wiki/wiki/Planar_Ally:_Cambion",
+        "image": "https://bg3.wiki/w/images/thumb/f/f3/Planar_Ally_Icon.webp/40px-Planar_Ally_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d8 + 2"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Infernal Rapier",
+      "location": "Mind Flayer Colony"
+    }
+  },
+  {
+    "name": "Pelorsun Blade",
+    "type": "Rapiers",
+    "url": "https://bg3.wiki/wiki/Pelorsun_Blade",
+    "image": "https://bg3.wiki/w/images/thumb/d/d7/Rapier_PlusOne_Unfaded_Icon.png/50px-Rapier_PlusOne_Unfaded_Icon.png",
+    "price": 960,
+    "weight": 0.9,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Undead Bane",
+        "src": "https://bg3.wiki/wiki/Undead_Bane",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1",
+      "1d4"
+    ],
+    "damageType": [
+      "Piercing",
+      "Radiant"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Pelorsun Blade",
+      "location": "Cazador's Dungeon"
+    }
+  },
+  {
+    "name": "Duellist's Prerogative",
+    "type": "Rapiers",
+    "url": "https://bg3.wiki/wiki/Duellist%27s_Prerogative",
+    "image": "https://bg3.wiki/w/images/thumb/5/50/Duellist%27s_Prerogative_Unfaded_Icon.png/50px-Duellist%27s_Prerogative_Unfaded_Icon.png",
+    "price": 1300,
+    "weight": 0.9,
+    "rarity": "legendary",
+    "effects": [
+      {
+        "name": "Elegant Duellist",
+        "src": "https://bg3.wiki/wiki/Elegant_Duellist",
+        "type": "passive"
+      },
+      {
+        "name": "Withering Cut",
+        "src": "https://bg3.wiki/wiki/Withering_Cut",
+        "type": "passive"
+      },
+      {
+        "name": "Challenge to Duel",
+        "src": "https://bg3.wiki/wiki/Challenge_to_Duel",
+        "image": "https://bg3.wiki/w/images/thumb/7/73/Compelled_Duel_Icon.webp/40px-Compelled_Duel_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Dueller's Enthusiasm",
+        "src": "https://bg3.wiki/wiki/Dueller%27s_Enthusiasm",
+        "image": "https://bg3.wiki/w/images/thumb/8/8b/Dueller%27s_Enthusiasm_Icon.webp/40px-Dueller%27s_Enthusiasm_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+3",
+    "damage": [
+      "1d8 + 3",
+      "1d4"
+    ],
+    "damageType": [
+      "Piercing",
+      "Necrotic"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Duellist's Prerogative",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Morningstar +1",
+    "type": "Morningstars",
+    "url": "https://bg3.wiki/wiki/Morningstar_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/4/40/Morningstar_PlusOne_Unfaded_Icon.png/50px-Morningstar_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 1.8,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ]
+  },
+  {
+    "name": "Ravengard's Scourger",
+    "type": "Morningstars",
+    "url": "https://bg3.wiki/wiki/Ravengard%27s_Scourger",
+    "image": "https://bg3.wiki/w/images/thumb/6/62/Morningstar_PlusTwo_Unfaded_Icon.png/50px-Morningstar_PlusTwo_Unfaded_Icon.png",
+    "price": 310,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Commander's Strike",
+        "src": "https://bg3.wiki/wiki/Commander%27s_Strike",
+        "image": "https://bg3.wiki/w/images/thumb/d/d2/Commander%27s_Strike_Icon.webp/40px-Commander%27s_Strike_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d8 + 2"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Ravengard's Scourger",
+      "location": "The Counting House"
+    }
+  },
+  {
+    "name": "Twist of Fortune",
+    "type": "Morningstars",
+    "url": "https://bg3.wiki/wiki/Twist_of_Fortune",
+    "image": "https://bg3.wiki/w/images/thumb/4/40/Morningstar_PlusOne_Unfaded_Icon.png/50px-Morningstar_PlusOne_Unfaded_Icon.png",
+    "price": 310,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Twist of Fortune",
+        "src": "https://bg3.wiki/wiki/Twist_of_Fortune_(passive_feature)",
+        "type": "passive"
+      },
+      {
+        "name": "Blood Money",
+        "src": "https://bg3.wiki/wiki/Blood_Money",
+        "image": "https://bg3.wiki/w/images/thumb/2/28/Blood_Money_Icon.webp/40px-Blood_Money_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Twist of Fortune",
+      "location": "Reithwin Tollhouse"
+    }
+  },
+  {
+    "name": "The Sacred Star",
+    "type": "Morningstars",
+    "url": "https://bg3.wiki/wiki/The_Sacred_Star",
+    "image": "https://bg3.wiki/w/images/thumb/6/62/Morningstar_PlusTwo_Unfaded_Icon.png/50px-Morningstar_PlusTwo_Unfaded_Icon.png",
+    "price": 770,
+    "weight": 0.8,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Radiant Strike",
+        "src": "https://bg3.wiki/wiki/Radiant_Strike",
+        "type": "passive"
+      },
+      {
+        "name": "Sanctified Weapon",
+        "src": "https://bg3.wiki/wiki/Sanctified_Weapon",
+        "type": "passive"
+      },
+      {
+        "name": "Dawnburst Strike",
+        "src": "https://bg3.wiki/wiki/Dawnburst_Strike",
+        "image": "https://bg3.wiki/w/images/thumb/9/97/Dawnburst_Strike_Icon.webp/40px-Dawnburst_Strike_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d8 + 2",
+      "1d4"
+    ],
+    "damageType": [
+      "Piercing",
+      "Radiant"
+    ],
+    "location": {
+      "act": 3,
+      "name": "The Sacred Star",
+      "location": "Stormshore Tabernacle"
+    }
+  },
+  {
+    "name": "Flail +1",
+    "type": "Flails",
+    "url": "https://bg3.wiki/wiki/Flail_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/6/6b/Flail_PlusOne_Unfaded_Icon.png/50px-Flail_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ]
+  },
+  {
+    "name": "Myrkulite Scourge",
+    "type": "Flails",
+    "url": "https://bg3.wiki/wiki/Myrkulite_Scourge",
+    "image": "https://bg3.wiki/w/images/thumb/6/6b/Flail_PlusOne_Unfaded_Icon.png/50px-Flail_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1",
+      "1d6"
+    ],
+    "damageType": [
+      "Bludgeoning",
+      "Necrotic"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Myrkulite Scourge",
+      "location": "Moonrise Towers"
+    }
+  },
+  {
+    "name": "Corrosive Flail",
+    "type": "Flails",
+    "url": "https://bg3.wiki/wiki/Corrosive_Flail",
+    "image": "https://bg3.wiki/w/images/thumb/c/cd/Flail_PlusTwo_Unfaded_Icon.png/50px-Flail_PlusTwo_Unfaded_Icon.png",
+    "price": 310,
+    "weight": 0.9,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Corrosive Strike",
+        "src": "https://bg3.wiki/wiki/Corrosive_Strike",
+        "image": "https://bg3.wiki/w/images/thumb/9/95/Corrosive_Strike_Icon.webp/40px-Corrosive_Strike_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Corrosive Flail",
+      "location": "Sold by Derryth Bonecloak. 💰",
+      "area": "Underdark"
+    }
+  },
+  {
+    "name": "Defender Flail",
+    "type": "Flails",
+    "url": "https://bg3.wiki/wiki/Defender_Flail",
+    "image": "https://bg3.wiki/w/images/thumb/6/6b/Flail_PlusOne_Unfaded_Icon.png/50px-Flail_PlusOne_Unfaded_Icon.png",
+    "price": 310,
+    "weight": 0.9,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Steel Physiology",
+        "src": "https://bg3.wiki/wiki/Steel_Physiology",
+        "type": "passive"
+      },
+      {
+        "name": "Armour Class +1",
+        "image": "https://bg3.wiki/w/images/thumb/a/ae/Armour_Class_Icon.png/25px-Armour_Class_Icon.png",
+        "type": "list"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Defender Flail",
+      "location": "Sold by A'jak'nir Jeera. 💰",
+      "area": "Crèche Y'llek"
+    }
+  },
+  {
+    "name": "Flail +2",
+    "type": "Flails",
+    "url": "https://bg3.wiki/wiki/Flail_%2B2",
+    "image": "https://bg3.wiki/w/images/thumb/c/cd/Flail_PlusTwo_Unfaded_Icon.png/50px-Flail_PlusTwo_Unfaded_Icon.png",
+    "price": 155,
+    "weight": 0.9,
+    "rarity": "rare",
+    "effects": [],
+    "enchantment": "+2",
+    "damage": [
+      "1d8 + 2"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ]
+  },
+  {
+    "name": "Flail of Ages",
+    "type": "Flails",
+    "url": "https://bg3.wiki/wiki/Flail_of_Ages",
+    "image": "https://bg3.wiki/w/images/thumb/c/cd/Flail_PlusTwo_Unfaded_Icon.png/50px-Flail_PlusTwo_Unfaded_Icon.png",
+    "price": 320,
+    "weight": 0.9,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Elements of an Epoch",
+        "src": "https://bg3.wiki/wiki/Elements_of_an_Epoch",
+        "type": "passive"
+      },
+      {
+        "name": "Elemental Age",
+        "src": "https://bg3.wiki/wiki/Elemental_Age",
+        "image": "https://bg3.wiki/w/images/thumb/0/06/Elemental_Weapon_Icon.webp/40px-Elemental_Weapon_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Flail of Ages",
+      "location": "Stormshore Armoury"
+    }
+  },
+  {
+    "name": "Deep Delver",
+    "type": "War Picks",
+    "url": "https://bg3.wiki/wiki/Deep_Delver",
+    "image": "https://bg3.wiki/w/images/thumb/8/85/Warpick_PlusOne_Unfaded_Icon.png/50px-Warpick_PlusOne_Unfaded_Icon.png",
+    "price": 100,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Dig Deep",
+        "src": "https://bg3.wiki/wiki/Dig_Deep",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d8"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Deep Delver",
+      "location": "Dropped as loot by Elder Brithvar. 🎁",
+      "area": "Grymforge"
+    }
+  },
+  {
+    "name": "Hoppy",
+    "type": "War Picks",
+    "url": "https://bg3.wiki/wiki/Hoppy",
+    "image": "https://bg3.wiki/w/images/thumb/8/85/Warpick_PlusOne_Unfaded_Icon.png/50px-Warpick_PlusOne_Unfaded_Icon.png",
+    "price": 100,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Revitalising Strike",
+        "src": "https://bg3.wiki/wiki/Revitalising_Strike",
+        "image": "https://bg3.wiki/w/images/thumb/8/85/Revitalising_Strike_Icon.webp/40px-Revitalising_Strike_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Hoppy",
+      "location": "Sold by Lady Esther. 💰",
+      "area": "Rosymorn Monastery Trail"
+    }
+  },
+  {
+    "name": "War Pick +1",
+    "type": "War Picks",
+    "url": "https://bg3.wiki/wiki/War_Pick_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/8/85/Warpick_PlusOne_Unfaded_Icon.png/50px-Warpick_PlusOne_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ]
+  },
+  {
+    "name": "Lightning Jabber",
+    "type": "Spears",
+    "url": "https://bg3.wiki/wiki/Lightning_Jabber",
+    "image": "https://bg3.wiki/w/images/thumb/9/9a/Kuotoa_Javelin_PlusOne_Unfaded_Icon.png/50px-Kuotoa_Javelin_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 1.35,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Shocking Sting",
+        "src": "https://bg3.wiki/wiki/Shocking_Sting",
+        "type": "passive"
+      },
+      {
+        "name": "Throwing: Lightning Damage",
+        "src": "https://bg3.wiki/wiki/Throwing:_Lightning_Damage",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Lightning Jabber",
+      "location": "Grand Mausoleum"
+    }
+  },
+  {
+    "name": "Spear +1",
+    "type": "Spears",
+    "url": "https://bg3.wiki/wiki/Spear_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/e/ea/Spear_PlusOne_Unfaded_Icon.png/50px-Spear_PlusOne_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 1.35,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ]
+  },
+  {
+    "name": "The Watcher's Guide",
+    "type": "Spears",
+    "url": "https://bg3.wiki/wiki/The_Watcher%27s_Guide",
+    "image": "https://bg3.wiki/w/images/thumb/1/10/The_Watchers_Guide_Unfaded_Icon.png/50px-The_Watchers_Guide_Unfaded_Icon.png",
+    "price": 200,
+    "weight": 1.35,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Death's Promise",
+        "src": "https://bg3.wiki/wiki/Death%27s_Promise",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d6"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "The Watcher's Guide",
+      "location": "Found in a trapped sarcophagus.",
+      "area": "Dank Crypt"
+    }
+  },
+  {
+    "name": "Vision of the Absolute",
+    "type": "Spears",
+    "url": "https://bg3.wiki/wiki/Vision_of_the_Absolute",
+    "image": "https://bg3.wiki/w/images/thumb/d/d3/Vision_of_the_Absolute_Unfaded_Icon.png/50px-Vision_of_the_Absolute_Unfaded_Icon.png",
+    "price": 330,
+    "weight": 1.35,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Absolute Night",
+        "src": "https://bg3.wiki/wiki/Absolute_Night",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d6"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Vision of the Absolute",
+      "location": "Combine the Shaft of a Broken Spear found on the body of Edowin in the Forest west of the Druid Grove and the Head of a Broken Spear looted from the Owlbear in the Owlbear Nest.",
+      "area": "Druid Grove/Ownbear Nest"
+    }
+  },
+  {
+    "name": "Infernal Spear",
+    "type": "Spears",
+    "url": "https://bg3.wiki/wiki/Infernal_Spear",
+    "image": "https://bg3.wiki/w/images/thumb/e/ea/Spear_PlusOne_Unfaded_Icon.png/50px-Spear_PlusOne_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 1.35,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Infernal Weapon",
+        "src": "https://bg3.wiki/wiki/Infernal_Weapon",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1",
+      "3"
+    ],
+    "damageType": [
+      "Piercing",
+      "Poison"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Infernal Spear",
+      "location": "Wyrm's Rock Fortress"
+    }
+  },
+  {
+    "name": "Spear +2",
+    "type": "Spears",
+    "url": "https://bg3.wiki/wiki/Spear_%2B2",
+    "image": "https://bg3.wiki/w/images/thumb/0/01/Spear_PlusTwo_Unfaded_Icon.png/50px-Spear_PlusTwo_Unfaded_Icon.png",
+    "price": 95,
+    "weight": 1.35,
+    "rarity": "rare",
+    "effects": [],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2"
+    ],
+    "damageType": [
+      "Piercing"
+    ]
+  },
+  {
+    "name": "Spear of Night",
+    "type": "Spears",
+    "url": "https://bg3.wiki/wiki/Spear_of_Night",
+    "image": "https://bg3.wiki/w/images/thumb/6/62/Spear_Unfaded_Icon.png/50px-Spear_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 1.35,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Shar's Blessing",
+        "src": "https://bg3.wiki/wiki/Shar%27s_Blessing_(passive_feature)",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Spear of Night",
+      "location": "Gauntlet of Shar"
+    }
+  },
+  {
+    "name": "Selûne's Spear of Night",
+    "type": "Spears",
+    "url": "https://bg3.wiki/wiki/Sel%C3%BBne%27s_Spear_of_Night",
+    "image": "https://bg3.wiki/w/images/thumb/c/ca/Sel%C3%BBne%27s_Spear_of_Night_Unfaded_Icon.png/50px-Sel%C3%BBne%27s_Spear_of_Night_Unfaded_Icon.png",
+    "price": 640,
+    "weight": 1.35,
+    "rarity": "legendary",
+    "effects": [
+      {
+        "name": "Selûne's Blessing",
+        "src": "https://bg3.wiki/wiki/Sel%C3%BBne%27s_Blessing_(passive_feature)",
+        "type": "passive"
+      },
+      {
+        "name": "Darkvision",
+        "src": "https://bg3.wiki/wiki/Darkvision",
+        "image": "https://bg3.wiki/w/images/thumb/0/0d/Darkvision_Icon.webp/40px-Darkvision_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Moonbeam",
+        "src": "https://bg3.wiki/wiki/Moonbeam",
+        "image": "https://bg3.wiki/w/images/thumb/8/8b/Moonbeam_Icon.webp/40px-Moonbeam_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Moonmote",
+        "src": "https://bg3.wiki/wiki/Moonmote",
+        "image": "https://bg3.wiki/w/images/thumb/b/ba/Dancing_Lights_Icon.webp/40px-Dancing_Lights_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+3",
+    "damage": [
+      "1d6 + 3"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Selûne's Spear of Night",
+      "location": "Gauntlet of Shar"
+    }
+  },
+  {
+    "name": "Shar's Spear of Evening",
+    "type": "Spears",
+    "url": "https://bg3.wiki/wiki/Shar%27s_Spear_of_Evening",
+    "image": "https://bg3.wiki/w/images/thumb/c/ca/Sel%C3%BBne%27s_Spear_of_Night_Unfaded_Icon.png/50px-Sel%C3%BBne%27s_Spear_of_Night_Unfaded_Icon.png",
+    "price": 640,
+    "weight": 2.7,
+    "rarity": "legendary",
+    "effects": [
+      {
+        "name": "Shar's Blessing",
+        "src": "https://bg3.wiki/wiki/Shar%27s_Blessing_(Shar%27s_Spear_of_Evening)_(passive_feature)",
+        "type": "passive"
+      },
+      {
+        "name": "Blind Immunity",
+        "src": "https://bg3.wiki/wiki/Blind_Immunity",
+        "type": "passive"
+      },
+      {
+        "name": "Shar's Darkness",
+        "src": "https://bg3.wiki/wiki/Shar%27s_Darkness",
+        "image": "https://bg3.wiki/w/images/thumb/b/bf/Darkness_Icon.webp/40px-Darkness_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Edge of Darkness",
+        "src": "https://bg3.wiki/wiki/Edge_of_Darkness",
+        "image": "https://bg3.wiki/w/images/thumb/f/ff/Shadowsoaked_Blow_Icon.webp/40px-Shadowsoaked_Blow_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+3",
+    "damage": [
+      "1d6 + 3"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Shar's Spear of Evening",
+      "location": "Gauntlet of Shar"
+    }
+  },
+  {
+    "name": "Glaive +1",
+    "type": "Glaives",
+    "url": "https://bg3.wiki/wiki/Glaive_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/7/70/Glaive_PlusOne_Unfaded_Icon.png/50px-Glaive_PlusOne_Unfaded_Icon.png",
+    "price": 85,
+    "weight": 2.7,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d10 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ]
+  },
+  {
+    "name": "Drakethroat Glaive",
+    "type": "Glaives",
+    "url": "https://bg3.wiki/wiki/Drakethroat_Glaive",
+    "image": "https://bg3.wiki/w/images/thumb/0/03/Glaive_PlusTwo_Unfaded_Icon.png/50px-Glaive_PlusTwo_Unfaded_Icon.png",
+    "price": 960,
+    "weight": 2.7,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Vicious Dragon Breath",
+        "src": "https://bg3.wiki/wiki/Vicious_Dragon_Breath",
+        "type": "passive"
+      },
+      {
+        "name": "Draconic Elemental Weapon",
+        "src": "https://bg3.wiki/wiki/Draconic_Elemental_Weapon",
+        "image": "https://bg3.wiki/w/images/thumb/0/06/Elemental_Weapon_Icon.webp/40px-Elemental_Weapon_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d10 + 2"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Drakethroat Glaive",
+      "location": "Moonrise Towers"
+    }
+  },
+  {
+    "name": "Monster Slayer Glaive",
+    "type": "Glaives",
+    "url": "https://bg3.wiki/wiki/Monster_Slayer_Glaive",
+    "image": "https://bg3.wiki/w/images/thumb/7/70/Glaive_PlusOne_Unfaded_Icon.png/50px-Glaive_PlusOne_Unfaded_Icon.png",
+    "price": 380,
+    "weight": 2.7,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Monsterslayer",
+        "src": "https://bg3.wiki/wiki/Monsterslayer",
+        "type": "passive"
+      },
+      {
+        "name": "Refined Vaulting",
+        "src": "https://bg3.wiki/wiki/Refined_Vaulting",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d10 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Monster Slayer Glaive",
+      "location": "Sold by Roah Moonglow. 💰",
+      "area": "Shattered Sanctum"
+    }
+  },
+  {
+    "name": "Moonlight Glaive",
+    "type": "Glaives",
+    "url": "https://bg3.wiki/wiki/Moonlight_Glaive",
+    "image": "https://bg3.wiki/w/images/thumb/7/70/Glaive_PlusOne_Unfaded_Icon.png/50px-Glaive_PlusOne_Unfaded_Icon.png",
+    "price": 380,
+    "weight": 2.7,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Moonlight Glaive: Glowing",
+        "src": "https://bg3.wiki/wiki/Moonlight_Glaive:_Glowing",
+        "image": "https://bg3.wiki/w/images/thumb/5/5c/Light_Icon.webp/40px-Light_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Moonlight Butterflies",
+        "src": "https://bg3.wiki/wiki/Moonlight_Butterflies",
+        "image": "https://bg3.wiki/w/images/thumb/d/d0/Moonlight_Butterflies_Icon.webp/40px-Moonlight_Butterflies_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d10 + 2",
+      "1d4"
+    ],
+    "damageType": [
+      "Slashing",
+      "Radiant"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Moonlight Glaive",
+      "location": "Gauntlet of Shar"
+    }
+  },
+  {
+    "name": "Sorrow",
+    "type": "Glaives",
+    "url": "https://bg3.wiki/wiki/Sorrow",
+    "image": "https://bg3.wiki/w/images/thumb/7/70/Glaive_PlusOne_Unfaded_Icon.png/50px-Glaive_PlusOne_Unfaded_Icon.png",
+    "price": 380,
+    "weight": 2.7,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Sorrowful Lash",
+        "src": "https://bg3.wiki/wiki/Sorrowful_Lash",
+        "image": "https://bg3.wiki/w/images/thumb/e/e8/Thorn_Whip_Icon.webp/40px-Thorn_Whip_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d10 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Sorrow",
+      "location": "Found in the Hidden Vault by solving the Enclave Library Puzzle.",
+      "area": "Druid Grove"
+    }
+  },
+  {
+    "name": "The Dancing Breeze",
+    "type": "Glaives",
+    "url": "https://bg3.wiki/wiki/The_Dancing_Breeze",
+    "image": "https://bg3.wiki/w/images/thumb/0/03/Glaive_PlusTwo_Unfaded_Icon.png/50px-Glaive_PlusTwo_Unfaded_Icon.png",
+    "price": 960,
+    "weight": 2.7,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Whirlwind Attack",
+        "src": "https://bg3.wiki/wiki/Whirlwind_Attack_(Weapon_Action)",
+        "image": "https://bg3.wiki/w/images/thumb/9/90/Whirlwind_Attack_Icon.webp/40px-Whirlwind_Attack_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d10 + 2"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "The Dancing Breeze",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Halberd +1",
+    "type": "Halberds",
+    "url": "https://bg3.wiki/wiki/Halberd_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/4/4d/Halberd_PlusOne_Unfaded_Icon.png/50px-Halberd_PlusOne_Unfaded_Icon.png",
+    "price": 85,
+    "weight": 2.7,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d10 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ]
+  },
+  {
+    "name": "Light of Creation",
+    "type": "Halberds",
+    "url": "https://bg3.wiki/wiki/Light_of_Creation",
+    "image": "https://bg3.wiki/w/images/thumb/6/69/Light_of_Creation_Unfaded_Icon.png/50px-Light_of_Creation_Unfaded_Icon.png",
+    "price": 130,
+    "weight": 2.7,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Overcharge",
+        "src": "https://bg3.wiki/wiki/Overcharge",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d10 + 1",
+      "1d6"
+    ],
+    "damageType": [
+      "Slashing",
+      "Lightning"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Light of Creation",
+      "location": "Dropped as loot by Bernard. 🎁",
+      "area": "Arcane Tower"
+    }
+  },
+  {
+    "name": "Merregon Halberd",
+    "type": "Halberds",
+    "url": "https://bg3.wiki/wiki/Merregon_Halberd",
+    "image": "https://bg3.wiki/w/images/thumb/4/46/Merregon_Halberd_Unfaded_Icon.png/50px-Merregon_Halberd_Unfaded_Icon.png",
+    "price": 85,
+    "weight": 2.7,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d10 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Merregon Halberd",
+      "location": "Dropped as loot by a Merregon Legionnaire. 🎁",
+      "area": "Grymforge"
+    }
+  },
+  {
+    "name": "The Skinburster",
+    "type": "Halberds",
+    "url": "https://bg3.wiki/wiki/The_Skinburster",
+    "image": "https://bg3.wiki/w/images/thumb/4/4d/Halberd_PlusOne_Unfaded_Icon.png/50px-Halberd_PlusOne_Unfaded_Icon.png",
+    "price": 130,
+    "weight": 2.7,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Skinburster Force",
+        "src": "https://bg3.wiki/wiki/Skinburster_Force",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d10 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "The Skinburster",
+      "location": "Found inside a chest in Inquisitor's Chamber.",
+      "area": "Crèche Y'llek"
+    }
+  },
+  {
+    "name": "Harmonium Halberd",
+    "type": "Halberds",
+    "url": "https://bg3.wiki/wiki/Harmonium_Halberd",
+    "image": "https://bg3.wiki/w/images/thumb/4/4d/Halberd_PlusOne_Unfaded_Icon.png/50px-Halberd_PlusOne_Unfaded_Icon.png",
+    "price": 380,
+    "weight": 2.7,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Strength +2 (up to 23)",
+        "image": "https://bg3.wiki/w/images/thumb/4/43/Strength_Small_Icon.png/25px-Strength_Small_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Intelligence -1",
+        "image": "https://bg3.wiki/w/images/thumb/7/7d/Intelligence_Small_Icon.png/25px-Intelligence_Small_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Wisdom -1",
+        "image": "https://bg3.wiki/w/images/thumb/b/b7/Wisdom_Small_Icon.png/25px-Wisdom_Small_Icon.png",
+        "type": "list"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d10 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Harmonium Halberd",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Hellbeard Halberd",
+    "type": "Halberds",
+    "url": "https://bg3.wiki/wiki/Hellbeard_Halberd",
+    "image": "https://bg3.wiki/w/images/thumb/4/46/Merregon_Halberd_Unfaded_Icon.png/50px-Merregon_Halberd_Unfaded_Icon.png",
+    "price": 380,
+    "weight": 2.7,
+    "rarity": "rare",
+    "effects": [],
+    "enchantment": "+2",
+    "damage": [
+      "1d10 + 2",
+      "6"
+    ],
+    "damageType": [
+      "Slashing",
+      "Poison"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Hellbeard Halberd",
+      "location": "Devil's Fee"
+    }
+  },
+  {
+    "name": "Halberd of Vigilance",
+    "type": "Halberds",
+    "url": "https://bg3.wiki/wiki/Halberd_of_Vigilance",
+    "image": "https://bg3.wiki/w/images/thumb/a/af/Halberd_PlusTwo_Unfaded_Icon.png/50px-Halberd_PlusTwo_Unfaded_Icon.png",
+    "price": 960,
+    "weight": 2.7,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Sentinel Weapon",
+        "src": "https://bg3.wiki/wiki/Sentinel_Weapon",
+        "type": "passive"
+      },
+      {
+        "name": "Adroit Reflexes",
+        "src": "https://bg3.wiki/wiki/Adroit_Reflexes",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d10 + 2",
+      "1d4"
+    ],
+    "damageType": [
+      "Slashing",
+      "Force"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Halberd of Vigilance",
+      "location": "Moonrise Tower"
+    }
+  },
+  {
+    "name": "Magical Pike",
+    "type": "Pikes",
+    "url": "https://bg3.wiki/wiki/Magical_Pike",
+    "image": "https://bg3.wiki/w/images/thumb/c/c2/Pike_PlusOne_Unfaded_Icon.png/50px-Pike_PlusOne_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 8.1,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d10 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Magical Pike",
+      "location": "Graveyard"
+    }
+  },
+  {
+    "name": "Pike +1",
+    "type": "Pikes",
+    "url": "https://bg3.wiki/wiki/Pike_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/c/c2/Pike_PlusOne_Unfaded_Icon.png/50px-Pike_PlusOne_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 8.1,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d10 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ]
+  },
+  {
+    "name": "Returning Pike",
+    "type": "Pikes",
+    "url": "https://bg3.wiki/wiki/Returning_Pike",
+    "image": "https://bg3.wiki/w/images/thumb/c/c2/Pike_PlusOne_Unfaded_Icon.png/50px-Pike_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 8.1,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Homing Weapon",
+        "src": "https://bg3.wiki/wiki/Homing_Weapon",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d10 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Returning Pike",
+      "location": "Sold by Grat the Trader. 💰",
+      "area": "Goblin Camp"
+    }
+  },
+  {
+    "name": "Breaching Pikestaff",
+    "type": "Pikes",
+    "url": "https://bg3.wiki/wiki/Breaching_Pikestaff",
+    "image": "https://bg3.wiki/w/images/thumb/c/c2/Pike_PlusOne_Unfaded_Icon.png/50px-Pike_PlusOne_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 8.1,
+    "rarity": "rare",
+    "effects": [],
+    "enchantment": "+2",
+    "damage": [
+      "1d10 + 2",
+      "1d4"
+    ],
+    "damageType": [
+      "Piercing",
+      "Force"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Breaching Pikestaff",
+      "location": "Lower City Sewers"
+    }
+  },
+  {
+    "name": "Unseen Menace",
+    "type": "Pikes",
+    "url": "https://bg3.wiki/wiki/Unseen_Menace",
+    "image": "https://bg3.wiki/w/images/thumb/9/9d/Unseen_Menace_Unfaded_Icon.png/50px-Unseen_Menace_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 8.1,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Invisible Weapon",
+        "src": "https://bg3.wiki/wiki/Invisible_Weapon",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d10 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Unseen Menace",
+      "location": "Sold by A'jak'nir Jeera. 💰",
+      "area": "Crèche Y'llek"
+    }
+  },
+  {
+    "name": "Corellon's Grace",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Corellon%27s_Grace",
+    "image": "https://bg3.wiki/w/images/thumb/8/89/Magic_Staff_B_Unfaded_Icon.png/50px-Magic_Staff_B_Unfaded_Icon.png",
+    "price": 100,
+    "weight": 1.8,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Natural Pugilist",
+        "src": "https://bg3.wiki/wiki/Natural_Pugilist",
+        "type": "passive"
+      },
+      {
+        "name": "Unhampered Resistance",
+        "src": "https://bg3.wiki/wiki/Unhampered_Resistance",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d6"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Corellon's Grace",
+      "location": "Dropped as loot or Sold by Aunty Ethel. 💰 🎁",
+      "area": "Riverside Teahouse"
+    }
+  },
+  {
+    "name": "Melf's First Staff",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Melf%27s_First_Staff",
+    "image": "https://bg3.wiki/w/images/thumb/8/89/Magic_Staff_B_Unfaded_Icon.png/50px-Magic_Staff_B_Unfaded_Icon.png",
+    "price": 100,
+    "weight": 1.8,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Arcane Enchantment",
+        "src": "https://bg3.wiki/wiki/Arcane_Enchantment_(%2B1)",
+        "type": "passive"
+      },
+      {
+        "name": "Melf's Acid Arrow",
+        "src": "https://bg3.wiki/wiki/Melf%27s_Acid_Arrow",
+        "image": "https://bg3.wiki/w/images/thumb/6/67/Melf%27s_Acid_Arrow_Icon.webp/40px-Melf%27s_Acid_Arrow_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Melf's First Staff",
+      "location": "Sold by Blurg. 💰",
+      "area": "Myconid Colony"
+    }
+  },
+  {
+    "name": "Nature's Snare",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Nature%27s_Snare",
+    "image": "https://bg3.wiki/w/images/thumb/d/d2/Natures_Snare_Unfaded_Icon.png/50px-Natures_Snare_Unfaded_Icon.png",
+    "price": 400,
+    "weight": 1.8,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Fly Trap",
+        "src": "https://bg3.wiki/wiki/Fly_Trap",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d6"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Nature's Snare",
+      "location": "Found in a locked chest within the Underground Passage of the Druid Grove.",
+      "area": "Druid Grove"
+    }
+  },
+  {
+    "name": "Quarterstaff +1",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Quarterstaff_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/6/68/Quarterstaff_PlusOne_Unfaded_Icon.png/50px-Quarterstaff_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 1.8,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ]
+  },
+  {
+    "name": "Rain Dancer",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Rain_Dancer",
+    "image": "https://bg3.wiki/w/images/thumb/9/91/Magic_Staff_C_Unfaded_Icon.png/50px-Magic_Staff_C_Unfaded_Icon.png",
+    "price": 100,
+    "weight": 1.8,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Create Water",
+        "src": "https://bg3.wiki/wiki/Create_Water",
+        "image": "https://bg3.wiki/w/images/thumb/d/d1/Create_Water_Icon.webp/40px-Create_Water_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d6"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Rain Dancer",
+      "location": "Sold by Arron. 💰",
+      "area": "Druid Grove"
+    }
+  },
+  {
+    "name": "Staff of a Mumbling Wizard",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Staff_of_a_Mumbling_Wizard",
+    "image": "https://bg3.wiki/w/images/thumb/8/81/Druid_Quarterstaff_Unfaded_Icon.png/50px-Druid_Quarterstaff_Unfaded_Icon.png",
+    "price": 10,
+    "weight": 1.8,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Firebolt?",
+        "src": "https://bg3.wiki/wiki/Firebolt%3F",
+        "image": "https://bg3.wiki/w/images/thumb/2/23/Fire_Bolt_Icon.webp/40px-Fire_Bolt_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d6"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Staff of a Mumbling Wizard",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Staff of Arcane Blessing",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Staff_of_Arcane_Blessing",
+    "image": "https://bg3.wiki/w/images/thumb/9/91/Magic_Staff_A_Unfaded_Icon.png/50px-Magic_Staff_A_Unfaded_Icon.png",
+    "price": 100,
+    "weight": 1.8,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Mystra's Blessing",
+        "src": "https://bg3.wiki/wiki/Mystra%27s_Blessing",
+        "type": "passive"
+      },
+      {
+        "name": "Bless",
+        "src": "https://bg3.wiki/wiki/Bless",
+        "image": "https://bg3.wiki/w/images/thumb/c/c4/Bless_Icon.webp/40px-Bless_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d6"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Staff of Arcane Blessing",
+      "location": "Found leaning up against a table in the basement of the Arcane Tower.",
+      "area": "Arcane Tower"
+    }
+  },
+  {
+    "name": "Staff of Crones",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Staff_of_Crones",
+    "image": "https://bg3.wiki/w/images/thumb/a/aa/Staff_of_Crones_Unfaded_Icon.png/50px-Staff_of_Crones_Unfaded_Icon.png",
+    "price": 430,
+    "weight": 1.8,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Ray of Sickness",
+        "src": "https://bg3.wiki/wiki/Ray_of_Sickness",
+        "image": "https://bg3.wiki/w/images/thumb/7/74/Ray_of_Sickness_Icon.webp/40px-Ray_of_Sickness_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d6"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Staff of Crones",
+      "location": "Looted from the ground in the treasure room after beating Auntie Ethel.",
+      "area": "Ancient Abode"
+    }
+  },
+  {
+    "name": "Bigboy's Chew Toy",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Bigboy%27s_Chew_Toy",
+    "image": "https://bg3.wiki/w/images/thumb/d/d9/Quarterstaff_B_Unfaded_Icon.png/50px-Quarterstaff_B_Unfaded_Icon.png",
+    "price": 310,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Whossa Large Fellow?",
+        "src": "https://bg3.wiki/wiki/Whossa_Large_Fellow%3F",
+        "image": "https://bg3.wiki/w/images/thumb/3/30/Generic_Utility_Icon.webp/40px-Generic_Utility_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Bigboy's Chew Toy",
+      "location": "Moonrise Towers"
+    }
+  },
+  {
+    "name": "Cacophony",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Cacophony",
+    "image": "https://bg3.wiki/w/images/thumb/6/68/Quarterstaff_PlusOne_Unfaded_Icon.png/50px-Quarterstaff_PlusOne_Unfaded_Icon.png",
+    "price": 310,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Thunderous Smite",
+        "src": "https://bg3.wiki/wiki/Thunderous_Smite",
+        "image": "https://bg3.wiki/w/images/thumb/d/dd/Thunderous_Smite_Icon.webp/40px-Thunderous_Smite_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1",
+      "1d4"
+    ],
+    "damageType": [
+      "Bludgeoning",
+      "Thunder"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Cacophony",
+      "location": "Sold by Lady Esther. 💰",
+      "area": "Rosymorn Monastery Trail"
+    }
+  },
+  {
+    "name": "Caitiff Staff",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Caitiff_Staff",
+    "image": "https://bg3.wiki/w/images/thumb/6/68/Quarterstaff_PlusOne_Unfaded_Icon.png/50px-Quarterstaff_PlusOne_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Arcane Enchantment",
+        "src": "https://bg3.wiki/wiki/Arcane_Enchantment_(%2B1)",
+        "type": "passive"
+      },
+      {
+        "name": "Caitiff's Restoration",
+        "src": "https://bg3.wiki/wiki/Caitiff%27s_Restoration",
+        "image": "https://bg3.wiki/w/images/thumb/a/a4/Caitiff%27s_Restoration_Icon.webp/40px-Caitiff%27s_Restoration_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Caitiff Staff",
+      "location": "Devil's Fee"
+    }
+  },
+  {
+    "name": "Creation's Echo",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Creation%27s_Echo",
+    "image": "https://bg3.wiki/w/images/thumb/9/91/Magic_Staff_A_Unfaded_Icon.png/50px-Magic_Staff_A_Unfaded_Icon.png",
+    "price": 310,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Elemental Resonance",
+        "src": "https://bg3.wiki/wiki/Elemental_Resonance",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d6"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Creation's Echo",
+      "location": "Sold by Omeluum. 💰",
+      "area": "Myconid Colony"
+    }
+  },
+  {
+    "name": "Despair of Athkatla",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Despair_of_Athkatla",
+    "image": "https://bg3.wiki/w/images/thumb/f/f8/Despair_of_Athkatla_Unfaded_Icon.png/50px-Despair_of_Athkatla_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Arcane Enchantment",
+        "src": "https://bg3.wiki/wiki/Arcane_Enchantment_(%2B1)",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Despair of Athkatla",
+      "location": "Ramazith's Tower"
+    }
+  },
+  {
+    "name": "Gold Wyrmling Staff",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Gold_Wyrmling_Staff",
+    "image": "https://bg3.wiki/w/images/thumb/6/68/Quarterstaff_PlusOne_Unfaded_Icon.png/50px-Quarterstaff_PlusOne_Unfaded_Icon.png",
+    "price": 320,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Fire Bolt",
+        "src": "https://bg3.wiki/wiki/Fire_Bolt",
+        "image": "https://bg3.wiki/w/images/thumb/2/23/Fire_Bolt_Icon.webp/40px-Fire_Bolt_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1",
+      "1d4"
+    ],
+    "damageType": [
+      "Bludgeoning",
+      "Fire"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Gold Wyrmling Staff",
+      "location": "Sold by main Merchants, item in Merchant Item Pool. 💰",
+      "area": "Shattered Sanctum"
+    }
+  },
+  {
+    "name": "Harper Sacredstriker",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Harper_Sacredstriker",
+    "image": "https://bg3.wiki/w/images/thumb/6/68/Quarterstaff_PlusOne_Unfaded_Icon.png/50px-Quarterstaff_PlusOne_Unfaded_Icon.png",
+    "price": 310,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Spiritual Weapon",
+        "src": "https://bg3.wiki/wiki/Spiritual_Weapon",
+        "image": "https://bg3.wiki/w/images/thumb/7/73/Spiritual_Weapon_Halberd_Icon.webp/40px-Spiritual_Weapon_Halberd_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Harper Sacredstriker",
+      "location": "Sorcerous Sundries"
+    }
+  },
+  {
+    "name": "Hollow's Staff",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Hollow%27s_Staff",
+    "image": "https://bg3.wiki/w/images/thumb/a/aa/Staff_of_Crones_Unfaded_Icon.png/50px-Staff_of_Crones_Unfaded_Icon.png",
+    "price": 310,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Heightened Necromancy",
+        "src": "https://bg3.wiki/wiki/Heightened_Necromancy",
+        "type": "passive"
+      },
+      {
+        "name": "Arms of Hadar",
+        "src": "https://bg3.wiki/wiki/Arms_of_Hadar",
+        "image": "https://bg3.wiki/w/images/thumb/3/3e/Arms_of_Hadar_Icon.webp/40px-Arms_of_Hadar_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1",
+      "1d4"
+    ],
+    "damageType": [
+      "Bludgeoning",
+      "Necrotic"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Hollow's Staff",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Pale Oak",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Pale_Oak",
+    "image": "https://bg3.wiki/w/images/thumb/c/c1/Pale_Oak_Staff_Unfaded_Icon.png/50px-Pale_Oak_Staff_Unfaded_Icon.png",
+    "price": 600,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Faithwarden's Stride",
+        "src": "https://bg3.wiki/wiki/Faithwarden%27s_Stride",
+        "type": "passive"
+      },
+      {
+        "name": "Faithwarden's Vines",
+        "src": "https://bg3.wiki/wiki/Faithwarden%27s_Vines",
+        "image": "https://bg3.wiki/w/images/thumb/d/d9/Entangle_Icon.webp/40px-Entangle_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d6"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Pale Oak",
+      "location": "Quest Reward by Kagha. This reward is exclusive only for Druids.",
+      "area": "Druid Grove"
+    }
+  },
+  {
+    "name": "Quarterstaff +2",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Quarterstaff_%2B2",
+    "image": "https://bg3.wiki/w/images/thumb/6/68/Quarterstaff_PlusOne_Unfaded_Icon.png/50px-Quarterstaff_PlusOne_Unfaded_Icon.png",
+    "price": 0,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ]
+  },
+  {
+    "name": "Staff of Interruption",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Staff_of_Interruption",
+    "image": "https://bg3.wiki/w/images/thumb/6/68/Quarterstaff_PlusOne_Unfaded_Icon.png/50px-Quarterstaff_PlusOne_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Counterspell",
+        "src": "https://bg3.wiki/wiki/Counterspell",
+        "image": "https://bg3.wiki/w/images/thumb/5/50/Counterspell_Icon.webp/40px-Counterspell_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Staff of Interruption",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Staff of the Emperor",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Staff_of_the_Emperor",
+    "image": "https://bg3.wiki/w/images/thumb/9/91/Magic_Staff_A_Unfaded_Icon.png/50px-Magic_Staff_A_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Arcane Enchantment",
+        "src": "https://bg3.wiki/wiki/Arcane_Enchantment_(%2B1)",
+        "type": "passive"
+      },
+      {
+        "name": "Imperial Retaliation",
+        "src": "https://bg3.wiki/wiki/Imperial_Retaliation",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Staff of the Emperor",
+      "location": "Astral Plane"
+    }
+  },
+  {
+    "name": "The Spellsparkler",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/The_Spellsparkler",
+    "image": "https://bg3.wiki/w/images/thumb/4/4d/The_Spellsparkler_Unfaded_Icon.png/50px-The_Spellsparkler_Unfaded_Icon.png",
+    "price": 310,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Electric Veins",
+        "src": "https://bg3.wiki/wiki/Electric_Veins",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d6"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 1,
+      "name": "The Spellsparkler",
+      "location": "Optional Quest Reward by Counsellor Florrick.",
+      "area": "Waukeen's Rest"
+    }
+  },
+  {
+    "name": "Incandescent Staff",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Incandescent_Staff",
+    "image": "https://bg3.wiki/w/images/thumb/6/68/Quarterstaff_PlusOne_Unfaded_Icon.png/50px-Quarterstaff_PlusOne_Unfaded_Icon.png",
+    "price": 770,
+    "weight": 1.8,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Ranged Spell Attack +1",
+        "type": "list"
+      },
+      {
+        "name": "Resistance to Fire damage",
+        "image": "https://bg3.wiki/w/images/thumb/8/84/Fire_Damage_Icon.png/25px-Fire_Damage_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Fire Bolt",
+        "src": "https://bg3.wiki/wiki/Fire_Bolt",
+        "image": "https://bg3.wiki/w/images/thumb/2/23/Fire_Bolt_Icon.webp/40px-Fire_Bolt_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Fireball",
+        "src": "https://bg3.wiki/wiki/Fireball",
+        "image": "https://bg3.wiki/w/images/thumb/c/cb/Fireball_Icon.webp/40px-Fireball_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d6"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Incandescent Staff",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Mourning Frost",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Mourning_Frost",
+    "image": "https://bg3.wiki/w/images/thumb/a/ab/Mourning_Frost_Unfaded_Icon.png/50px-Mourning_Frost_Unfaded_Icon.png",
+    "price": 770,
+    "weight": 1.8,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Heart of Ice",
+        "src": "https://bg3.wiki/wiki/Heart_of_Ice",
+        "type": "passive"
+      },
+      {
+        "name": "Insidious Cold",
+        "src": "https://bg3.wiki/wiki/Insidious_Cold",
+        "type": "passive"
+      },
+      {
+        "name": "Ray of Frost",
+        "src": "https://bg3.wiki/wiki/Ray_of_Frost",
+        "image": "https://bg3.wiki/w/images/thumb/f/f9/Ray_of_Frost_Icon.webp/40px-Ray_of_Frost_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1",
+      "1d4"
+    ],
+    "damageType": [
+      "Bludgeoning",
+      "Cold"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Mourning Frost",
+      "location": "Created by combining the components carried by the three Drow mages competing to discover the Adamantine Forge.",
+      "area": "Underdark"
+    }
+  },
+  {
+    "name": "Staff of Cherished Necromancy",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Staff_of_Cherished_Necromancy",
+    "image": "https://bg3.wiki/w/images/thumb/c/cf/Staff_of_Cherished_Necromancy_Unfaded_Icon.png/50px-Staff_of_Cherished_Necromancy_Unfaded_Icon.png",
+    "price": 480,
+    "weight": 1.8,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Heightened Necromancy",
+        "src": "https://bg3.wiki/wiki/Heightened_Necromancy",
+        "type": "passive"
+      },
+      {
+        "name": "Life Essence Harvest",
+        "src": "https://bg3.wiki/wiki/Life_Essence_Harvest",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2",
+      "1d4"
+    ],
+    "damageType": [
+      "Bludgeoning",
+      "Necrotic"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Staff of Cherished Necromancy",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Staff of Spellpower",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Staff_of_Spellpower",
+    "image": "https://bg3.wiki/w/images/thumb/6/68/Quarterstaff_PlusOne_Unfaded_Icon.png/50px-Quarterstaff_PlusOne_Unfaded_Icon.png",
+    "price": 480,
+    "weight": 1.8,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Arcane Enchantment",
+        "src": "https://bg3.wiki/wiki/Arcane_Enchantment_(%2B1)",
+        "type": "passive"
+      },
+      {
+        "name": "Arcane Battery",
+        "src": "https://bg3.wiki/wiki/Arcane_Battery",
+        "image": "https://bg3.wiki/w/images/thumb/a/ac/Arcane_Battery_Passive_Feature_Icon.webp/40px-Arcane_Battery_Passive_Feature_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Staff of Spellpower",
+      "location": "House of Hope"
+    }
+  },
+  {
+    "name": "Staff of the Ram",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Staff_of_the_Ram",
+    "image": "https://bg3.wiki/w/images/thumb/6/68/Quarterstaff_PlusOne_Unfaded_Icon.png/50px-Quarterstaff_PlusOne_Unfaded_Icon.png",
+    "price": 480,
+    "weight": 1.8,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Staff of the Ram",
+        "src": "https://bg3.wiki/wiki/Staff_of_the_Ram_(passive_feature)",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Staff of the Ram",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Woe",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Woe",
+    "image": "https://bg3.wiki/w/images/thumb/5/57/Woe_Unfaded_Icon.png/50px-Woe_Unfaded_Icon.png",
+    "price": 480,
+    "weight": 1.8,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Arcane Enchantment",
+        "src": "https://bg3.wiki/wiki/Arcane_Enchantment_(%2B1)",
+        "type": "passive"
+      },
+      {
+        "name": "Arcane Vampirism",
+        "src": "https://bg3.wiki/wiki/Arcane_Vampirism",
+        "type": "passive"
+      },
+      {
+        "name": "Blight",
+        "src": "https://bg3.wiki/wiki/Blight",
+        "image": "https://bg3.wiki/w/images/thumb/e/e0/Blight_Icon.webp/40px-Blight_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Woe",
+      "location": "Cazador's Dungeon"
+    }
+  },
+  {
+    "name": "Markoheshkir",
+    "type": "Quarterstaves",
+    "url": "https://bg3.wiki/wiki/Markoheshkir",
+    "image": "https://bg3.wiki/w/images/thumb/1/1c/Markoheshkir_Unfaded_Icon.png/50px-Markoheshkir_Unfaded_Icon.png",
+    "price": 640,
+    "weight": 1.8,
+    "rarity": "legendary",
+    "effects": [
+      {
+        "name": "Arcane Enchantment",
+        "src": "https://bg3.wiki/wiki/Arcane_Enchantment_(%2B1)",
+        "type": "passive"
+      },
+      {
+        "name": "Arcane Battery",
+        "src": "https://bg3.wiki/wiki/Arcane_Battery",
+        "image": "https://bg3.wiki/w/images/thumb/a/ac/Arcane_Battery_Passive_Feature_Icon.webp/40px-Arcane_Battery_Passive_Feature_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Kereska's Favour",
+        "src": "https://bg3.wiki/wiki/Kereska%27s_Favour",
+        "image": "https://bg3.wiki/w/images/thumb/1/15/Protection_from_Energy_Icon.webp/40px-Protection_from_Energy_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Markoheshkir",
+      "location": "Sorcerous Sundries"
+    }
+  },
+  {
+    "name": "Firestoker",
+    "type": "Hand Crossbows",
+    "url": "https://bg3.wiki/wiki/Firestoker",
+    "image": "https://bg3.wiki/w/images/thumb/b/b5/Hand_Crossbow_PlusOne_Unfaded_Icon.png/50px-Hand_Crossbow_PlusOne_Unfaded_Icon.png",
+    "price": 100,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Burned Alive",
+        "src": "https://bg3.wiki/wiki/Burned_Alive",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d6"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Firestoker",
+      "location": "Found in an Opulent Chest in Grymforge in the hallway with the Hellsboars.",
+      "area": "Grymforge"
+    }
+  },
+  {
+    "name": "Hand Crossbow +1",
+    "type": "Hand Crossbows",
+    "url": "https://bg3.wiki/wiki/Hand_Crossbow_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/b/b5/Hand_Crossbow_PlusOne_Unfaded_Icon.png/50px-Hand_Crossbow_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ]
+  },
+  {
+    "name": "Hand Crossbow +2",
+    "type": "Hand Crossbows",
+    "url": "https://bg3.wiki/wiki/Hand_Crossbow_%2B2",
+    "image": "https://bg3.wiki/w/images/thumb/b/b5/Hand_Crossbow_PlusOne_Unfaded_Icon.png/50px-Hand_Crossbow_PlusOne_Unfaded_Icon.png",
+    "price": 155,
+    "weight": 0.9,
+    "rarity": "rare",
+    "effects": [],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2"
+    ],
+    "damageType": [
+      "Piercing"
+    ]
+  },
+  {
+    "name": "Ne'er Misser",
+    "type": "Hand Crossbows",
+    "url": "https://bg3.wiki/wiki/Ne%27er_Misser",
+    "image": "https://bg3.wiki/w/images/thumb/b/b5/Hand_Crossbow_PlusOne_Unfaded_Icon.png/50px-Hand_Crossbow_PlusOne_Unfaded_Icon.png",
+    "price": 310,
+    "weight": 0.9,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Magic Missile",
+        "src": "https://bg3.wiki/wiki/Magic_Missile",
+        "image": "https://bg3.wiki/w/images/thumb/d/d4/Magic_Missile_Icon.webp/40px-Magic_Missile_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Force"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Ne'er Misser",
+      "location": "Moonrise Tower"
+    }
+  },
+  {
+    "name": "Hellfire Hand Crossbow",
+    "type": "Hand Crossbows",
+    "url": "https://bg3.wiki/wiki/Hellfire_Hand_Crossbow",
+    "image": "https://bg3.wiki/w/images/thumb/b/b5/Hand_Crossbow_PlusOne_Unfaded_Icon.png/50px-Hand_Crossbow_PlusOne_Unfaded_Icon.png",
+    "price": 770,
+    "weight": 0.9,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Hellstalker",
+        "src": "https://bg3.wiki/wiki/Hellstalker",
+        "type": "passive"
+      },
+      {
+        "name": "Scorching Ray",
+        "src": "https://bg3.wiki/wiki/Scorching_Ray",
+        "image": "https://bg3.wiki/w/images/thumb/8/8e/Scorching_Ray_Icon.webp/40px-Scorching_Ray_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Hellfire Hand Crossbow",
+      "location": "Gauntlet of Shar"
+    }
+  },
+  {
+    "name": "Bow of Awareness",
+    "type": "Shortbows",
+    "url": "https://bg3.wiki/wiki/Bow_of_Awareness",
+    "image": "https://bg3.wiki/w/images/thumb/4/46/Shortbow_PlusOne_Unfaded_Icon.png/50px-Shortbow_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Seldom Caught Unawares",
+        "src": "https://bg3.wiki/wiki/Seldom_Caught_Unawares_(%2B1)",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Bow of Awareness",
+      "location": "Sold by Roah Moonglow. 💰",
+      "area": "Shattered Sanctum"
+    }
+  },
+  {
+    "name": "Hunting Shortbow",
+    "type": "Shortbows",
+    "url": "https://bg3.wiki/wiki/Hunting_Shortbow",
+    "image": "https://bg3.wiki/w/images/thumb/4/46/Shortbow_PlusOne_Unfaded_Icon.png/50px-Shortbow_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Feller of Monsters",
+        "src": "https://bg3.wiki/wiki/Feller_of_Monsters",
+        "type": "passive"
+      },
+      {
+        "name": "Hunter's Mark",
+        "src": "https://bg3.wiki/wiki/Hunter%27s_Mark",
+        "image": "https://bg3.wiki/w/images/thumb/f/f6/Hunter%27s_Mark_Icon.webp/40px-Hunter%27s_Mark_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Hunting Shortbow",
+      "location": "Sold by Dammon. 💰",
+      "area": "Druid Grove"
+    }
+  },
+  {
+    "name": "Shortbow +1",
+    "type": "Shortbows",
+    "url": "https://bg3.wiki/wiki/Shortbow_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/4/46/Shortbow_PlusOne_Unfaded_Icon.png/50px-Shortbow_PlusOne_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ]
+  },
+  {
+    "name": "Bow of the Banshee",
+    "type": "Shortbows",
+    "url": "https://bg3.wiki/wiki/Bow_of_the_Banshee",
+    "image": "https://bg3.wiki/w/images/thumb/4/46/Shortbow_PlusOne_Unfaded_Icon.png/50px-Shortbow_PlusOne_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.9,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Blood-Curdling Emission",
+        "src": "https://bg3.wiki/wiki/Blood-Curdling_Emission",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Bow of the Banshee",
+      "location": "Dropped as loot or Sold by Corsair Greymon. 💰 🎁",
+      "area": "Grymforge"
+    }
+  },
+  {
+    "name": "Darkfire Shortbow",
+    "type": "Shortbows",
+    "url": "https://bg3.wiki/wiki/Darkfire_Shortbow",
+    "image": "https://bg3.wiki/w/images/thumb/4/46/Shortbow_PlusOne_Unfaded_Icon.png/50px-Shortbow_PlusOne_Unfaded_Icon.png",
+    "price": 480,
+    "weight": 0.9,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Resistance to Fire damage.",
+        "image": "https://bg3.wiki/w/images/thumb/8/84/Fire_Damage_Icon.png/25px-Fire_Damage_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Resistance to Cold damage.",
+        "image": "https://bg3.wiki/w/images/thumb/0/05/Cold_Damage_Icon.png/25px-Cold_Damage_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Haste",
+        "src": "https://bg3.wiki/wiki/Haste",
+        "image": "https://bg3.wiki/w/images/thumb/1/11/Haste_Icon.webp/40px-Haste_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Darkfire Shortbow",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Least Expected",
+    "type": "Shortbows",
+    "url": "https://bg3.wiki/wiki/Least_Expected",
+    "image": "https://bg3.wiki/w/images/thumb/4/46/Shortbow_PlusOne_Unfaded_Icon.png/50px-Shortbow_PlusOne_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.9,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Darkveil Precision",
+        "src": "https://bg3.wiki/wiki/Darkveil_Precision",
+        "type": "passive"
+      },
+      {
+        "name": "Blinding Shot",
+        "src": "https://bg3.wiki/wiki/Blinding_Shot",
+        "image": "https://bg3.wiki/w/images/thumb/5/59/Blinding_Shot_Icon.webp/40px-Blinding_Shot_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Least Expected",
+      "location": "Gauntlet of Shar"
+    }
+  },
+  {
+    "name": "Vicious Shortbow",
+    "type": "Shortbows",
+    "url": "https://bg3.wiki/wiki/Vicious_Shortbow",
+    "image": "https://bg3.wiki/w/images/thumb/4/46/Shortbow_PlusOne_Unfaded_Icon.png/50px-Shortbow_PlusOne_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.9,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Dolor Amarus",
+        "src": "https://bg3.wiki/wiki/Dolor_Amarus_(passive_feature)",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Vicious Shortbow",
+      "location": "Murder Tribunal"
+    }
+  },
+  {
+    "name": "Blightbringer",
+    "type": "Shortbows",
+    "url": "https://bg3.wiki/wiki/Blightbringer",
+    "image": "https://bg3.wiki/w/images/thumb/4/46/Shortbow_PlusOne_Unfaded_Icon.png/50px-Shortbow_PlusOne_Unfaded_Icon.png",
+    "price": 480,
+    "weight": 0.9,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Blightbringer",
+        "src": "https://bg3.wiki/wiki/Blightbringer_(passive_feature)",
+        "type": "passive"
+      },
+      {
+        "name": "Prey Decelerator",
+        "src": "https://bg3.wiki/wiki/Prey_Decelerator",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Blightbringer",
+      "location": "Wyrm's Crossing"
+    }
+  },
+  {
+    "name": "Hellrider Longbow",
+    "type": "Longbows",
+    "url": "https://bg3.wiki/wiki/Hellrider_Longbow",
+    "image": "https://bg3.wiki/w/images/thumb/7/79/Longbow_PlusOne_Unfaded_Icon.png/50px-Longbow_PlusOne_Unfaded_Icon.png",
+    "price": 770,
+    "weight": 1.1,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Heightened Awareness",
+        "src": "https://bg3.wiki/wiki/Heightened_Awareness",
+        "type": "passive"
+      },
+      {
+        "name": "Fiendish Fire",
+        "src": "https://bg3.wiki/wiki/Fiendish_Fire",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Hellrider Longbow",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Longbow +1",
+    "type": "Longbows",
+    "url": "https://bg3.wiki/wiki/Longbow_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/7/79/Longbow_PlusOne_Unfaded_Icon.png/50px-Longbow_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 1.1,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ]
+  },
+  {
+    "name": "Spellthief",
+    "type": "Longbows",
+    "url": "https://bg3.wiki/wiki/Spellthief",
+    "image": "https://bg3.wiki/w/images/thumb/8/8f/Longbow_PlusOne_Item_Icon.png/50px-Longbow_PlusOne_Item_Icon.png",
+    "price": 100,
+    "weight": 1.1,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Arcane Vehemence",
+        "src": "https://bg3.wiki/wiki/Arcane_Vehemence",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d8"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Spellthief",
+      "location": "Sold by Arron. 💰",
+      "area": "Druid Grove"
+    }
+  },
+  {
+    "name": "Longbow +2",
+    "type": "Longbows",
+    "url": "https://bg3.wiki/wiki/Longbow_%2B2",
+    "image": "https://bg3.wiki/w/images/thumb/7/79/Longbow_PlusOne_Unfaded_Icon.png/50px-Longbow_PlusOne_Unfaded_Icon.png",
+    "price": 155,
+    "weight": 1.1,
+    "rarity": "rare",
+    "effects": [],
+    "enchantment": "+2",
+    "damage": [
+      "1d8 + 2"
+    ],
+    "damageType": [
+      "Piercing"
+    ]
+  },
+  {
+    "name": "The Joltshooter",
+    "type": "Longbows",
+    "url": "https://bg3.wiki/wiki/The_Joltshooter",
+    "image": "https://bg3.wiki/w/images/thumb/e/ee/The_Joltshooter_Unfaded_Icon.png/50px-The_Joltshooter_Unfaded_Icon.png",
+    "price": 310,
+    "weight": 1.1,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Electric Blood",
+        "src": "https://bg3.wiki/wiki/Electric_Blood",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d8"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "The Joltshooter",
+      "location": "Optional Quest Reward by Counsellor Florrick.",
+      "area": "Waukeen's Rest"
+    }
+  },
+  {
+    "name": "Titanstring Bow",
+    "type": "Longbows",
+    "url": "https://bg3.wiki/wiki/Titanstring_Bow",
+    "image": "https://bg3.wiki/w/images/thumb/7/79/Longbow_PlusOne_Unfaded_Icon.png/50px-Longbow_PlusOne_Unfaded_Icon.png",
+    "price": 310,
+    "weight": 1.1,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Titan Weapon",
+        "src": "https://bg3.wiki/wiki/Titan_Weapon",
+        "type": "passive"
+      },
+      {
+        "name": "Pushing Attack (Ranged)",
+        "src": "https://bg3.wiki/wiki/Pushing_Attack_(Titanstring_Bow)",
+        "image": "https://bg3.wiki/w/images/thumb/4/46/Pushing_Attack_Ranged_Icon.webp/40px-Pushing_Attack_Ranged_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Titanstring Bow",
+      "location": "Sold by Brem. Only available after completing Quest by Zarys. 💰",
+      "area": "Zhentarim Hideout"
+    }
+  },
+  {
+    "name": "The Dead Shot",
+    "type": "Longbows",
+    "url": "https://bg3.wiki/wiki/The_Dead_Shot",
+    "image": "https://bg3.wiki/w/images/thumb/7/79/Longbow_PlusOne_Unfaded_Icon.png/50px-Longbow_PlusOne_Unfaded_Icon.png",
+    "price": 770,
+    "weight": 1.1,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Improved Critical",
+        "src": "https://bg3.wiki/wiki/Improved_Critical",
+        "type": "passive"
+      },
+      {
+        "name": "Keen Attack",
+        "src": "https://bg3.wiki/wiki/Keen_Attack",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d8 + 2"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "The Dead Shot",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Gontr Mael",
+    "type": "Longbows",
+    "url": "https://bg3.wiki/wiki/Gontr_Mael",
+    "image": "https://bg3.wiki/w/images/thumb/a/a4/Gontr_Mael_Unfaded_Icon.png/50px-Gontr_Mael_Unfaded_Icon.png",
+    "price": 1000,
+    "weight": 1.1,
+    "rarity": "legendary",
+    "effects": [
+      {
+        "name": "Promised Victory",
+        "src": "https://bg3.wiki/wiki/Promised_Victory",
+        "type": "passive"
+      },
+      {
+        "name": "Gontr Mael: Glowing",
+        "src": "https://bg3.wiki/wiki/Gontr_Mael:_Glowing",
+        "image": "https://bg3.wiki/w/images/thumb/5/5c/Light_Icon.webp/40px-Light_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Celestial Haste",
+        "src": "https://bg3.wiki/wiki/Celestial_Haste",
+        "image": "https://bg3.wiki/w/images/thumb/1/11/Haste_Icon.webp/40px-Haste_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Bolt of Celestial Light",
+        "src": "https://bg3.wiki/wiki/Bolt_of_Celestial_Light",
+        "image": "https://bg3.wiki/w/images/thumb/9/92/Bolt_of_Celestial_Light_Icon.webp/40px-Bolt_of_Celestial_Light_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+3",
+    "damage": [
+      "1d8 + 3"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Gontr Mael",
+      "location": "Steel Watch Foundry"
+    }
+  },
+  {
+    "name": "Light Crossbow +1",
+    "type": "Light Crossbows",
+    "url": "https://bg3.wiki/wiki/Light_Crossbow_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/c/c9/Light_Crossbow_PlusOne_Unfaded_Icon.png/50px-Light_Crossbow_PlusOne_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 2.25,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ]
+  },
+  {
+    "name": "Sharran Crossbow",
+    "type": "Light Crossbows",
+    "url": "https://bg3.wiki/wiki/Sharran_Crossbow",
+    "image": "https://bg3.wiki/w/images/thumb/0/09/Light_Crossbow_Unfaded_Icon.png/50px-Light_Crossbow_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 2.25,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ]
+  },
+  {
+    "name": "Crossbow of Arcane Force",
+    "type": "Heavy Crossbows",
+    "url": "https://bg3.wiki/wiki/Crossbow_of_Arcane_Force",
+    "image": "https://bg3.wiki/w/images/thumb/b/b6/Crossbow_of_Arcane_Force_Unfaded_Icon.png/50px-Crossbow_of_Arcane_Force_Unfaded_Icon.png",
+    "price": 130,
+    "weight": 8.1,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Arcane Ammunition",
+        "src": "https://bg3.wiki/wiki/Arcane_Ammunition",
+        "image": "https://bg3.wiki/w/images/thumb/f/ff/Arcane_Ammunition_Icon.webp/40px-Arcane_Ammunition_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d10 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Crossbow of Arcane Force",
+      "location": "Dropped as loot by Raider G'r'ath. 🎁",
+      "area": "Crèche Y'llek"
+    }
+  },
+  {
+    "name": "Gandrel's Aspiration",
+    "type": "Heavy Crossbows",
+    "url": "https://bg3.wiki/wiki/Gandrel%27s_Aspiration",
+    "image": "https://bg3.wiki/w/images/thumb/5/59/Heavy_Crossbow_PlusOne_Unfaded_Icon.png/50px-Heavy_Crossbow_PlusOne_Unfaded_Icon.png",
+    "price": 130,
+    "weight": 8.1,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Feller of Monsters",
+        "src": "https://bg3.wiki/wiki/Feller_of_Monsters",
+        "type": "passive"
+      },
+      {
+        "name": "Sacred Munitions",
+        "src": "https://bg3.wiki/wiki/Sacred_Munitions",
+        "image": "https://bg3.wiki/w/images/thumb/1/1a/Sacred_Munitions_Icon.webp/40px-Sacred_Munitions_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d10 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Gandrel's Aspiration",
+      "location": "Dropped as loot by Gandrel. 🎁",
+      "area": "Sunlit Wetlands"
+    }
+  },
+  {
+    "name": "Githyanki Crossbow",
+    "type": "Heavy Crossbows",
+    "url": "https://bg3.wiki/wiki/Githyanki_Crossbow",
+    "image": "https://bg3.wiki/w/images/thumb/c/ce/Githyanki_Heavy_Crossbow_Unfaded_Icon.png/50px-Githyanki_Heavy_Crossbow_Unfaded_Icon.png",
+    "price": 85,
+    "weight": 8.1,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d10 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ]
+  },
+  {
+    "name": "Heavy Crossbow +1",
+    "type": "Heavy Crossbows",
+    "url": "https://bg3.wiki/wiki/Heavy_Crossbow_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/5/59/Heavy_Crossbow_PlusOne_Unfaded_Icon.png/50px-Heavy_Crossbow_PlusOne_Unfaded_Icon.png",
+    "price": 85,
+    "weight": 8.1,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d10 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ]
+  },
+  {
+    "name": "Giantbreaker",
+    "type": "Heavy Crossbows",
+    "url": "https://bg3.wiki/wiki/Giantbreaker",
+    "image": "https://bg3.wiki/w/images/thumb/5/59/Heavy_Crossbow_PlusOne_Unfaded_Icon.png/50px-Heavy_Crossbow_PlusOne_Unfaded_Icon.png",
+    "price": 380,
+    "weight": 8.1,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Heavy Hitter",
+        "src": "https://bg3.wiki/wiki/Heavy_Hitter",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d10 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Giantbreaker",
+      "location": "Sold by Brem. Only available after completing Quest by Zarys. 💰",
+      "area": "Zhentarim Hideout"
+    }
+  },
+  {
+    "name": "Harold",
+    "type": "Heavy Crossbows",
+    "url": "https://bg3.wiki/wiki/Harold",
+    "image": "https://bg3.wiki/w/images/thumb/5/59/Heavy_Crossbow_PlusOne_Unfaded_Icon.png/50px-Heavy_Crossbow_PlusOne_Unfaded_Icon.png",
+    "price": 480,
+    "weight": 8.1,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Haroldish Doom",
+        "src": "https://bg3.wiki/wiki/Haroldish_Doom",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d10 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Harold",
+      "location": "Quest Reward by Zarys.",
+      "area": "Zhentarim Hideout"
+    }
+  },
+  {
+    "name": "The Long Arm of the Gur",
+    "type": "Heavy Crossbows",
+    "url": "https://bg3.wiki/wiki/The_Long_Arm_of_the_Gur",
+    "image": "https://bg3.wiki/w/images/thumb/5/59/Heavy_Crossbow_PlusOne_Unfaded_Icon.png/50px-Heavy_Crossbow_PlusOne_Unfaded_Icon.png",
+    "price": 380,
+    "weight": 8.1,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Revenant Scourge",
+        "src": "https://bg3.wiki/wiki/Revenant_Scourge",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d10 + 2"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "The Long Arm of the Gur",
+      "location": "The Counting House"
+    }
+  },
+  {
+    "name": "Fabricated Arbalest",
+    "type": "Heavy Crossbows",
+    "url": "https://bg3.wiki/wiki/Fabricated_Arbalest",
+    "image": "https://bg3.wiki/w/images/thumb/5/59/Heavy_Crossbow_PlusOne_Unfaded_Icon.png/50px-Heavy_Crossbow_PlusOne_Unfaded_Icon.png",
+    "price": 960,
+    "weight": 8.1,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Dazzling Ray",
+        "src": "https://bg3.wiki/wiki/Dazzling_Ray",
+        "image": "https://bg3.wiki/w/images/thumb/6/63/Sunbeam_Icon.webp/40px-Sunbeam_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Illuminating Shot",
+        "src": "https://bg3.wiki/wiki/Illuminating_Shot",
+        "image": "https://bg3.wiki/w/images/thumb/e/e2/Illuminating_Shot_Icon.webp/40px-Illuminating_Shot_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d10 + 2"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Fabricated Arbalest",
+      "location": "Wyrm's Rock Fortress"
+    }
+  },
+  {
+    "name": "Hellfire Engine Crossbow",
+    "type": "Heavy Crossbows",
+    "url": "https://bg3.wiki/wiki/Hellfire_Engine_Crossbow",
+    "image": "https://bg3.wiki/w/images/thumb/5/53/Hellfire_Engine_Crossbow_Unfaded_Icon.png/50px-Hellfire_Engine_Crossbow_Unfaded_Icon.png",
+    "price": 960,
+    "weight": 8.1,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Lightning Arrow",
+        "src": "https://bg3.wiki/wiki/Lightning_Arrow",
+        "image": "https://bg3.wiki/w/images/thumb/e/e3/Lightning_Arrow_Icon.webp/40px-Lightning_Arrow_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Reposition Malefactor",
+        "src": "https://bg3.wiki/wiki/Reposition_Malefactor",
+        "image": "https://bg3.wiki/w/images/thumb/d/d9/Reposition_Malefactor_Icon.webp/40px-Reposition_Malefactor_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d10 + 2"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Hellfire Engine Crossbow",
+      "location": "Steel Watch Foundry"
+    }
+  },
+  {
+    "name": "Javelin +1",
+    "type": "Javelins",
+    "url": "https://bg3.wiki/wiki/Javelin_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/f/fe/Javelin_PlusOne_Unfaded_Icon.png/50px-Javelin_PlusOne_Unfaded_Icon.png",
+    "price": 10,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ]
+  },
+  {
+    "name": "Comeback Handaxe",
+    "type": "Handaxes",
+    "url": "https://bg3.wiki/wiki/Comeback_Handaxe",
+    "image": "https://bg3.wiki/w/images/thumb/c/cf/Handaxe_PlusOne_Unfaded_Icon.png/50px-Handaxe_PlusOne_Unfaded_Icon.png",
+    "price": 1,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Comeback Handaxe",
+      "location": "Circus of the Last Days"
+    }
+  },
+  {
+    "name": "Dragon's Grasp",
+    "type": "Handaxes",
+    "url": "https://bg3.wiki/wiki/Dragon%27s_Grasp",
+    "image": "https://bg3.wiki/w/images/thumb/c/cf/Handaxe_PlusOne_Unfaded_Icon.png/50px-Handaxe_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Burned Alive",
+        "src": "https://bg3.wiki/wiki/Burned_Alive",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d6"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Dragon's Grasp",
+      "location": "Sold by Arron. 💰",
+      "area": "Druid Grove"
+    }
+  },
+  {
+    "name": "Handaxe +1",
+    "type": "Handaxes",
+    "url": "https://bg3.wiki/wiki/Handaxe_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/c/cf/Handaxe_PlusOne_Unfaded_Icon.png/50px-Handaxe_PlusOne_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ]
+  },
+  {
+    "name": "Ritual Axe",
+    "type": "Handaxes",
+    "url": "https://bg3.wiki/wiki/Ritual_Axe",
+    "image": "https://bg3.wiki/w/images/thumb/c/cf/Handaxe_PlusOne_Unfaded_Icon.png/50px-Handaxe_PlusOne_Unfaded_Icon.png",
+    "price": 280,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "The Scourge Mistress' Bane",
+        "src": "https://bg3.wiki/wiki/The_Scourge_Mistress%27_Bane",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d6"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Ritual Axe",
+      "location": "Found on the table next to Abdirak.",
+      "area": "Shattered Sanctum"
+    }
+  },
+  {
+    "name": "Ceremonial Mace",
+    "type": "Maces",
+    "url": "https://bg3.wiki/wiki/Ceremonial_Mace",
+    "image": "https://bg3.wiki/w/images/thumb/8/8f/Mace_PlusOne_Unfaded_Icon.png/50px-Mace_PlusOne_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 1.8,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Ceremonial Mace",
+      "location": "Dropped as loot by a random kobald in the Firewine storage room. 🎁",
+      "area": "Rosymorn Monastery"
+    }
+  },
+  {
+    "name": "Infernal Mace (Uncommon)",
+    "type": "Maces",
+    "url": "https://bg3.wiki/wiki/Infernal_Mace_(Uncommon)",
+    "image": "https://bg3.wiki/w/images/thumb/8/8f/Mace_PlusOne_Unfaded_Icon.png/50px-Mace_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 1.8,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Infernal Weapon",
+        "src": "https://bg3.wiki/wiki/Infernal_Weapon",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1",
+      "3"
+    ],
+    "damageType": [
+      "Bludgeoning",
+      "Poison"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Infernal Mace (Uncommon)",
+      "location": "Felogyr's Fireworks"
+    }
+  },
+  {
+    "name": "Loviatar's Scourge",
+    "type": "Maces",
+    "url": "https://bg3.wiki/wiki/Loviatar%27s_Scourge",
+    "image": "https://bg3.wiki/w/images/thumb/8/8f/Mace_PlusOne_Unfaded_Icon.png/50px-Mace_PlusOne_Unfaded_Icon.png",
+    "price": 370,
+    "weight": 1.8,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Willing Whip",
+        "src": "https://bg3.wiki/wiki/Willing_Whip",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d6",
+      "1d6"
+    ],
+    "damageType": [
+      "Bludgeoning",
+      "Necrotic"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Loviatar's Scourge",
+      "location": "Dropped as loot by Abdirak. 🎁",
+      "area": "Shattered Sanctum"
+    }
+  },
+  {
+    "name": "Mace +1",
+    "type": "Maces",
+    "url": "https://bg3.wiki/wiki/Mace_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/8/8f/Mace_PlusOne_Unfaded_Icon.png/50px-Mace_PlusOne_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 1.8,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ]
+  },
+  {
+    "name": "Xyanyde",
+    "type": "Maces",
+    "url": "https://bg3.wiki/wiki/Xyanyde",
+    "image": "https://bg3.wiki/w/images/thumb/8/8f/Mace_PlusOne_Unfaded_Icon.png/50px-Mace_PlusOne_Unfaded_Icon.png",
+    "price": 330,
+    "weight": 1.8,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Xyanyde's Fire",
+        "src": "https://bg3.wiki/wiki/Xyanyde%27s_Fire",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Xyanyde",
+      "location": "Dropped as loot by Minthara. 🎁",
+      "area": "Shattered Sanctum"
+    }
+  },
+  {
+    "name": "Adamantine Mace",
+    "type": "Maces",
+    "url": "https://bg3.wiki/wiki/Adamantine_Mace",
+    "image": "https://bg3.wiki/w/images/thumb/0/03/Adamantine_Mace_Unfaded_Icon.png/50px-Adamantine_Mace_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 1.9,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Diamondsbane",
+        "src": "https://bg3.wiki/wiki/Diamondsbane",
+        "type": "passive"
+      },
+      {
+        "name": "Lethal Weapon",
+        "src": "https://bg3.wiki/wiki/Lethal_Weapon_(Bludgeoning)",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Adamantine Mace",
+      "location": "Forged in The Adamantine Forge with a Mace Mould and Mithral Ore.",
+      "area": "The Adamantine Forge"
+    }
+  },
+  {
+    "name": "Infernal Mace",
+    "type": "Maces",
+    "url": "https://bg3.wiki/wiki/Infernal_Mace",
+    "image": "https://bg3.wiki/w/images/thumb/8/8f/Mace_PlusOne_Unfaded_Icon.png/50px-Mace_PlusOne_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Infernal Weapon",
+        "src": "https://bg3.wiki/wiki/Infernal_Weapon",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2",
+      "3"
+    ],
+    "damageType": [
+      "Bludgeoning",
+      "Poison"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Infernal Mace",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Mace +2",
+    "type": "Maces",
+    "url": "https://bg3.wiki/wiki/Mace_%2B2",
+    "image": "https://bg3.wiki/w/images/thumb/8/89/Mace_PlusTwo_Unfaded_Icon.png/50px-Mace_PlusTwo_Unfaded_Icon.png",
+    "price": 95,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ]
+  },
+  {
+    "name": "Shattered Flail",
+    "type": "Maces",
+    "url": "https://bg3.wiki/wiki/Shattered_Flail",
+    "image": "https://bg3.wiki/w/images/thumb/7/76/Shattered_Flail_Unfaded_Icon.png/50px-Shattered_Flail_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Yeenoghu's Gift",
+        "src": "https://bg3.wiki/wiki/Yeenoghu%27s_Gift",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Shattered Flail",
+      "location": "Dropped as loot by Flind. 🎁",
+      "area": "The Risen Road"
+    }
+  },
+  {
+    "name": "Handmaiden's Mace",
+    "type": "Maces",
+    "url": "https://bg3.wiki/wiki/Handmaiden%27s_Mace",
+    "image": "https://bg3.wiki/w/images/thumb/8/89/Mace_PlusTwo_Unfaded_Icon.png/50px-Mace_PlusTwo_Unfaded_Icon.png",
+    "price": 480,
+    "weight": 1.8,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Set the wearer's Strength score to 18. The enchantment has no effect if their Strength score is higher without it.",
+        "type": "list"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2",
+      "1d6"
+    ],
+    "damageType": [
+      "Bludgeoning",
+      "Poison"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Handmaiden's Mace",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Devotee's Mace",
+    "type": "Maces",
+    "url": "https://bg3.wiki/wiki/Devotee%27s_Mace",
+    "image": "https://bg3.wiki/w/images/thumb/0/09/Devotee%27s_Mace_Unfaded_Icon.png/50px-Devotee%27s_Mace_Unfaded_Icon.png",
+    "price": 640,
+    "weight": 1.8,
+    "rarity": "legendary",
+    "effects": [
+      {
+        "name": "Main Hand Only",
+        "type": "passive"
+      },
+      {
+        "name": "Healing Incense Aura",
+        "src": "https://bg3.wiki/wiki/Healing_Incense_Aura",
+        "image": "https://bg3.wiki/w/images/thumb/6/68/Healing_Incense_Aura_Icon.webp/40px-Healing_Incense_Aura_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+3",
+    "damage": [
+      "1d6 + 3",
+      "1d8"
+    ],
+    "damageType": [
+      "Bludgeoning",
+      "Radiant"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Devotee's Mace",
+      "location": "Divine Intervention Spell"
+    }
+  },
+  {
+    "name": "The Blood of Lathander",
+    "type": "Maces",
+    "url": "https://bg3.wiki/wiki/The_Blood_of_Lathander",
+    "image": "https://bg3.wiki/w/images/thumb/b/b2/The_Blood_of_Lathander_Unfaded_Icon.png/50px-The_Blood_of_Lathander_Unfaded_Icon.png",
+    "price": 640,
+    "weight": 1.8,
+    "rarity": "legendary",
+    "effects": [
+      {
+        "name": "Lathander's Blessing",
+        "src": "https://bg3.wiki/wiki/Lathander%27s_Blessing",
+        "type": "passive"
+      },
+      {
+        "name": "Lathander's Light",
+        "src": "https://bg3.wiki/wiki/Lathander%27s_Light",
+        "image": "https://bg3.wiki/w/images/thumb/4/40/Lathander%27s_Light_Icon.webp/40px-Lathander%27s_Light_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Sunbeam",
+        "src": "https://bg3.wiki/wiki/Sunbeam",
+        "image": "https://bg3.wiki/w/images/thumb/6/63/Sunbeam_Icon.webp/40px-Sunbeam_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+3",
+    "damage": [
+      "1d6 + 3"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 1,
+      "name": "The Blood of Lathander",
+      "location": "Quest Reward by Find the Blood of Lathander quest.",
+      "area": "Crèche Y'llek"
+    }
+  },
+  {
+    "name": "Club +1",
+    "type": "Clubs",
+    "url": "https://bg3.wiki/wiki/Club_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/1/12/Enforcer_Club_Unfaded_Icon.png/50px-Enforcer_Club_Unfaded_Icon.png",
+    "price": 17,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d4 + 1"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ]
+  },
+  {
+    "name": "Club of Hill Giant Strength",
+    "type": "Clubs",
+    "url": "https://bg3.wiki/wiki/Club_of_Hill_Giant_Strength",
+    "image": "https://bg3.wiki/w/images/thumb/e/ea/Club_Unfaded_Icon.png/50px-Club_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Splinters of a Giant's Might",
+        "src": "https://bg3.wiki/wiki/Splinters_of_a_Giant%27s_Might",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d4"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Club of Hill Giant Strength",
+      "location": "Found by breaking the Stool of Hill Giant Strength on the highest floor of Arcane Tower, with Bernard. The stool is underneath the thatched roof section and is knocked over on its side.",
+      "area": "Arcane Tower"
+    }
+  },
+  {
+    "name": "Ironwood Club",
+    "type": "Clubs",
+    "url": "https://bg3.wiki/wiki/Ironwood_Club",
+    "image": "https://bg3.wiki/w/images/thumb/0/0f/Wood_Woad_Twisting_Branch_Unfaded_Icon.png/50px-Wood_Woad_Twisting_Branch_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "When  Shillelagh is cast on this weapon, grants  Ironwood Harmony (+1d4 Bludgeoning damage).",
+        "image": "https://bg3.wiki/w/images/thumb/6/68/Shillelagh_Icon.webp/25px-Shillelagh_Icon.webp.png",
+        "type": "list"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d4 + 1"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Ironwood Club",
+      "location": "Ruined Battlefield"
+    }
+  },
+  {
+    "name": "Shadow Lantern",
+    "type": "Clubs",
+    "url": "https://bg3.wiki/wiki/Shadow_Lantern",
+    "image": "https://bg3.wiki/w/images/thumb/3/3e/Moonlantern_Unfaded_Icon.png/50px-Moonlantern_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.9,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Conjure Shadow Lantern Wraith",
+        "src": "https://bg3.wiki/wiki/Conjure_Shadow_Lantern_Wraith",
+        "image": "https://bg3.wiki/w/images/thumb/d/d0/Conjure_Shadow_Lantern_Wraith_Icon.webp/40px-Conjure_Shadow_Lantern_Wraith_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d4"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Shadow Lantern",
+      "location": "Moonrise Tower"
+    }
+  },
+  {
+    "name": "Moonlantern",
+    "type": "Clubs",
+    "url": "https://bg3.wiki/wiki/Moonlantern",
+    "image": "https://bg3.wiki/w/images/thumb/3/3e/Moonlantern_Unfaded_Icon.png/50px-Moonlantern_Unfaded_Icon.png",
+    "price": 30,
+    "weight": 0.9,
+    "rarity": "story",
+    "effects": [],
+    "enchantment": "",
+    "damage": [
+      "1d4"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ]
+  },
+  {
+    "name": "Torch of Revocation",
+    "type": "Clubs",
+    "url": "https://bg3.wiki/wiki/Torch_of_Revocation",
+    "image": "https://bg3.wiki/w/images/thumb/f/f5/Torch_of_Revocation_Unfaded_Icon.png/50px-Torch_of_Revocation_Unfaded_Icon.png",
+    "price": 145,
+    "weight": 0.9,
+    "rarity": "story",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d4 + 1",
+      "1d4",
+      "1d4"
+    ],
+    "damageType": [
+      "Bludgeoning",
+      "Necrotic",
+      "Fire"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Torch of Revocation",
+      "location": "Philgrave's Mansion"
+    }
+  },
+  {
+    "name": "Light Hammer +1",
+    "type": "Light Hammers",
+    "url": "https://bg3.wiki/wiki/Light_Hammer_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/2/23/Light_Hammer_PlusOne_Unfaded_Icon.png/50px-Light_Hammer_PlusOne_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d4 + 1"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ]
+  },
+  {
+    "name": "Shining Staver-of-Skulls",
+    "type": "Light Hammers",
+    "url": "https://bg3.wiki/wiki/Shining_Staver-of-Skulls",
+    "image": "https://bg3.wiki/w/images/thumb/2/23/Light_Hammer_PlusOne_Unfaded_Icon.png/50px-Light_Hammer_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Light - This object has an aura of light with a radius of  7.5 m / 25 ft.",
+        "image": "https://bg3.wiki/w/images/thumb/1/13/Light_Condition_Icon.webp/25px-Light_Condition_Icon.webp.png",
+        "type": "list"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d4 + 1",
+      "1d4"
+    ],
+    "damageType": [
+      "Bludgeoning",
+      "Radiant"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Shining Staver-of-Skulls",
+      "location": "Dropped as loot or Sold by Corsair Greymon. 💰 🎁",
+      "area": "Grymforge"
+    }
+  },
+  {
+    "name": "Skybreaker",
+    "type": "Light Hammers",
+    "url": "https://bg3.wiki/wiki/Skybreaker",
+    "image": "https://bg3.wiki/w/images/thumb/a/a3/Light_Hammer_B_PlusOne_Unfaded_Icon.png/50px-Light_Hammer_B_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Searing Smite",
+        "src": "https://bg3.wiki/wiki/Searing_Smite",
+        "image": "https://bg3.wiki/w/images/thumb/5/50/Searing_Smite_Icon.webp/40px-Searing_Smite_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d4 + 1"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Skybreaker",
+      "location": "Found in a locked chest in front of the Arcane Tower.",
+      "area": "Arcane Tower"
+    }
+  },
+  {
+    "name": "Wulbren's Hammer",
+    "type": "Light Hammers",
+    "url": "https://bg3.wiki/wiki/Wulbren%27s_Hammer",
+    "image": "https://bg3.wiki/w/images/thumb/9/91/Light_Hammer_B_Unfaded_Icon.png/50px-Light_Hammer_B_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.9,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "2d4Force damage against world objects (unlisted)",
+        "image": "https://bg3.wiki/w/images/thumb/d/d1/Force_Damage_Icon.png/25px-Force_Damage_Icon.png",
+        "type": "list"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d4 + 1"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Wulbren's Hammer",
+      "location": "Moonrise Towers"
+    }
+  },
+  {
+    "name": "Sickle of BOOOAL",
+    "type": "Sickles",
+    "url": "https://bg3.wiki/wiki/Sickle_of_BOOOAL",
+    "image": "https://bg3.wiki/w/images/thumb/3/3c/Sickle_of_BOOOAL_Unfaded_Icon.png/50px-Sickle_of_BOOOAL_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.9,
+    "rarity": "rare",
+    "effects": [],
+    "enchantment": "",
+    "damage": [
+      "2d4"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Sickle of BOOOAL",
+      "location": "Found in the Harpy's Nest.",
+      "area": "The Festering Cove"
+    }
+  },
+  {
+    "name": "Sussur Sickle",
+    "type": "Sickles",
+    "url": "https://bg3.wiki/wiki/Sussur_Sickle",
+    "image": "https://bg3.wiki/w/images/thumb/8/88/Sussur_Sickle_Unfaded_Icon.png/50px-Sussur_Sickle_Unfaded_Icon.png",
+    "price": 120,
+    "weight": 0.9,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Silences the target on hit if it fails a DC 12  Constitution saving throw.",
+        "image": "https://bg3.wiki/w/images/thumb/b/b6/Silenced_Condition_Icon.webp/25px-Silenced_Condition_Icon.webp.png",
+        "type": "list"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d4 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Sussur Sickle",
+      "location": "Quest Rewards by combining a Sickle with Sussur Tree Bark in the Blacksmith's Forge found in one of the buildings in the village.",
+      "area": "Blighted Village"
+    }
+  },
+  {
+    "name": "Wavemother's Sickle",
+    "type": "Sickles",
+    "url": "https://bg3.wiki/wiki/Wavemother%27s_Sickle",
+    "image": "https://bg3.wiki/w/images/thumb/8/88/Sussur_Sickle_Unfaded_Icon.png/50px-Sussur_Sickle_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.9,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Watery Guidance",
+        "src": "https://bg3.wiki/wiki/Watery_Guidance",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d4 + 2",
+      "1d4"
+    ],
+    "damageType": [
+      "Slashing",
+      "Cold"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Wavemother's Sickle",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Exterminator's Axe",
+    "type": "Greataxes",
+    "url": "https://bg3.wiki/wiki/Exterminator%27s_Axe",
+    "image": "https://bg3.wiki/w/images/thumb/5/55/Greataxe_PlusOne_Unfaded_Icon.png/50px-Greataxe_PlusOne_Unfaded_Icon.png",
+    "price": 130,
+    "weight": 3.15,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Scourge of Pests",
+        "src": "https://bg3.wiki/wiki/Scourge_of_Pests",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d12"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Exterminator's Axe",
+      "location": "Dropped as loot by Gekh Coal. 🎁",
+      "area": "Underdark"
+    }
+  },
+  {
+    "name": "Greataxe +1",
+    "type": "Greataxes",
+    "url": "https://bg3.wiki/wiki/Greataxe_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/5/55/Greataxe_PlusOne_Unfaded_Icon.png/50px-Greataxe_PlusOne_Unfaded_Icon.png",
+    "price": 85,
+    "weight": 3.15,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d12 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ]
+  },
+  {
+    "name": "The Undead Bane",
+    "type": "Greataxes",
+    "url": "https://bg3.wiki/wiki/The_Undead_Bane",
+    "image": "https://bg3.wiki/w/images/thumb/b/b7/Greataxe_B_PlusOne_Unfaded_Icon.png/50px-Greataxe_B_PlusOne_Unfaded_Icon.png",
+    "price": 130,
+    "weight": 3.15,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Slay the Wicked",
+        "src": "https://bg3.wiki/wiki/Slay_the_Wicked",
+        "type": "passive"
+      },
+      {
+        "name": "Profane Scourge",
+        "src": "https://bg3.wiki/wiki/Profane_Scourge",
+        "image": "https://bg3.wiki/w/images/thumb/d/dd/Profane_Scourge_Icon.webp/40px-Profane_Scourge_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d12 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "The Undead Bane",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Very Heavy Greataxe",
+    "type": "Greataxes",
+    "url": "https://bg3.wiki/wiki/Very_Heavy_Greataxe",
+    "image": "https://bg3.wiki/w/images/thumb/b/b7/Greataxe_B_PlusOne_Unfaded_Icon.png/50px-Greataxe_B_PlusOne_Unfaded_Icon.png",
+    "price": 130,
+    "weight": 9,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Gargantuan Cleave",
+        "src": "https://bg3.wiki/wiki/Gargantuan_Cleave",
+        "image": "https://bg3.wiki/w/images/thumb/0/01/Gargantuan_Cleave_Icon.webp/40px-Gargantuan_Cleave_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d12 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Very Heavy Greataxe",
+      "location": "Dropped as loot by Fezzerk. 🎁",
+      "area": "Blighted Village"
+    }
+  },
+  {
+    "name": "Blooded Greataxe",
+    "type": "Greataxes",
+    "url": "https://bg3.wiki/wiki/Blooded_Greataxe",
+    "image": "https://bg3.wiki/w/images/thumb/d/d6/Blooded_Greataxe_Unfaded_Icon.png/50px-Blooded_Greataxe_Unfaded_Icon.png",
+    "price": 380,
+    "weight": 3.15,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Relentless Revenge",
+        "src": "https://bg3.wiki/wiki/Relentless_Revenge",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d12 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Blooded Greataxe",
+      "location": "Sold by main Merchants, item in Merchant Item Pool. 💰",
+      "area": "Shattered Sanctum"
+    }
+  },
+  {
+    "name": "Defender Greataxe",
+    "type": "Greataxes",
+    "url": "https://bg3.wiki/wiki/Defender_Greataxe",
+    "image": "https://bg3.wiki/w/images/thumb/c/ce/Greataxe_PlusTwo_Unfaded_Icon.png/50px-Greataxe_PlusTwo_Unfaded_Icon.png",
+    "price": 380,
+    "weight": 3.15,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Defensive Attack (passive feature)",
+        "src": "https://bg3.wiki/wiki/Defensive_Attack_(passive_feature)",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d12 + 2"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Defender Greataxe",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Greataxe +2",
+    "type": "Greataxes",
+    "url": "https://bg3.wiki/wiki/Greataxe_%2B2",
+    "image": "https://bg3.wiki/w/images/thumb/c/ce/Greataxe_PlusTwo_Unfaded_Icon.png/50px-Greataxe_PlusTwo_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 3.15,
+    "rarity": "rare",
+    "effects": [],
+    "enchantment": "+2",
+    "damage": [
+      "1d12 + 2"
+    ],
+    "damageType": [
+      "Slashing"
+    ]
+  },
+  {
+    "name": "Hellfire Greataxe",
+    "type": "Greataxes",
+    "url": "https://bg3.wiki/wiki/Hellfire_Greataxe",
+    "image": "https://bg3.wiki/w/images/thumb/c/ce/Greataxe_PlusTwo_Unfaded_Icon.png/50px-Greataxe_PlusTwo_Unfaded_Icon.png",
+    "price": 960,
+    "weight": 3.15,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Thermodynamo",
+        "src": "https://bg3.wiki/wiki/Thermodynamo",
+        "type": "passive"
+      },
+      {
+        "name": "Hellflame Cleave",
+        "src": "https://bg3.wiki/wiki/Hellflame_Cleave",
+        "image": "https://bg3.wiki/w/images/thumb/7/7b/Hellflame_Cleave_Icon.webp/40px-Hellflame_Cleave_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d12 + 2",
+      "1d6"
+    ],
+    "damageType": [
+      "Slashing",
+      "Fire"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Hellfire Greataxe",
+      "location": "Sorcerous Sundries"
+    }
+  },
+  {
+    "name": "Sethan",
+    "type": "Greataxes",
+    "url": "https://bg3.wiki/wiki/Sethan",
+    "image": "https://bg3.wiki/w/images/thumb/c/ce/Greataxe_PlusTwo_Unfaded_Icon.png/50px-Greataxe_PlusTwo_Unfaded_Icon.png",
+    "price": 960,
+    "weight": 3.15,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Sethan: Spiritual Greataxe",
+        "src": "https://bg3.wiki/wiki/Sethan:_Spiritual_Greataxe",
+        "image": "https://bg3.wiki/w/images/thumb/f/fa/Spiritual_Weapon_Greataxe_Icon.webp/40px-Spiritual_Weapon_Greataxe_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Sethan: Reduce",
+        "src": "https://bg3.wiki/wiki/Sethan:_Reduce",
+        "image": "https://bg3.wiki/w/images/thumb/e/ef/Reduce_Icon.webp/40px-Reduce_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d12 + 2"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Sethan",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Argument Solver",
+    "type": "Greatclubs",
+    "url": "https://bg3.wiki/wiki/Argument_Solver",
+    "image": "https://bg3.wiki/w/images/thumb/5/5e/Greatclub_PlusOne_Unfaded_Icon.png/50px-Greatclub_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 4.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Poison Mist",
+        "src": "https://bg3.wiki/wiki/Poison_Mist",
+        "image": "https://bg3.wiki/w/images/thumb/c/cb/Poison_Mist_Icon.webp/40px-Poison_Mist_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Argument Solver",
+      "location": "Moonrise Towers"
+    }
+  },
+  {
+    "name": "Greatclub +1",
+    "type": "Greatclubs",
+    "url": "https://bg3.wiki/wiki/Greatclub_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/5/5e/Greatclub_PlusOne_Unfaded_Icon.png/50px-Greatclub_PlusOne_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 4.5,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ]
+  },
+  {
+    "name": "Punch-Drunk Bastard",
+    "type": "Greatclubs",
+    "url": "https://bg3.wiki/wiki/Punch-Drunk_Bastard",
+    "image": "https://bg3.wiki/w/images/thumb/5/5e/Greatclub_PlusOne_Unfaded_Icon.png/50px-Greatclub_PlusOne_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 4.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Tippler's Rage",
+        "src": "https://bg3.wiki/wiki/Tippler%27s_Rage",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Punch-Drunk Bastard",
+      "location": "The Waning Moon"
+    }
+  },
+  {
+    "name": "Rat Bat",
+    "type": "Greatclubs",
+    "url": "https://bg3.wiki/wiki/Rat_Bat",
+    "image": "https://bg3.wiki/w/images/thumb/3/39/Greatclub_Unfaded_Icon.png/50px-Greatclub_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 4.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Rat Catcher",
+        "src": "https://bg3.wiki/wiki/Rat_Catcher",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1",
+      "1d6"
+    ],
+    "damageType": [
+      "Bludgeoning",
+      "Piercing"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Rat Bat",
+      "location": "The Waning Moon"
+    }
+  },
+  {
+    "name": "Everburn Blade",
+    "type": "Greatswords",
+    "url": "https://bg3.wiki/wiki/Everburn_Blade",
+    "image": "https://bg3.wiki/w/images/thumb/f/fc/Greatsword_B_PlusOne_Unfaded_Icon.png/50px-Greatsword_B_PlusOne_Unfaded_Icon.png",
+    "price": 130,
+    "weight": 2.7,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "",
+    "damage": [
+      "2d6",
+      "1d4"
+    ],
+    "damageType": [
+      "Slashing",
+      "Fire"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Everburn Blade",
+      "location": "Dropped as loot by Commander Zhalk. 🎁",
+      "area": "Nautiloid"
+    }
+  },
+  {
+    "name": "Githyanki Greatsword",
+    "type": "Greatswords",
+    "url": "https://bg3.wiki/wiki/Githyanki_Greatsword",
+    "image": "https://bg3.wiki/w/images/thumb/b/b5/Githyanki_Greatsword_Unfaded_Icon.png/50px-Githyanki_Greatsword_Unfaded_Icon.png",
+    "price": 85,
+    "weight": 2.7,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "2d6 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ]
+  },
+  {
+    "name": "Githyanki Greatsword (Psionic)",
+    "type": "Greatswords",
+    "url": "https://bg3.wiki/wiki/Githyanki_Greatsword_(Psionic)",
+    "image": "https://bg3.wiki/w/images/thumb/b/b5/Githyanki_Greatsword_Unfaded_Icon.png/50px-Githyanki_Greatsword_Unfaded_Icon.png",
+    "price": 130,
+    "weight": 2.7,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Githborn Psionic Weapon",
+        "src": "https://bg3.wiki/wiki/Githborn_Psionic_Weapon",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "2d6 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ]
+  },
+  {
+    "name": "Greatsword +1",
+    "type": "Greatswords",
+    "url": "https://bg3.wiki/wiki/Greatsword_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/c/c2/Greatsword_PlusOne_Unfaded_Icon.png/50px-Greatsword_PlusOne_Unfaded_Icon.png",
+    "price": 85,
+    "weight": 2.7,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "2d6 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ]
+  },
+  {
+    "name": "Svartlebee's Woundseeker",
+    "type": "Greatswords",
+    "url": "https://bg3.wiki/wiki/Svartlebee%27s_Woundseeker",
+    "image": "https://bg3.wiki/w/images/thumb/5/50/Greatsword_B_Unfaded_Icon.png/50px-Greatsword_B_Unfaded_Icon.png",
+    "price": 130,
+    "weight": 2.7,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Deepen the Wound",
+        "src": "https://bg3.wiki/wiki/Deepen_the_Wound",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "2d6 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Svartlebee's Woundseeker",
+      "location": "Dropped as loot by Gauntlet Yeva. 🎁",
+      "area": "Waukeen's Rest"
+    }
+  },
+  {
+    "name": "Sword of Justice",
+    "type": "Greatswords",
+    "url": "https://bg3.wiki/wiki/Sword_of_Justice",
+    "image": "https://bg3.wiki/w/images/thumb/d/de/Sword_of_Justice_Unfaded_Icon.png/50px-Sword_of_Justice_Unfaded_Icon.png",
+    "price": 130,
+    "weight": 2.7,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Tyr's Protection",
+        "src": "https://bg3.wiki/wiki/Tyr%27s_Protection",
+        "image": "https://bg3.wiki/w/images/thumb/8/83/Shield_of_Faith_Icon.webp/40px-Shield_of_Faith_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "2d6 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Sword of Justice",
+      "location": "Quest Reward or Dropped as loot by Anders. 🎁",
+      "area": "Risen Road Toll House"
+    }
+  },
+  {
+    "name": "Jorgoral's Greatsword",
+    "type": "Greatswords",
+    "url": "https://bg3.wiki/wiki/Jorgoral%27s_Greatsword",
+    "image": "https://bg3.wiki/w/images/thumb/f/fc/Greatsword_B_PlusOne_Unfaded_Icon.png/50px-Greatsword_B_PlusOne_Unfaded_Icon.png",
+    "price": 380,
+    "weight": 2.7,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Colossal Onslaught",
+        "src": "https://bg3.wiki/wiki/Colossal_Onslaught",
+        "image": "https://bg3.wiki/w/images/thumb/9/97/Colossal_Onslaught_Icon.webp/40px-Colossal_Onslaught_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "2d6 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Jorgoral's Greatsword",
+      "location": "Dropped as loot by Corsair Greymon. 🎁",
+      "area": "Grymforge"
+    }
+  },
+  {
+    "name": "Soulbreaker Greatsword",
+    "type": "Greatswords",
+    "url": "https://bg3.wiki/wiki/Soulbreaker_Greatsword",
+    "image": "https://bg3.wiki/w/images/thumb/d/db/Githyanki_Greatsword_Red_Unfaded_Icon.png/50px-Githyanki_Greatsword_Red_Unfaded_Icon.png",
+    "price": 380,
+    "weight": 2.7,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Githborn Psionic Weapon",
+        "src": "https://bg3.wiki/wiki/Githborn_Psionic_Weapon",
+        "type": "passive"
+      },
+      {
+        "name": "Seldom Caught Unawares",
+        "src": "https://bg3.wiki/wiki/Seldom_Caught_Unawares_(%2B2)",
+        "type": "passive"
+      },
+      {
+        "name": "Soulbreaker",
+        "src": "https://bg3.wiki/wiki/Soulbreaker",
+        "image": "https://bg3.wiki/w/images/thumb/b/be/Soulbreaker_Icon.webp/40px-Soulbreaker_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "2d6 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Soulbreaker Greatsword",
+      "location": "Dropped as loot by Kith'rak Therezzyn. 🎁",
+      "area": "Crèche Y'llek"
+    }
+  },
+  {
+    "name": "Sussur Greatsword",
+    "type": "Greatswords",
+    "url": "https://bg3.wiki/wiki/Sussur_Greatsword",
+    "image": "https://bg3.wiki/w/images/thumb/a/a5/Sussur_Greatsword_Unfaded_Icon.png/50px-Sussur_Greatsword_Unfaded_Icon.png",
+    "price": 150,
+    "weight": 2.7,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Silences the target on hit if it fails a DC 12  Constitution saving throw.",
+        "image": "https://bg3.wiki/w/images/thumb/b/b6/Silenced_Condition_Icon.webp/25px-Silenced_Condition_Icon.webp.png",
+        "type": "list"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "2d6 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Sussur Greatsword",
+      "location": "Quest Rewards by combining a Greatsword with Sussur Tree Bark in the Blacksmith's Forge found in one of the buildings in the village.",
+      "area": "Blighted Village"
+    }
+  },
+  {
+    "name": "Sword of Chaos",
+    "type": "Greatswords",
+    "url": "https://bg3.wiki/wiki/Sword_of_Chaos",
+    "image": "https://bg3.wiki/w/images/thumb/2/29/Greatsword_PlusTwo_Unfaded_Icon.png/50px-Greatsword_PlusTwo_Unfaded_Icon.png",
+    "price": 960,
+    "weight": 2.7,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Chaos",
+        "src": "https://bg3.wiki/wiki/Chaos",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "2d6 + 2",
+      "1d4"
+    ],
+    "damageType": [
+      "Slashing",
+      "Necrotic"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Sword of Chaos",
+      "location": "Murder Tribunal"
+    }
+  },
+  {
+    "name": "Balduran's Giantslayer",
+    "type": "Greatswords",
+    "url": "https://bg3.wiki/wiki/Balduran%27s_Giantslayer",
+    "image": "https://bg3.wiki/w/images/thumb/6/68/Balduran_Giantslayer_Unfaded_Icon.png/50px-Balduran_Giantslayer_Unfaded_Icon.png",
+    "price": 1300,
+    "weight": 2.7,
+    "rarity": "legendary",
+    "effects": [
+      {
+        "name": "Giantslayer",
+        "src": "https://bg3.wiki/wiki/Giantslayer",
+        "type": "passive"
+      },
+      {
+        "name": "Giant Form",
+        "src": "https://bg3.wiki/wiki/Giant_Form",
+        "image": "https://bg3.wiki/w/images/thumb/3/30/Generic_Utility_Icon.webp/40px-Generic_Utility_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Topple the Big Folk",
+        "src": "https://bg3.wiki/wiki/Topple_the_Big_Folk",
+        "image": "https://bg3.wiki/w/images/thumb/2/25/Topple_the_Big_Folk_Icon.webp/40px-Topple_the_Big_Folk_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+3",
+    "damage": [
+      "2d6 + 3"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Balduran's Giantslayer",
+      "location": "Wyrmway Trials"
+    }
+  },
+  {
+    "name": "Silver Sword of the Astral Plane",
+    "type": "Greatswords",
+    "url": "https://bg3.wiki/wiki/Silver_Sword_of_the_Astral_Plane",
+    "image": "https://bg3.wiki/w/images/thumb/b/b5/Githyanki_Greatsword_Unfaded_Icon.png/50px-Githyanki_Greatsword_Unfaded_Icon.png",
+    "price": 1300,
+    "weight": 2.7,
+    "rarity": "legendary",
+    "effects": [
+      {
+        "name": "Githborn Psionic Resistance",
+        "src": "https://bg3.wiki/wiki/Githborn_Psionic_Resistance",
+        "type": "passive"
+      },
+      {
+        "name": "Githborn Psionic Weapon",
+        "src": "https://bg3.wiki/wiki/Githborn_Psionic_Weapon_(1d6)",
+        "type": "passive"
+      },
+      {
+        "name": "Soulbreaker",
+        "src": "https://bg3.wiki/wiki/Soulbreaker",
+        "image": "https://bg3.wiki/w/images/thumb/b/be/Soulbreaker_Icon.webp/40px-Soulbreaker_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+3",
+    "damage": [
+      "2d6 + 3"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Silver Sword of the Astral Plane",
+      "location": "Sharess' Caress"
+    }
+  },
+  {
+    "name": "Doom Hammer",
+    "type": "Mauls",
+    "url": "https://bg3.wiki/wiki/Doom_Hammer",
+    "image": "https://bg3.wiki/w/images/thumb/1/1f/Maul_PlusOne_Unfaded_Icon.png/50px-Maul_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 4.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Edge of Terror",
+        "src": "https://bg3.wiki/wiki/Edge_of_Terror",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "2d6"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Doom Hammer",
+      "location": "Sold by Grat the Trader. 💰",
+      "area": "Goblin Camp"
+    }
+  },
+  {
+    "name": "Hamarhraft",
+    "type": "Mauls",
+    "url": "https://bg3.wiki/wiki/Hamarhraft",
+    "image": "https://bg3.wiki/w/images/thumb/a/ab/Hamarhraft_Unfaded_Icon.png/50px-Hamarhraft_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 4.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Shockwave",
+        "src": "https://bg3.wiki/wiki/Shockwave",
+        "image": "https://bg3.wiki/w/images/thumb/7/7b/Generic_Thunder_Icon.webp/40px-Generic_Thunder_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "2d6"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Hamarhraft",
+      "location": "Found in a Gilded Chest in one of the burning rooms on the second story of the inn.",
+      "area": "Waukeen's Rest"
+    }
+  },
+  {
+    "name": "Maul +1",
+    "type": "Mauls",
+    "url": "https://bg3.wiki/wiki/Maul_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/1/1f/Maul_PlusOne_Unfaded_Icon.png/50px-Maul_PlusOne_Unfaded_Icon.png",
+    "price": 40,
+    "weight": 4.5,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "2d6 + 1"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ]
+  },
+  {
+    "name": "Corpsegrinder",
+    "type": "Mauls",
+    "url": "https://bg3.wiki/wiki/Corpsegrinder",
+    "image": "https://bg3.wiki/w/images/thumb/6/66/Corpsegrinder_Unfaded_Icon.png/50px-Corpsegrinder_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 4.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Grand Slam",
+        "src": "https://bg3.wiki/wiki/Grand_Slam",
+        "image": "https://bg3.wiki/w/images/thumb/a/a9/Grand_Slam_Icon.webp/40px-Grand_Slam_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "2d6 + 2",
+      "1d4"
+    ],
+    "damageType": [
+      "Bludgeoning",
+      "Thunder"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Corpsegrinder",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Foebreaker",
+    "type": "Mauls",
+    "url": "https://bg3.wiki/wiki/Foebreaker",
+    "image": "https://bg3.wiki/w/images/thumb/d/de/Maul_PlusTwo_Unfaded_Icon.png/50px-Maul_PlusTwo_Unfaded_Icon.png",
+    "price": 480,
+    "weight": 4.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Lethal Weapon",
+        "src": "https://bg3.wiki/wiki/Lethal_Weapon_(Bludgeoning)",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "2d6 + 2"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Foebreaker",
+      "location": "Sorcerous Sundries"
+    }
+  },
+  {
+    "name": "Battleaxe +1",
+    "type": "Battleaxes",
+    "url": "https://bg3.wiki/wiki/Battleaxe_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/7/79/Battleaxe_PlusOne_Unfaded_Icon.png/50px-Battleaxe_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 1.9,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ]
+  },
+  {
+    "name": "Ceremonial Battleaxe",
+    "type": "Battleaxes",
+    "url": "https://bg3.wiki/wiki/Ceremonial_Battleaxe",
+    "image": "https://bg3.wiki/w/images/thumb/7/79/Battleaxe_PlusOne_Unfaded_Icon.png/50px-Battleaxe_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 1.9,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Ceremonial Battleaxe",
+      "location": "Found in the one of the dormitories in the Rosymorn Monastery guarded by a Guardian of Faith.",
+      "area": "Rosymorn Monastery"
+    }
+  },
+  {
+    "name": "Witchbreaker",
+    "type": "Battleaxes",
+    "url": "https://bg3.wiki/wiki/Witchbreaker",
+    "image": "https://bg3.wiki/w/images/thumb/7/79/Battleaxe_PlusOne_Unfaded_Icon.png/50px-Battleaxe_PlusOne_Unfaded_Icon.png",
+    "price": 100,
+    "weight": 1.8,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Witchbreaker",
+        "src": "https://bg3.wiki/wiki/Witchbreaker_(passive_feature)",
+        "type": "passive"
+      },
+      {
+        "name": "Hush You!",
+        "src": "https://bg3.wiki/wiki/Hush_You!",
+        "image": "https://bg3.wiki/w/images/thumb/0/06/Hush_You%21_Icon.webp/40px-Hush_You%21_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Witchbreaker",
+      "location": "Sold by A'jak'nir Jeera. 💰",
+      "area": "Crèche Y'llek"
+    }
+  },
+  {
+    "name": "Thermodynamo Axe",
+    "type": "Battleaxes",
+    "url": "https://bg3.wiki/wiki/Thermodynamo_Axe",
+    "image": "https://bg3.wiki/w/images/thumb/7/79/Battleaxe_PlusOne_Unfaded_Icon.png/50px-Battleaxe_PlusOne_Unfaded_Icon.png",
+    "price": 310,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Thermodynamo",
+        "src": "https://bg3.wiki/wiki/Thermodynamo",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Thermodynamo Axe",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Vicious Battleaxe",
+    "type": "Battleaxes",
+    "url": "https://bg3.wiki/wiki/Vicious_Battleaxe",
+    "image": "https://bg3.wiki/w/images/thumb/7/79/Battleaxe_PlusOne_Unfaded_Icon.png/50px-Battleaxe_PlusOne_Unfaded_Icon.png",
+    "price": 310,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Dolor Amarus",
+        "src": "https://bg3.wiki/wiki/Dolor_Amarus_(passive_feature)",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d8 + 2"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Vicious Battleaxe",
+      "location": "Murder Tribunal"
+    }
+  },
+  {
+    "name": "Bonesaw (+1)",
+    "type": "Longswords",
+    "url": "https://bg3.wiki/wiki/Bonesaw_(%2B1)",
+    "image": "https://bg3.wiki/w/images/thumb/9/9a/Bonesaw_Item_Icon.png/50px-Bonesaw_Item_Icon.png",
+    "price": 85,
+    "weight": 1.35,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Incise Ligaments",
+        "src": "https://bg3.wiki/wiki/Incise_Ligaments",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Pin_Down_Icon.webp/40px-Pin_Down_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ]
+  },
+  {
+    "name": "Ceremonial Longsword",
+    "type": "Longswords",
+    "url": "https://bg3.wiki/wiki/Ceremonial_Longsword",
+    "image": "https://bg3.wiki/w/images/thumb/6/6e/Longsword_%2B1_Unfaded_Icon.png/50px-Longsword_%2B1_Unfaded_Icon.png",
+    "price": 55,
+    "weight": 1.35,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Ceremonial Longsword",
+      "location": "Found on the north-western pedestal in the Dawnmasters Memorial.",
+      "area": "Rosymorn Monastery"
+    }
+  },
+  {
+    "name": "Githyanki Longsword (+1)",
+    "type": "Longswords",
+    "url": "https://bg3.wiki/wiki/Githyanki_Longsword_(%2B1)",
+    "image": "https://bg3.wiki/w/images/thumb/f/f9/Githyanki_Longsword_Plus_One_Unfaded_Icon.png/50px-Githyanki_Longsword_Plus_One_Unfaded_Icon.png",
+    "price": 55,
+    "weight": 1.35,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ]
+  },
+  {
+    "name": "Katana",
+    "type": "Longswords",
+    "url": "https://bg3.wiki/wiki/Katana",
+    "image": "https://bg3.wiki/w/images/thumb/4/4c/Katana_Unfaded_Icon.png/50px-Katana_Unfaded_Icon.png",
+    "price": 55,
+    "weight": 1.35,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ]
+  },
+  {
+    "name": "Longsword +1",
+    "type": "Longswords",
+    "url": "https://bg3.wiki/wiki/Longsword_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/6/6e/Longsword_%2B1_Unfaded_Icon.png/50px-Longsword_%2B1_Unfaded_Icon.png",
+    "price": 55,
+    "weight": 1.35,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ]
+  },
+  {
+    "name": "Adamantine Longsword",
+    "type": "Longswords",
+    "url": "https://bg3.wiki/wiki/Adamantine_Longsword",
+    "image": "https://bg3.wiki/w/images/thumb/9/92/Adamantine_Longsword_Unfaded_Icon.png/50px-Adamantine_Longsword_Unfaded_Icon.png",
+    "price": 100,
+    "weight": 1.35,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Diamondsbane",
+        "src": "https://bg3.wiki/wiki/Diamondsbane",
+        "type": "passive"
+      },
+      {
+        "name": "Lethal Weapon",
+        "src": "https://bg3.wiki/wiki/Lethal_Weapon_(Slashing)",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Adamantine Longsword",
+      "location": "Forged in The Adamantine Forge with a Longsword Mould and Mithral Ore.",
+      "area": "The Adamantine Forge"
+    }
+  },
+  {
+    "name": "Blackguard's Sword",
+    "type": "Longswords",
+    "url": "https://bg3.wiki/wiki/Blackguard%27s_Sword",
+    "image": "https://bg3.wiki/w/images/thumb/9/9a/Blackguard%27s_Sword_Item_Icon.png/50px-Blackguard%27s_Sword_Item_Icon.png",
+    "price": 250,
+    "weight": 1.35,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Dazing Smite",
+        "src": "https://bg3.wiki/wiki/Dazing_Smite",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d8 + 2",
+      "1d4"
+    ],
+    "damageType": [
+      "Slashing",
+      "Necrotic"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Blackguard's Sword",
+      "location": "Murder Tribunal"
+    }
+  },
+  {
+    "name": "Blade of Oppressed Souls",
+    "type": "Longswords",
+    "url": "https://bg3.wiki/wiki/Blade_of_Oppressed_Souls",
+    "image": "https://bg3.wiki/w/images/thumb/6/6e/Longsword_%2B1_Unfaded_Icon.png/50px-Longsword_%2B1_Unfaded_Icon.png",
+    "price": 250,
+    "weight": 1.35,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Crowning Strike",
+        "src": "https://bg3.wiki/wiki/Crowning_Strike",
+        "image": "https://bg3.wiki/w/images/thumb/c/c8/Crowning_Strike_Icon.webp/40px-Crowning_Strike_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1",
+      "1d4"
+    ],
+    "damageType": [
+      "Slashing",
+      "Psychic"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Blade of Oppressed Souls",
+      "location": "Mind Flayer Colony"
+    }
+  },
+  {
+    "name": "Cruel Sting",
+    "type": "Longswords",
+    "url": "https://bg3.wiki/wiki/Cruel_Sting",
+    "image": "https://bg3.wiki/w/images/thumb/6/6e/Longsword_%2B1_Unfaded_Icon.png/50px-Longsword_%2B1_Unfaded_Icon.png",
+    "price": 250,
+    "weight": 1.35,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Sting The Helpless",
+        "src": "https://bg3.wiki/wiki/Sting_The_Helpless",
+        "type": "passive"
+      },
+      {
+        "name": "Ensnaring Strands",
+        "src": "https://bg3.wiki/wiki/Ensnaring_Strands",
+        "image": "https://bg3.wiki/w/images/thumb/5/59/Ensnaring_Strands_Icon.webp/40px-Ensnaring_Strands_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Cruel Sting",
+      "location": "Shadow-Cursed Lands"
+    }
+  },
+  {
+    "name": "Duke Ravengard's Longsword",
+    "type": "Longswords",
+    "url": "https://bg3.wiki/wiki/Duke_Ravengard%27s_Longsword",
+    "image": "https://bg3.wiki/w/images/thumb/f/fb/Longsword_PlusTwo_Unfaded_Icon.png/50px-Longsword_PlusTwo_Unfaded_Icon.png",
+    "price": 250,
+    "weight": 1.35,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Stirring Execution",
+        "src": "https://bg3.wiki/wiki/Stirring_Execution",
+        "type": "passive"
+      },
+      {
+        "name": "Charisma +2",
+        "type": "list"
+      },
+      {
+        "name": "Commander's Strike",
+        "src": "https://bg3.wiki/wiki/Commander%27s_Strike",
+        "image": "https://bg3.wiki/w/images/thumb/d/d2/Commander%27s_Strike_Icon.webp/40px-Commander%27s_Strike_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Duke Ravengard's Longsword",
+      "location": "Wyrm's Rock"
+    }
+  },
+  {
+    "name": "Larethian's Wrath",
+    "type": "Longswords",
+    "url": "https://bg3.wiki/wiki/Larethian%27s_Wrath",
+    "image": "https://bg3.wiki/w/images/thumb/6/6e/Longsword_%2B1_Unfaded_Icon.png/50px-Longsword_%2B1_Unfaded_Icon.png",
+    "price": 250,
+    "weight": 1.35,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Razor Gale",
+        "src": "https://bg3.wiki/wiki/Razor_Gale",
+        "image": "https://bg3.wiki/w/images/thumb/a/a1/Multiattack_Air_Elemental_Icon.webp/40px-Multiattack_Air_Elemental_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Larethian's Wrath",
+      "location": "Sold by A'jak'nir Jeera. 💰",
+      "area": "Crèche Y'llek"
+    }
+  },
+  {
+    "name": "Longsword +2",
+    "type": "Longswords",
+    "url": "https://bg3.wiki/wiki/Longsword_%2B2",
+    "image": "https://bg3.wiki/w/images/thumb/f/fb/Longsword_PlusTwo_Unfaded_Icon.png/50px-Longsword_PlusTwo_Unfaded_Icon.png",
+    "price": 125,
+    "weight": 1.35,
+    "rarity": "rare",
+    "effects": [],
+    "enchantment": "+2",
+    "damage": [
+      "1d8 + 2"
+    ],
+    "damageType": [
+      "Slashing"
+    ]
+  },
+  {
+    "name": "Phalar Aluve",
+    "type": "Longswords",
+    "url": "https://bg3.wiki/wiki/Phalar_Aluve",
+    "image": "https://bg3.wiki/w/images/thumb/6/6e/Longsword_%2B1_Unfaded_Icon.png/50px-Longsword_%2B1_Unfaded_Icon.png",
+    "price": 250,
+    "weight": 1.35,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Performance +1",
+        "image": "https://bg3.wiki/w/images/thumb/f/f3/Performance_Icon.png/25px-Performance_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Phalar Aluve: Melody",
+        "src": "https://bg3.wiki/wiki/Phalar_Aluve:_Melody",
+        "image": "https://bg3.wiki/w/images/thumb/f/f0/Phalar_Aluve_Melody_Icon.webp/40px-Phalar_Aluve_Melody_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Phalar Aluve",
+      "location": "This weapon can be found stabbed into a rock.",
+      "area": "Underdark"
+    }
+  },
+  {
+    "name": "Sword of the Emperor",
+    "type": "Longswords",
+    "url": "https://bg3.wiki/wiki/Sword_of_the_Emperor",
+    "image": "https://bg3.wiki/w/images/thumb/6/6e/Longsword_%2B1_Unfaded_Icon.png/50px-Longsword_%2B1_Unfaded_Icon.png",
+    "price": 250,
+    "weight": 1.35,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Shapeshifter Slayer",
+        "src": "https://bg3.wiki/wiki/Shapeshifter_Slayer",
+        "type": "passive"
+      },
+      {
+        "name": "Magical Durability",
+        "src": "https://bg3.wiki/wiki/Magical_Durability_(%2B2)",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d8 + 2"
+    ],
+    "damageType": [
+      "Slashing"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Sword of the Emperor",
+      "location": "Emperor's Old Hideout"
+    }
+  },
+  {
+    "name": "Voss' Silver Sword",
+    "type": "Longswords",
+    "url": "https://bg3.wiki/wiki/Voss%27_Silver_Sword",
+    "image": "https://bg3.wiki/w/images/thumb/5/52/Voss%27_Silver_Sword_Unfaded_Icon.png/50px-Voss%27_Silver_Sword_Unfaded_Icon.png",
+    "price": 630,
+    "weight": 1.35,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Interplanar Slayer",
+        "src": "https://bg3.wiki/wiki/Interplanar_Slayer",
+        "type": "passive"
+      },
+      {
+        "name": "Wrathful Smite",
+        "src": "https://bg3.wiki/wiki/Wrathful_Smite",
+        "image": "https://bg3.wiki/w/images/thumb/7/79/Wrathful_Smite_Icon.webp/40px-Wrathful_Smite_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d8 + 2",
+      "1d4"
+    ],
+    "damageType": [
+      "Slashing",
+      "Psychic"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Voss' Silver Sword",
+      "location": "Sharress’ Caress"
+    }
+  },
+  {
+    "name": "Ceremonial Warhammer",
+    "type": "Warhammers",
+    "url": "https://bg3.wiki/wiki/Ceremonial_Warhammer",
+    "image": "https://bg3.wiki/w/images/thumb/e/e4/Warhammer_PlusOne_Unfaded_Icon.png/50px-Warhammer_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 2.7,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Ceremonial Warhammer",
+      "location": "Found in the Giant Eagle's nest.",
+      "area": "Rosymorn Monastery"
+    }
+  },
+  {
+    "name": "Faithbreaker",
+    "type": "Warhammers",
+    "url": "https://bg3.wiki/wiki/Faithbreaker",
+    "image": "https://bg3.wiki/w/images/thumb/b/bd/Faithbreaker_Unfaded_Icon.png/50px-Faithbreaker_Unfaded_Icon.png",
+    "price": 300,
+    "weight": 2.7,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Absolute Power",
+        "src": "https://bg3.wiki/wiki/Absolute_Power",
+        "image": "https://bg3.wiki/w/images/thumb/3/3b/Absolute_Power_Icon.webp/40px-Absolute_Power_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Faithbreaker",
+      "location": "Dropped as loot by Dror Ragzlin. 🎁",
+      "area": "Shattered Sanctum"
+    }
+  },
+  {
+    "name": "Intransigent Warhammer",
+    "type": "Warhammers",
+    "url": "https://bg3.wiki/wiki/Intransigent_Warhammer",
+    "image": "https://bg3.wiki/w/images/thumb/e/e4/Warhammer_PlusOne_Unfaded_Icon.png/50px-Warhammer_PlusOne_Unfaded_Icon.png",
+    "price": 100,
+    "weight": 2.7,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Impulse Blast",
+        "src": "https://bg3.wiki/wiki/Impulse_Blast",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d8"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 1,
+      "name": "Intransigent Warhammer",
+      "location": "Found inside a Watertight Chest on a Duergar skiff during your first voyage to Grymforge from the Decrepit Village.",
+      "area": "Grymforge"
+    }
+  },
+  {
+    "name": "Warhammer +1",
+    "type": "Warhammers",
+    "url": "https://bg3.wiki/wiki/Warhammer_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/e/e4/Warhammer_PlusOne_Unfaded_Icon.png/50px-Warhammer_PlusOne_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 2.7,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ]
+  },
+  {
+    "name": "Charge-Bound Warhammer",
+    "type": "Warhammers",
+    "url": "https://bg3.wiki/wiki/Charge-Bound_Warhammer",
+    "image": "https://bg3.wiki/w/images/thumb/e/e4/Warhammer_PlusOne_Unfaded_Icon.png/50px-Warhammer_PlusOne_Unfaded_Icon.png",
+    "price": 310,
+    "weight": 2.7,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Favoured Weapon",
+        "src": "https://bg3.wiki/wiki/Favoured_Weapon",
+        "type": "passive"
+      },
+      {
+        "name": "Galvanic Currents",
+        "src": "https://bg3.wiki/wiki/Galvanic_Currents",
+        "type": "passive"
+      },
+      {
+        "name": "This hammer's magical powers only function if it's bound to an Eldritch Knight or is a Warlock's Pact or Hexed weapon. These effects are in addition to the weapon's +1 enchantment.",
+        "type": "list"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Charge-Bound Warhammer",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Clown Hammer",
+    "type": "Warhammers",
+    "url": "https://bg3.wiki/wiki/Clown_Hammer",
+    "image": "https://bg3.wiki/w/images/thumb/4/4d/Clown_Hammer_Unfaded_Icon.png/50px-Clown_Hammer_Unfaded_Icon.png",
+    "price": 310,
+    "weight": 2.7,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Grim Irony",
+        "src": "https://bg3.wiki/wiki/Grim_Irony",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d8 + 2"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Clown Hammer",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Hammer of the Just",
+    "type": "Warhammers",
+    "url": "https://bg3.wiki/wiki/Hammer_of_the_Just",
+    "image": "https://bg3.wiki/w/images/thumb/e/e4/Warhammer_PlusOne_Unfaded_Icon.png/50px-Warhammer_PlusOne_Unfaded_Icon.png",
+    "price": 310,
+    "weight": 2.7,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Slay the Wicked (Bludgeoning)",
+        "src": "https://bg3.wiki/wiki/Slay_the_Wicked_(Bludgeoning)",
+        "type": "passive"
+      },
+      {
+        "name": "Detect Thoughts",
+        "src": "https://bg3.wiki/wiki/Detect_Thoughts",
+        "image": "https://bg3.wiki/w/images/thumb/b/b6/Detect_Thoughts_Icon.webp/40px-Detect_Thoughts_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d8 + 2",
+      "1d4"
+    ],
+    "damageType": [
+      "Bludgeoning",
+      "Radiant"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Hammer of the Just",
+      "location": "Stormshore Tabernacle"
+    }
+  },
+  {
+    "name": "Ketheric's Warhammer",
+    "type": "Warhammers",
+    "url": "https://bg3.wiki/wiki/Ketheric%27s_Warhammer",
+    "image": "https://bg3.wiki/w/images/thumb/e/e4/Warhammer_PlusOne_Unfaded_Icon.png/50px-Warhammer_PlusOne_Unfaded_Icon.png",
+    "price": 310,
+    "weight": 2.7,
+    "rarity": "rare",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d8 + 1",
+      "1d4"
+    ],
+    "damageType": [
+      "Bludgeoning",
+      "Psychic"
+    ],
+    "location": {
+      "act": 2,
+      "name": "Ketheric's Warhammer",
+      "location": "Moonrise Tower"
+    }
+  },
+  {
+    "name": "Warhammer +2",
+    "type": "Warhammers",
+    "url": "https://bg3.wiki/wiki/Warhammer_%2B2",
+    "image": "https://bg3.wiki/w/images/thumb/e/e4/Warhammer_PlusOne_Unfaded_Icon.png/50px-Warhammer_PlusOne_Unfaded_Icon.png",
+    "price": 155,
+    "weight": 2.7,
+    "rarity": "rare",
+    "effects": [],
+    "enchantment": "+2",
+    "damage": [
+      "1d8 + 2"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ]
+  },
+  {
+    "name": "Dwarven Thrower",
+    "type": "Warhammers",
+    "url": "https://bg3.wiki/wiki/Dwarven_Thrower",
+    "image": "https://bg3.wiki/w/images/thumb/e/e4/Warhammer_PlusOne_Unfaded_Icon.png/50px-Warhammer_PlusOne_Unfaded_Icon.png",
+    "price": 770,
+    "weight": 2.7,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Homing Weapon",
+        "src": "https://bg3.wiki/wiki/Homing_Weapon",
+        "type": "passive"
+      },
+      {
+        "name": "Dwarven Thrower",
+        "src": "https://bg3.wiki/wiki/Dwarven_Thrower_(passive_feature)",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+2",
+    "damage": [
+      "1d8 + 2"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Dwarven Thrower",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Orphic Hammer",
+    "type": "Warhammers",
+    "url": "https://bg3.wiki/wiki/Orphic_Hammer",
+    "image": "https://bg3.wiki/w/images/thumb/3/3b/Orphic_Hammer_Unfaded_Icon.png/50px-Orphic_Hammer_Unfaded_Icon.png",
+    "price": 770,
+    "weight": 2.7,
+    "rarity": "story",
+    "effects": [
+      {
+        "name": "Spell Resistance",
+        "src": "https://bg3.wiki/wiki/Spell_Resistance",
+        "type": "passive"
+      },
+      {
+        "name": "Unshackling Strike",
+        "src": "https://bg3.wiki/wiki/Unshackling_Strike",
+        "image": "https://bg3.wiki/w/images/thumb/0/0a/Unshackling_Strike_Icon.webp/40px-Unshackling_Strike_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+3",
+    "damage": [
+      "1d8 + 3"
+    ],
+    "damageType": [
+      "Bludgeoning"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Orphic Hammer",
+      "location": "House of Hope"
+    }
+  },
+  {
+    "name": "Trident +1",
+    "type": "Tridents",
+    "url": "https://bg3.wiki/wiki/Trident_%2B1",
+    "image": "https://bg3.wiki/w/images/thumb/8/8a/Trident_PlusOne_Unfaded_Icon.png/50px-Trident_PlusOne_Unfaded_Icon.png",
+    "price": 55,
+    "weight": 1.8,
+    "rarity": "uncommon",
+    "effects": [],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1"
+    ],
+    "damageType": [
+      "Piercing"
+    ]
+  },
+  {
+    "name": "The Sparky Points",
+    "type": "Tridents",
+    "url": "https://bg3.wiki/wiki/The_Sparky_Points",
+    "image": "https://bg3.wiki/w/images/thumb/1/1f/The_Sparky_Points_Unfaded_Icon.png/50px-The_Sparky_Points_Unfaded_Icon.png",
+    "price": 390,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Electric Blood",
+        "src": "https://bg3.wiki/wiki/Electric_Blood",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "",
+    "damage": [
+      "1d6"
+    ],
+    "damageType": [
+      "Piercing"
+    ],
+    "location": {
+      "act": 1,
+      "name": "The Sparky Points",
+      "location": "Optional Quest Reward by Counsellor Florrick.",
+      "area": "Waukeen's Rest"
+    }
+  },
+  {
+    "name": "Trident +2",
+    "type": "Tridents",
+    "url": "https://bg3.wiki/wiki/Trident_%2B2",
+    "image": "https://bg3.wiki/w/images/thumb/7/74/Trident_PlusTwo_Unfaded_Icon.png/50px-Trident_PlusTwo_Unfaded_Icon.png",
+    "price": 125,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [],
+    "enchantment": "+2",
+    "damage": [
+      "1d6 + 2"
+    ],
+    "damageType": [
+      "Piercing"
+    ]
+  },
+  {
+    "name": "Trident of the Waves",
+    "type": "Tridents",
+    "url": "https://bg3.wiki/wiki/Trident_of_the_Waves",
+    "image": "https://bg3.wiki/w/images/thumb/5/55/Allandra%27s_Whelm_Unfaded_Icon.png/50px-Allandra%27s_Whelm_Unfaded_Icon.png",
+    "price": 630,
+    "weight": 1.8,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "The Water Caller",
+        "src": "https://bg3.wiki/wiki/The_Water_Caller",
+        "type": "passive"
+      }
+    ],
+    "enchantment": "+1",
+    "damage": [
+      "1d6 + 1",
+      "1d4"
+    ],
+    "damageType": [
+      "Piercing",
+      "Cold"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Trident of the Waves",
+      "location": "The Counting House"
+    }
+  },
+  {
+    "name": "Nyrulna",
+    "type": "Tridents",
+    "url": "https://bg3.wiki/wiki/Nyrulna",
+    "image": "https://bg3.wiki/w/images/thumb/1/12/Nyrulna_Unfaded_Icon.png/50px-Nyrulna_Unfaded_Icon.png",
+    "price": 840,
+    "weight": 1.8,
+    "rarity": "legendary",
+    "effects": [
+      {
+        "name": "Zephyr Connection",
+        "src": "https://bg3.wiki/wiki/Zephyr_Connection",
+        "type": "passive"
+      },
+      {
+        "name": "Veil of the Wind",
+        "src": "https://bg3.wiki/wiki/Veil_of_the_Wind",
+        "type": "passive"
+      },
+      {
+        "name": "Nyrulna: Glowing",
+        "src": "https://bg3.wiki/wiki/Nyrulna:_Glowing",
+        "image": "https://bg3.wiki/w/images/thumb/5/5c/Light_Icon.webp/40px-Light_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Zephyr Flash",
+        "src": "https://bg3.wiki/wiki/Zephyr_Flash",
+        "image": "https://bg3.wiki/w/images/thumb/6/69/Zephyr_Flash_Icon.webp/40px-Zephyr_Flash_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Zephyr Break",
+        "src": "https://bg3.wiki/wiki/Zephyr_Break",
+        "image": "https://bg3.wiki/w/images/thumb/5/58/Gust_of_Wind_Icon.webp/40px-Gust_of_Wind_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "enchantment": "+3",
+    "damage": [
+      "1d6 + 3",
+      "1d6"
+    ],
+    "damageType": [
+      "Piercing",
+      "Thunder"
+    ],
+    "location": {
+      "act": 3,
+      "name": "Nyrulna",
+      "location": "Jungle"
+    }
+  }
+]

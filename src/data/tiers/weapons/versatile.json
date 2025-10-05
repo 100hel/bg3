@@ -1,0 +1,60 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "Larethian's Wrath",
+      "Phalar Aluve",
+      "Charge-Bound Warhammer",
+      "Dwarven Thrower",
+      "Nyrulna"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Trident +1",
+      "Faithbreaker",
+      "Intransigent Warhammer",
+      "Clown Hammer",
+      "Duke Ravengard's Longsword",
+      "Hammer of the Just",
+      "Orphic Hammer",
+      "Voss' Silver Sword"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Witchbreaker",
+      "Blade of Oppressed Souls",
+      "Thermodynamo Axe",
+      "Blackguard's Sword",
+      "Sword of the Emperor",
+      "Trident of the Waves",
+      "Vicious Battleaxe"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Warhammer +1",
+      "The Sparky Points",
+      "Cruel Sting"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Battleaxe +1",
+      "Longsword +1",
+      "Adamantine Longsword",
+      "Ceremonial Battleaxe",
+      "Ceremonial Longsword",
+      "Ceremonial Warhammer",
+      "Githyanki Longsword (+1)",
+      "Ketheric's Warhammer",
+      "Longsword +2",
+      "Katana"
+    ]
+  }
+]

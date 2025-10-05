@@ -1,0 +1,50 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "Shield",
+      "Adamantine Shield",
+      "Justiciar's Greatshield",
+      "Ketheric's Shield",
+      "Sentinel Shield",
+      "Viconia's Walking Fortress"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Absolute's Warboard",
+      "Safeguard Shield",
+      "Wood Woad Shield",
+      "Shield of Scorching Reprisal",
+      "Swires' Sledboard"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Glowing Shield",
+      "Shield +1",
+      "Absolute's Protector",
+      "Shield of Devotion",
+      "Shield of the Undevout"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "The Real Sparky Sparkswall",
+      "Gloomstrand Shield",
+      "Shield of Shielding"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Broken Shield",
+      "Ironvine Shield",
+      "Watcher's Shield",
+      "Abdel's Trusted Shield"
+    ]
+  }
+]

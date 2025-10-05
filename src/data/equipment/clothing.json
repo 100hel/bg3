@@ -1,0 +1,804 @@
+[
+  {
+    "name": "Armour of Uninhibited Kushigo",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/Armour_of_Uninhibited_Kushigo",
+    "image": "https://bg3.wiki/w/images/thumb/e/e1/Armour_of_Uninhibited_Kushigo_Unfaded_Icon.png/50px-Armour_of_Uninhibited_Kushigo_Unfaded_Icon.png",
+    "price": 250,
+    "weight": 1.8,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Kushigo Counter",
+        "src": "https://bg3.wiki/wiki/Kushigo_Counter",
+        "image": "https://bg3.wiki/w/images/thumb/0/0d/Mage_Armour_Icon.webp/40px-Mage_Armour_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "10",
+    "location": {
+      "act": 1,
+      "name": "Armour of Uninhibited Kushigo",
+      "location": "Optional Quest Reward by Sergeant Thrinn.",
+      "area": "Grymforge"
+    }
+  },
+  {
+    "name": "Bided Time",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/Bided_Time",
+    "image": "https://bg3.wiki/w/images/thumb/2/24/Bided_Time_Unfaded_Icon.png/50px-Bided_Time_Unfaded_Icon.png",
+    "price": 250,
+    "weight": 1.8,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Time Thoroughly Bided",
+        "src": "https://bg3.wiki/wiki/Time_Thoroughly_Bided",
+        "type": "passive"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "10",
+    "location": {
+      "act": 2,
+      "name": "Bided Time",
+      "location": "House of Healing"
+    }
+  },
+  {
+    "name": "Bloodguzzler Garb",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/Bloodguzzler_Garb",
+    "image": "https://bg3.wiki/w/images/thumb/d/df/Bloodguzzler_Garb_Unfaded_Icon.png/50px-Bloodguzzler_Garb_Unfaded_Icon.png",
+    "price": 250,
+    "weight": 1.8,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Grievous Retribution",
+        "src": "https://bg3.wiki/wiki/Grievous_Retribution",
+        "type": "passive"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "10",
+    "location": {
+      "act": 1,
+      "name": "Bloodguzzler Garb",
+      "location": "Dropped as loot by Bulette. 🎁",
+      "area": "Underdark"
+    }
+  },
+  {
+    "name": "Poisoner's Robe",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/Poisoner%27s_Robe",
+    "image": "https://bg3.wiki/w/images/thumb/4/46/Poisoners_Robe_Unfaded_Icon.png/50px-Poisoners_Robe_Unfaded_Icon.png",
+    "price": 250,
+    "weight": 1.8,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Poison Trails",
+        "src": "https://bg3.wiki/wiki/Poison_Trails",
+        "type": "passive"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "10",
+    "location": {
+      "act": 1,
+      "name": "Poisoner's Robe",
+      "location": "Dropped as loot by Phase Spider Matriarch. 🎁",
+      "area": "Whispering Depths"
+    }
+  },
+  {
+    "name": "Robe of Summer",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/Robe_of_Summer",
+    "image": "https://bg3.wiki/w/images/thumb/6/61/Robe_of_Summer_Unfaded_Icon.png/50px-Robe_of_Summer_Unfaded_Icon.png",
+    "price": 250,
+    "weight": 1.8,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Resistance to Cold damage.",
+        "image": "https://bg3.wiki/w/images/thumb/0/05/Cold_Damage_Icon.png/25px-Cold_Damage_Icon.png",
+        "type": "list"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "10",
+    "location": {
+      "act": 1,
+      "name": "Robe of Summer",
+      "location": "Found inside a crate sitting in the Hidden Vault within the Druid Grove. You will need the Rune of the Wolf carried by Rath to access the vault.",
+      "area": "Druid Grove"
+    }
+  },
+  {
+    "name": "Cloth of Authority",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/Cloth_of_Authority",
+    "image": "https://bg3.wiki/w/images/thumb/0/0a/Cloth_of_Authority_Unfaded_Icon.png/50px-Cloth_of_Authority_Unfaded_Icon.png",
+    "price": 800,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Armour Class +1",
+        "image": "https://bg3.wiki/w/images/thumb/a/ae/Armour_Class_Icon.png/25px-Armour_Class_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Dauntless",
+        "src": "https://bg3.wiki/wiki/Dauntless",
+        "type": "passive"
+      },
+      {
+        "name": "Authority",
+        "src": "https://bg3.wiki/wiki/Authority",
+        "type": "passive"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "11",
+    "location": {
+      "act": 3,
+      "name": "Cloth of Authority",
+      "location": "Wyrm's Rock"
+    }
+  },
+  {
+    "name": "Drunken Cloth",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/Drunken_Cloth",
+    "image": "https://bg3.wiki/w/images/thumb/f/fd/Drunken_Cloth_Unfaded_Icon.png/50px-Drunken_Cloth_Unfaded_Icon.png",
+    "price": 800,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Snowy Liver",
+        "src": "https://bg3.wiki/wiki/Snowy_Liver",
+        "type": "passive"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "10",
+    "location": {
+      "act": 3,
+      "name": "Drunken Cloth",
+      "location": "Lower City Sewers"
+    }
+  },
+  {
+    "name": "Enraging Heart Garb",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/Enraging_Heart_Garb",
+    "image": "https://bg3.wiki/w/images/thumb/2/27/Enraging_Heart_Garb_Unfaded_Icon.png/50px-Enraging_Heart_Garb_Unfaded_Icon.png",
+    "price": 800,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Constitution +2 (up to 20)",
+        "image": "https://bg3.wiki/w/images/thumb/6/6b/Constitution_Small_Icon.png/25px-Constitution_Small_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Ruintamer Heart",
+        "src": "https://bg3.wiki/wiki/Ruintamer_Heart",
+        "type": "passive"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "10",
+    "location": {
+      "act": 2,
+      "name": "Enraging Heart Garb",
+      "location": "Moonrise Tower"
+    }
+  },
+  {
+    "name": "Garb of the Land and Sky",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/Garb_of_the_Land_and_Sky",
+    "image": "https://bg3.wiki/w/images/thumb/d/d0/Garb_of_the_Land_and_Sky_Unfaded_Icon.png/50px-Garb_of_the_Land_and_Sky_Unfaded_Icon.png",
+    "price": 800,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Armour Class +1",
+        "image": "https://bg3.wiki/w/images/thumb/a/ae/Armour_Class_Icon.png/25px-Armour_Class_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Mountainous Poise",
+        "src": "https://bg3.wiki/wiki/Mountainous_Poise",
+        "type": "passive"
+      },
+      {
+        "name": "Breezeswift Speed",
+        "src": "https://bg3.wiki/wiki/Breezeswift_Speed",
+        "type": "passive"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "11",
+    "location": {
+      "act": 3,
+      "name": "Garb of the Land and Sky",
+      "location": "Wyrm's Crossing"
+    }
+  },
+  {
+    "name": "Icebite Robe",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/Icebite_Robe",
+    "image": "https://bg3.wiki/w/images/thumb/1/1a/Icebite_Robe_Unfaded_Icon.png/50px-Icebite_Robe_Unfaded_Icon.png",
+    "price": 800,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Resistance to Cold damage.",
+        "image": "https://bg3.wiki/w/images/thumb/0/05/Cold_Damage_Icon.png/25px-Cold_Damage_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Armour of Agathys",
+        "src": "https://bg3.wiki/wiki/Armour_of_Agathys",
+        "image": "https://bg3.wiki/w/images/thumb/7/77/Armour_of_Agathys_Icon.webp/40px-Armour_of_Agathys_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "10",
+    "location": {
+      "act": 2,
+      "name": "Icebite Robe",
+      "location": "Shadow-Cursed Lands"
+    }
+  },
+  {
+    "name": "Mutilated Carapace",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/Mutilated_Carapace",
+    "image": "https://bg3.wiki/w/images/thumb/5/5a/Mutilated_Carapace_Unfaded_Icon.png/50px-Mutilated_Carapace_Unfaded_Icon.png",
+    "price": 800,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Armour Class +1",
+        "image": "https://bg3.wiki/w/images/thumb/a/ae/Armour_Class_Icon.png/25px-Armour_Class_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Formless Slaughter",
+        "src": "https://bg3.wiki/wiki/Formless_Slaughter",
+        "type": "passive"
+      },
+      {
+        "name": "Faceless Masquerade",
+        "src": "https://bg3.wiki/wiki/Faceless_Masquerade",
+        "type": "passive"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "11",
+    "location": {
+      "act": 3,
+      "name": "Mutilated Carapace",
+      "location": "The Temple of Bhaal"
+    }
+  },
+  {
+    "name": "Obsidian Laced Robe",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/Obsidian_Laced_Robe",
+    "image": "https://bg3.wiki/w/images/thumb/c/cf/Obsidian_Laced_Robe_Unfaded_Icon.png/50px-Obsidian_Laced_Robe_Unfaded_Icon.png",
+    "price": 800,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Grants Resistance to Fire damage.",
+        "image": "https://bg3.wiki/w/images/thumb/8/84/Fire_Damage_Icon.png/25px-Fire_Damage_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Flaming Revenge",
+        "src": "https://bg3.wiki/wiki/Flaming_Revenge",
+        "type": "passive"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "10",
+    "location": {
+      "act": 2,
+      "name": "Obsidian Laced Robe",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Robe of Exquisite Focus",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/Robe_of_Exquisite_Focus",
+    "image": "https://bg3.wiki/w/images/thumb/2/25/Robe_of_Exquisite_Focus_Unfaded_Icon.png/50px-Robe_of_Exquisite_Focus_Unfaded_Icon.png",
+    "price": 800,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "High Spellcasting",
+        "src": "https://bg3.wiki/wiki/High_Spellcasting_(%2B1)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "10",
+    "location": {
+      "act": 2,
+      "name": "Robe of Exquisite Focus",
+      "location": "Moonrise Tower"
+    }
+  },
+  {
+    "name": "Shelter of Athkatla",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/Shelter_of_Athkatla",
+    "image": "https://bg3.wiki/w/images/thumb/6/6b/Shelter_of_Athkatla_Unfaded_Icon.png/50px-Shelter_of_Athkatla_Unfaded_Icon.png",
+    "price": 1000,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Mirror Image",
+        "src": "https://bg3.wiki/wiki/Mirror_Image",
+        "image": "https://bg3.wiki/w/images/thumb/4/41/Mirror_Image_Icon.webp/40px-Mirror_Image_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Spell Resistance",
+        "src": "https://bg3.wiki/wiki/Spell_Resistance",
+        "type": "passive"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "10",
+    "location": {
+      "act": 3,
+      "name": "Shelter of Athkatla",
+      "location": "Ramazith's Tower"
+    }
+  },
+  {
+    "name": "The Graceful Cloth",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/The_Graceful_Cloth",
+    "image": "https://bg3.wiki/w/images/thumb/9/9f/The_Graceful_Cloth_Unfaded_Icon.png/50px-The_Graceful_Cloth_Unfaded_Icon.png",
+    "price": 800,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Cat's Grace",
+        "src": "https://bg3.wiki/wiki/Cat%27s_Grace_(passive_feature)",
+        "type": "passive"
+      },
+      {
+        "name": "Nimble As a Cat",
+        "src": "https://bg3.wiki/wiki/Nimble_As_a_Cat",
+        "type": "passive"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "10",
+    "location": {
+      "act": 1,
+      "name": "The Graceful Cloth",
+      "location": "Sold by Lady Esther. 💰",
+      "area": "Rosymorn Monastery Trail"
+    }
+  },
+  {
+    "name": "The Mighty Cloth",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/The_Mighty_Cloth",
+    "image": "https://bg3.wiki/w/images/thumb/9/9f/The_Graceful_Cloth_Unfaded_Icon.png/50px-The_Graceful_Cloth_Unfaded_Icon.png",
+    "price": 800,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Bull Rush",
+        "src": "https://bg3.wiki/wiki/Bull_Rush",
+        "image": "https://bg3.wiki/w/images/thumb/4/44/Charge_Minotaur_Icon.webp/40px-Charge_Minotaur_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Bull's Strength",
+        "src": "https://bg3.wiki/wiki/Bull%27s_Strength_(passive_feature)",
+        "type": "passive"
+      },
+      {
+        "name": "Unwavering Bull",
+        "src": "https://bg3.wiki/wiki/Unwavering_Bull",
+        "type": "passive"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "10",
+    "location": {
+      "act": 2,
+      "name": "The Mighty Cloth",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "The Protecty Sparkswall",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/The_Protecty_Sparkswall",
+    "image": "https://bg3.wiki/w/images/thumb/7/7e/The_Protecty_Sparkswall_Unfaded_Icon.png/50px-The_Protecty_Sparkswall_Unfaded_Icon.png",
+    "price": 260,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "High Spellcasting",
+        "src": "https://bg3.wiki/wiki/High_Spellcasting_(%2B1)",
+        "type": "passive"
+      },
+      {
+        "name": "Sparkswall Armour",
+        "src": "https://bg3.wiki/wiki/Sparkswall_Armour",
+        "type": "passive"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "10",
+    "location": {
+      "act": 1,
+      "name": "The Protecty Sparkswall",
+      "location": "Found in a Gilded Chest at the end of the trapped bridge.",
+      "area": "Grymforge"
+    }
+  },
+  {
+    "name": "Viconia's Priestess Robe",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/Viconia%27s_Priestess_Robe",
+    "image": "https://bg3.wiki/w/images/thumb/3/3a/Viconia%27s_Priestess_Robe_Unfaded_icon.png/50px-Viconia%27s_Priestess_Robe_Unfaded_icon.png",
+    "price": 1600,
+    "weight": 1.8,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Armour Class +1",
+        "image": "https://bg3.wiki/w/images/thumb/a/ae/Armour_Class_Icon.png/25px-Armour_Class_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Shar's Umbrae",
+        "src": "https://bg3.wiki/wiki/Shar%27s_Umbrae",
+        "type": "passive"
+      },
+      {
+        "name": "Sharran Veil",
+        "src": "https://bg3.wiki/wiki/Sharran_Veil",
+        "type": "passive"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "11",
+    "location": {
+      "act": 3,
+      "name": "Viconia's Priestess Robe",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Bonespike Garb",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/Bonespike_Garb",
+    "image": "https://bg3.wiki/w/images/thumb/2/27/Bonespike_Garb_Unfaded_Icon.png/50px-Bonespike_Garb_Unfaded_Icon.png",
+    "price": 1600,
+    "weight": 1.8,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Slabjaw Determination",
+        "src": "https://bg3.wiki/wiki/Slabjaw_Determination",
+        "type": "passive"
+      },
+      {
+        "name": "Exoskeletal Endurance",
+        "src": "https://bg3.wiki/wiki/Exoskeletal_Endurance",
+        "type": "passive"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "10",
+    "location": {
+      "act": 3,
+      "name": "Bonespike Garb",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Infernal Robe",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/Infernal_Robe",
+    "image": "https://bg3.wiki/w/images/thumb/0/06/Infernal_Robe_Unfaded_Icon.png/50px-Infernal_Robe_Unfaded_Icon.png",
+    "price": 1600,
+    "weight": 1.8,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Grants Resistance to Fire damage.",
+        "image": "https://bg3.wiki/w/images/thumb/8/84/Fire_Damage_Icon.png/25px-Fire_Damage_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Armour Class +1",
+        "image": "https://bg3.wiki/w/images/thumb/a/ae/Armour_Class_Icon.png/25px-Armour_Class_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Fire Shield: Warm",
+        "src": "https://bg3.wiki/wiki/Fire_Shield:_Warm",
+        "image": "https://bg3.wiki/w/images/thumb/a/a6/Fire_Shield_Warm_Icon.webp/40px-Fire_Shield_Warm_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "11",
+    "location": {
+      "act": 1,
+      "name": "Infernal Robe",
+      "location": "Quest Reward by Mizora.",
+      "area": "Campsite"
+    }
+  },
+  {
+    "name": "Moon Devotion Robe",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/Moon_Devotion_Robe",
+    "image": "https://bg3.wiki/w/images/thumb/a/a1/Moon_Devotion_Robe_Unfaded_Icon.png/50px-Moon_Devotion_Robe_Unfaded_Icon.png",
+    "price": 1600,
+    "weight": 1.8,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Advantage on Constitution  Saving throws.",
+        "image": "https://bg3.wiki/w/images/thumb/f/fc/Advantage_Icon.png/35px-Advantage_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Lunar Bulwark",
+        "src": "https://bg3.wiki/wiki/Lunar_Bulwark",
+        "image": "https://bg3.wiki/w/images/thumb/0/0d/Mage_Armour_Icon.webp/40px-Mage_Armour_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Produce Flame",
+        "src": "https://bg3.wiki/wiki/Produce_Flame",
+        "image": "https://bg3.wiki/w/images/thumb/e/ec/Produce_Flame_Icon.webp/40px-Produce_Flame_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Selûne's Protection",
+        "src": "https://bg3.wiki/wiki/Sel%C3%BBne%27s_Protection",
+        "type": "passive"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "10",
+    "location": {
+      "act": 2,
+      "name": "Moon Devotion Robe",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Potent Robe",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/Potent_Robe",
+    "image": "https://bg3.wiki/w/images/thumb/4/4c/Potent_Robe_Unfaded_Icon.png/50px-Potent_Robe_Unfaded_Icon.png",
+    "price": 1600,
+    "weight": 1.8,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Armour Class +1",
+        "image": "https://bg3.wiki/w/images/thumb/a/ae/Armour_Class_Icon.png/25px-Armour_Class_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Gregarious Caster",
+        "src": "https://bg3.wiki/wiki/Gregarious_Caster",
+        "type": "passive"
+      },
+      {
+        "name": "Well-Liked and Well-Fortified",
+        "src": "https://bg3.wiki/wiki/Well-Liked_and_Well-Fortified",
+        "type": "passive"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "11",
+    "location": {
+      "act": 2,
+      "name": "Potent Robe",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Robe of Supreme Defences",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/Robe_of_Supreme_Defences",
+    "image": "https://bg3.wiki/w/images/thumb/d/de/Robe_of_Supreme_Defences_Unfaded_Icon.png/50px-Robe_of_Supreme_Defences_Unfaded_Icon.png",
+    "price": 1600,
+    "weight": 1.8,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Exquisite Focus",
+        "src": "https://bg3.wiki/wiki/Exquisite_Focus",
+        "type": "passive"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "10",
+    "location": {
+      "act": 3,
+      "name": "Robe of Supreme Defences",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Robe of the Weave",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/Robe_of_the_Weave",
+    "image": "https://bg3.wiki/w/images/thumb/8/85/Robe_of_the_Weave_Unfaded_Icon.png/50px-Robe_of_the_Weave_Unfaded_Icon.png",
+    "price": 2900,
+    "weight": 1.8,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Armour Class +2",
+        "image": "https://bg3.wiki/w/images/thumb/a/ae/Armour_Class_Icon.png/25px-Armour_Class_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Arcane Enchantment",
+        "src": "https://bg3.wiki/wiki/Arcane_Enchantment_(%2B1)",
+        "type": "passive"
+      },
+      {
+        "name": "Weave Eater",
+        "src": "https://bg3.wiki/wiki/Weave_Eater",
+        "type": "passive"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "12",
+    "location": {
+      "act": 3,
+      "name": "Robe of the Weave",
+      "location": "Sorcerous Sundries"
+    }
+  },
+  {
+    "name": "Veil of the Morning",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/Veil_of_the_Morning",
+    "image": "https://bg3.wiki/w/images/thumb/0/00/Veil_of_the_Morning_Unfaded_Icon.png/50px-Veil_of_the_Morning_Unfaded_Icon.png",
+    "price": 1600,
+    "weight": 1.8,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Turn Undead",
+        "src": "https://bg3.wiki/wiki/Turn_Undead",
+        "image": "https://bg3.wiki/w/images/thumb/4/4c/Turn_Undead_Icon.webp/40px-Turn_Undead_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Let The Undead Blanch With Fear",
+        "src": "https://bg3.wiki/wiki/Let_The_Undead_Blanch_With_Fear",
+        "type": "passive"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "10",
+    "location": {
+      "act": 3,
+      "name": "Veil of the Morning",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Vest of Soul Rejuvenation",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/Vest_of_Soul_Rejuvenation",
+    "image": "https://bg3.wiki/w/images/thumb/3/37/Vest_of_Soul_Rejuvenation_Unfaded_Icon.png/50px-Vest_of_Soul_Rejuvenation_Unfaded_Icon.png",
+    "price": 4160,
+    "weight": 1.8,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Armour Class +2",
+        "image": "https://bg3.wiki/w/images/thumb/a/ae/Armour_Class_Icon.png/25px-Armour_Class_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Defier's Rejuvenation",
+        "src": "https://bg3.wiki/wiki/Defier%27s_Rejuvenation",
+        "type": "passive"
+      },
+      {
+        "name": "Greater Kushigo Counter",
+        "src": "https://bg3.wiki/wiki/Greater_Kushigo_Counter",
+        "type": "passive"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "12",
+    "location": {
+      "act": 3,
+      "name": "Vest of Soul Rejuvenation",
+      "location": "Sorcerous Sundries"
+    }
+  },
+  {
+    "name": "Wavemother's Robe",
+    "type": "Clothing",
+    "url": "https://bg3.wiki/wiki/Wavemother%27s_Robe",
+    "image": "https://bg3.wiki/w/images/thumb/7/74/Wavemother%27s_Robe_Unfaded_Icon.png/50px-Wavemother%27s_Robe_Unfaded_Icon.png",
+    "price": 610,
+    "weight": 1.8,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Armour Class +1.",
+        "image": "https://bg3.wiki/w/images/thumb/a/ae/Armour_Class_Icon.png/25px-Armour_Class_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Create or Destroy Water",
+        "src": "https://bg3.wiki/wiki/Create_or_Destroy_Water",
+        "image": "https://bg3.wiki/w/images/thumb/d/d1/Create_Water_Icon.webp/40px-Create_Water_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Temperature Adjustment",
+        "src": "https://bg3.wiki/wiki/Temperature_Adjustment",
+        "type": "passive"
+      },
+      {
+        "name": "Watery Rejuvenation",
+        "src": "https://bg3.wiki/wiki/Watery_Rejuvenation",
+        "type": "passive"
+      }
+    ],
+    "armorType": "clothing",
+    "armorClass": "11",
+    "location": {
+      "act": 3,
+      "name": "Wavemother's Robe",
+      "location": "Water Queen's House"
+    }
+  }
+]

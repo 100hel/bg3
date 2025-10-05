@@ -1,0 +1,1217 @@
+[
+  {
+    "name": "Aberration Hunters' Amulet",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Aberration_Hunters%27_Amulet",
+    "image": "https://bg3.wiki/w/images/thumb/6/63/Aberration_Hunters%27_Amulet_Unfaded_Icon.png/50px-Aberration_Hunters%27_Amulet_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Ancient Grudges",
+        "src": "https://bg3.wiki/wiki/Ancient_Grudges",
+        "image": "https://bg3.wiki/w/images/thumb/3/34/Ancient_Grudges_Icon.webp/40px-Ancient_Grudges_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Aberration Hunter",
+        "src": "https://bg3.wiki/wiki/Aberration_Hunter",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Aberration Hunters' Amulet",
+      "location": "Dropped as loot by Ghustil Stornugoss. 🎁",
+      "area": "Crèche Y'llek"
+    }
+  },
+  {
+    "name": "Absolute Confidence Amulet",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Absolute_Confidence_Amulet",
+    "image": "https://bg3.wiki/w/images/thumb/b/b6/Amulet_Necklace_D_Bronze_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_D_Bronze_A_1_Unfaded_Icon.png",
+    "price": 45,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Performance +1",
+        "image": "https://bg3.wiki/w/images/thumb/f/f3/Performance_Icon.png/25px-Performance_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Intimidation -1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e2/Intimidation_Icon.png/25px-Intimidation_Icon.png",
+        "type": "list"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Absolute Confidence Amulet",
+      "location": "Wyrm's Crossing"
+    }
+  },
+  {
+    "name": "Absolute's Talisman",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Absolute%27s_Talisman",
+    "image": "https://bg3.wiki/w/images/thumb/d/d6/Absolute%27s_Talisman_Unfaded_Icon.png/50px-Absolute%27s_Talisman_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Absolute's Talisman: Aid",
+        "src": "https://bg3.wiki/wiki/Absolute%27s_Talisman:_Aid",
+        "image": "https://bg3.wiki/w/images/thumb/5/50/Aid_Icon.webp/40px-Aid_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "The Absolute's Mercy",
+        "src": "https://bg3.wiki/wiki/The_Absolute%27s_Mercy",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Absolute's Talisman",
+      "location": "Dropped as loot by Priestess Gut. 🎁",
+      "area": "Shattered Sanctum"
+    }
+  },
+  {
+    "name": "Amulet of Elemental Torment",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Amulet_of_Elemental_Torment",
+    "image": "https://bg3.wiki/w/images/thumb/a/ae/Amulet_Necklace_B_Bronze_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_B_Bronze_A_1_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Nature's Vengeance",
+        "src": "https://bg3.wiki/wiki/Nature%27s_Vengeance",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Amulet of Elemental Torment",
+      "location": "House of Hope"
+    }
+  },
+  {
+    "name": "Amulet of Misty Step",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Amulet_of_Misty_Step",
+    "image": "https://bg3.wiki/w/images/thumb/3/33/Amulet_Necklace_B_Silver_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_B_Silver_A_1_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Misty Step",
+        "src": "https://bg3.wiki/wiki/Misty_Step",
+        "image": "https://bg3.wiki/w/images/thumb/1/1f/Misty_Step_Icon.webp/40px-Misty_Step_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Amulet of Misty Step",
+      "location": "In a gilded chest behind the ogre Polma.",
+      "area": "Shattered Sanctum"
+    }
+  },
+  {
+    "name": "Amulet of Selûne's Chosen",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Amulet_of_Sel%C3%BBne%27s_Chosen",
+    "image": "https://bg3.wiki/w/images/thumb/3/34/Amulet_Necklace_E_Pearl_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_E_Pearl_A_1_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Selûne's Dream",
+        "src": "https://bg3.wiki/wiki/Sel%C3%BBne%27s_Dream",
+        "image": "https://bg3.wiki/w/images/thumb/5/59/Sel%C3%BBne%27s_Dream_Icon.webp/40px-Sel%C3%BBne%27s_Dream_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Amulet of Selûne's Chosen",
+      "location": "Found in Dror Ragzlin's treasure pile.",
+      "area": "Shattered Sanctum"
+    }
+  },
+  {
+    "name": "Amulet of Silvanus",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Amulet_of_Silvanus",
+    "image": "https://bg3.wiki/w/images/thumb/b/b6/Amulet_Necklace_D_Bronze_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_D_Bronze_A_1_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Lesser Restoration",
+        "src": "https://bg3.wiki/wiki/Lesser_Restoration",
+        "image": "https://bg3.wiki/w/images/thumb/e/e4/Lesser_Restoration_Icon.webp/40px-Lesser_Restoration_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Amulet of Silvanus",
+      "location": "Hidden under a rock that must be moved, near Ormn the bear.",
+      "area": "Druid Grove"
+    }
+  },
+  {
+    "name": "Amulet of the Unworthy",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Amulet_of_the_Unworthy",
+    "image": "https://bg3.wiki/w/images/thumb/2/20/Keepsake_Locket_A_Glowing_Unfaded_Icon.png/50px-Keepsake_Locket_A_Glowing_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Resistance to Slashing damage",
+        "image": "https://bg3.wiki/w/images/thumb/f/f0/Slashing_Damage_Icon.png/25px-Slashing_Damage_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Vulnerability to Bludgeoning damage",
+        "image": "https://bg3.wiki/w/images/thumb/7/7d/Bludgeoning_Damage_Icon.png/25px-Bludgeoning_Damage_Icon.png",
+        "type": "list"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Amulet of the Unworthy",
+      "location": "Dropped as loot by a Minotaur. 🎁",
+      "area": "Underdark"
+    }
+  },
+  {
+    "name": "Beastmaster's Chain",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Beastmaster%27s_Chain",
+    "image": "https://bg3.wiki/w/images/thumb/b/b6/Amulet_Necklace_D_Bronze_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_D_Bronze_A_1_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Animal Friendship",
+        "src": "https://bg3.wiki/wiki/Animal_Friendship",
+        "image": "https://bg3.wiki/w/images/thumb/3/36/Animal_Friendship_Icon.webp/40px-Animal_Friendship_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Beastmaster's Chain",
+      "location": "Found in a chest in the Worg Pens.",
+      "area": "Shattered Sanctum"
+    }
+  },
+  {
+    "name": "Broodmother's Revenge",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Broodmother%27s_Revenge",
+    "image": "https://bg3.wiki/w/images/thumb/6/66/Amulet_Necklace_F_Bronze_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_F_Bronze_A_1_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Venomous Revenge",
+        "src": "https://bg3.wiki/wiki/Venomous_Revenge",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Broodmother's Revenge",
+      "location": "Dropped as loot by Kagha. 🎁",
+      "area": "Druid Grove"
+    }
+  },
+  {
+    "name": "Fireheart",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Fireheart",
+    "image": "https://bg3.wiki/w/images/thumb/0/02/Amulet_Necklace_F_Gold_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_F_Gold_A_1_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Fervent Flames",
+        "src": "https://bg3.wiki/wiki/Fervent_Flames",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Fireheart",
+      "location": "Reithwin Tollhouse"
+    }
+  },
+  {
+    "name": "Frost Prince",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Frost_Prince",
+    "image": "https://bg3.wiki/w/images/thumb/3/33/Amulet_Necklace_B_Silver_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_B_Silver_A_1_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Ice Knife",
+        "src": "https://bg3.wiki/wiki/Ice_Knife",
+        "image": "https://bg3.wiki/w/images/thumb/1/17/Ice_Knife_Icon.webp/40px-Ice_Knife_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Frost Prince",
+      "location": "Ruined Battlefield"
+    }
+  },
+  {
+    "name": "Hammergrim Mist Amulet",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Hammergrim_Mist_Amulet",
+    "image": "https://bg3.wiki/w/images/thumb/2/2f/Amulet_Necklace_A_Gold_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_A_Gold_A_1_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Fog Cloud",
+        "src": "https://bg3.wiki/wiki/Fog_Cloud",
+        "image": "https://bg3.wiki/w/images/thumb/c/c0/Fog_Cloud_Icon.webp/40px-Fog_Cloud_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Hammergrim Mist Amulet",
+      "location": "Shadow-Cursed Lands"
+    }
+  },
+  {
+    "name": "Komira's Locket",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Komira%27s_Locket",
+    "image": "https://bg3.wiki/w/images/thumb/2/20/Keepsake_Locket_A_Glowing_Unfaded_Icon.png/50px-Keepsake_Locket_A_Glowing_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Dancing Lights",
+        "src": "https://bg3.wiki/wiki/Dancing_Lights",
+        "image": "https://bg3.wiki/w/images/thumb/b/ba/Dancing_Lights_Icon.webp/40px-Dancing_Lights_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Komira's Locket",
+      "location": "Given to you by Arabella's parents after protecting her from Kagha.",
+      "area": "Druid Grove"
+    }
+  },
+  {
+    "name": "Moondrop Pendant",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Moondrop_Pendant",
+    "image": "https://bg3.wiki/w/images/thumb/9/98/Moondrop_Pendant_Unfaded_Icon.png/50px-Moondrop_Pendant_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Writhing Dance",
+        "src": "https://bg3.wiki/wiki/Writhing_Dance",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Moondrop Pendant",
+      "location": "Found in a Selûnite Gilded Chest. You must read the Selûnite Prayer Sheet in front of the chest to unlock it.",
+      "area": "Owlbear Nest"
+    }
+  },
+  {
+    "name": "Necklace of Elemental Augmentation",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Necklace_of_Elemental_Augmentation",
+    "image": "https://bg3.wiki/w/images/thumb/0/02/Amulet_Necklace_F_Gold_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_F_Gold_A_1_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Elemental Augmentation",
+        "src": "https://bg3.wiki/wiki/Elemental_Augmentation",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Necklace of Elemental Augmentation",
+      "location": "Found inside a display case in Inquisitor's chamber.",
+      "area": "Crèche Y'llek"
+    }
+  },
+  {
+    "name": "Pearl of Power Amulet",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Pearl_of_Power_Amulet",
+    "image": "https://bg3.wiki/w/images/thumb/6/6c/Pearl_of_Power_Amulet_Unfaded_Icon.png/50px-Pearl_of_Power_Amulet_Unfaded_Icon.png",
+    "price": 45,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Pearlescent Restoration",
+        "src": "https://bg3.wiki/wiki/Pearlescent_Restoration",
+        "image": "https://bg3.wiki/w/images/thumb/b/b9/Pearlescent_Restoration_Icon.webp/40px-Pearlescent_Restoration_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Pearl of Power Amulet",
+      "location": "Sold by Omeluum. 💰",
+      "area": "Myconid Colony"
+    }
+  },
+  {
+    "name": "Psychic Spark",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Psychic_Spark",
+    "image": "https://bg3.wiki/w/images/thumb/3/33/Amulet_Necklace_B_Silver_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_B_Silver_A_1_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Magic Missile",
+        "src": "https://bg3.wiki/wiki/Magic_Missile",
+        "image": "https://bg3.wiki/w/images/thumb/d/d4/Magic_Missile_Icon.webp/40px-Magic_Missile_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Psychic Missiles",
+        "src": "https://bg3.wiki/wiki/Psychic_Missiles",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Psychic Spark",
+      "location": "Sold by Blurg. 💰",
+      "area": "Myconid Colony"
+    }
+  },
+  {
+    "name": "Shar's Temptation",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Shar%27s_Temptation",
+    "image": "https://bg3.wiki/w/images/thumb/8/85/Amulet_Necklace_E_Pearl_C_Unfaded_Icon.png/50px-Amulet_Necklace_E_Pearl_C_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Charm Person",
+        "src": "https://bg3.wiki/wiki/Charm_Person",
+        "image": "https://bg3.wiki/w/images/thumb/b/bc/Charm_Person_Icon.webp/40px-Charm_Person_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Shar's Temptation",
+      "location": "House of Healing"
+    }
+  },
+  {
+    "name": "Silver Pendant",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Silver_Pendant",
+    "image": "https://bg3.wiki/w/images/thumb/f/f8/Silver_Pendant_Unfaded_Icon.png/50px-Silver_Pendant_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Guidance",
+        "src": "https://bg3.wiki/wiki/Guidance",
+        "image": "https://bg3.wiki/w/images/thumb/7/7f/Guidance_Icon.webp/40px-Guidance_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Silver Pendant",
+      "location": "Found on a skeleton on the cliff southwest of the Druid Grove.",
+      "area": "Druid Grove"
+    }
+  },
+  {
+    "name": "Spineshudder Amulet",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Spineshudder_Amulet",
+    "image": "https://bg3.wiki/w/images/thumb/2/28/Amulet_Necklace_C_Silver_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_C_Silver_A_1_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Crackling Resonance",
+        "src": "https://bg3.wiki/wiki/Crackling_Resonance",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Spineshudder Amulet",
+      "location": "Moonrise Tower"
+    }
+  },
+  {
+    "name": "Tarnished Charm",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Tarnished_Charm",
+    "image": "https://bg3.wiki/w/images/thumb/a/a3/Tarnished_Charm_Unfaded_Icon.png/50px-Tarnished_Charm_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Fey Life",
+        "src": "https://bg3.wiki/wiki/Fey_Life",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Tarnished Charm",
+      "location": "Dropped as loot by Auntie Ethel. 🎁",
+      "area": "Druid Grove"
+    }
+  },
+  {
+    "name": "The Blast Pendant",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/The_Blast_Pendant",
+    "image": "https://bg3.wiki/w/images/thumb/4/48/The_Blast_Pendant_Unfaded_Icon.png/50px-The_Blast_Pendant_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Lightning Blast",
+        "src": "https://bg3.wiki/wiki/Lightning_Blast",
+        "image": "https://bg3.wiki/w/images/thumb/c/c7/Lightning_Blast_Icon.webp/40px-Lightning_Blast_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "The Blast Pendant",
+      "location": "Dropped as loot by Dhourn. 🎁",
+      "area": "Selûnite Outpost"
+    }
+  },
+  {
+    "name": "The Ever-Seeing Eye",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/The_Ever-Seeing_Eye",
+    "image": "https://bg3.wiki/w/images/thumb/c/cf/The_Ever-Seeing_Eye_Unfaded_Icon.png/50px-The_Ever-Seeing_Eye_Unfaded_Icon.png",
+    "price": 3,
+    "weight": 0.05,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Protection from Evil and Good",
+        "src": "https://bg3.wiki/wiki/Protection_from_Evil_and_Good",
+        "image": "https://bg3.wiki/w/images/thumb/3/35/Protection_from_Evil_and_Good_Icon.webp/40px-Protection_from_Evil_and_Good_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "The Ever-Seeing Eye",
+      "location": "Looted from the ground in the treasure room after beating Auntie Ethel.",
+      "area": "Ancient Abode"
+    }
+  },
+  {
+    "name": "Amulet of Branding",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Amulet_of_Branding",
+    "image": "https://bg3.wiki/w/images/thumb/5/5e/Amulet_Necklace_D_Silver_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_D_Silver_A_1_Unfaded_Icon.png",
+    "price": 125,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Brand the Weak",
+        "src": "https://bg3.wiki/wiki/Brand_the_Weak",
+        "image": "https://bg3.wiki/w/images/thumb/f/f1/Brand_the_Weak_Icon.webp/40px-Brand_the_Weak_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Amulet of Branding",
+      "location": "Dropped as loot by A'jak'nir. 🎁",
+      "area": "Crèche Y'llek"
+    }
+  },
+  {
+    "name": "Amulet of Restoration",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Amulet_of_Restoration",
+    "image": "https://bg3.wiki/w/images/thumb/b/b9/Amulet_Necklace_F_Silver_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_F_Silver_A_1_Unfaded_Icon.png",
+    "price": 160,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Healing Word",
+        "src": "https://bg3.wiki/wiki/Healing_Word",
+        "image": "https://bg3.wiki/w/images/thumb/e/ef/Healing_Word_Icon.webp/40px-Healing_Word_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Mass Healing Word",
+        "src": "https://bg3.wiki/wiki/Mass_Healing_Word",
+        "image": "https://bg3.wiki/w/images/thumb/f/f8/Mass_Healing_Word_Icon.webp/40px-Mass_Healing_Word_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Amulet of Restoration",
+      "location": "Sold by Derryth Bonecloak. 💰",
+      "area": "Myconid Colony"
+    }
+  },
+  {
+    "name": "Amulet of the Drunkard",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Amulet_of_the_Drunkard",
+    "image": "https://bg3.wiki/w/images/thumb/5/51/Amulet_Necklace_A_Silver_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_A_Silver_A_1_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Booze Remedy",
+        "src": "https://bg3.wiki/wiki/Booze_Remedy",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Amulet of the Drunkard",
+      "location": "Wyrm's Crossing"
+    }
+  },
+  {
+    "name": "Amulet of the Harpers",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Amulet_of_the_Harpers",
+    "image": "https://bg3.wiki/w/images/thumb/b/b9/Amulet_Necklace_F_Silver_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_F_Silver_A_1_Unfaded_Icon.png",
+    "price": 125,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Advantage with Wisdom  Saving throws.",
+        "image": "https://bg3.wiki/w/images/thumb/f/fc/Advantage_Icon.png/35px-Advantage_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Shield",
+        "src": "https://bg3.wiki/wiki/Shield_(spell)",
+        "image": "https://bg3.wiki/w/images/thumb/c/cf/Shield_spell_Icon.webp/40px-Shield_spell_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Amulet of the Harpers",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Champion's Chain",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Champion%27s_Chain",
+    "image": "https://bg3.wiki/w/images/thumb/6/61/Champions_Chain_Unfaded_Icon.png/50px-Champions_Chain_Unfaded_Icon.png",
+    "price": 125,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Tyrant Tongue",
+        "src": "https://bg3.wiki/wiki/Tyrant_Tongue",
+        "image": "https://bg3.wiki/w/images/thumb/d/d6/Generic_Buff_Icon.webp/40px-Generic_Buff_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Champion's Chain",
+      "location": "Quest Reward by Glut.",
+      "area": "Myconid Colony"
+    }
+  },
+  {
+    "name": "Chancer's Carcanet",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Chancer%27s_Carcanet",
+    "image": "https://bg3.wiki/w/images/thumb/a/ae/Amulet_Necklace_B_Bronze_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_B_Bronze_A_1_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Innate Fortitude",
+        "src": "https://bg3.wiki/wiki/Innate_Fortitude",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Chancer's Carcanet",
+      "location": "Lower City Sewers"
+    }
+  },
+  {
+    "name": "Envoy's Amulet",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Envoy%27s_Amulet",
+    "image": "https://bg3.wiki/w/images/thumb/c/c9/Envoys_Amulet_Unfaded_Icon.png/50px-Envoys_Amulet_Unfaded_Icon.png",
+    "price": 125,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Voice of the Circle",
+        "src": "https://bg3.wiki/wiki/Voice_of_the_Circle",
+        "image": "https://bg3.wiki/w/images/thumb/d/d6/Generic_Buff_Icon.webp/40px-Generic_Buff_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Envoy's Amulet",
+      "location": "Quest Reward by Spaw.",
+      "area": "Myconid Colony"
+    }
+  },
+  {
+    "name": "Periapt of Wound Closure",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Periapt_of_Wound_Closure",
+    "image": "https://bg3.wiki/w/images/thumb/6/60/Periapt_of_Wound_Closure_Unfaded_Icon.png/50px-Periapt_of_Wound_Closure_Unfaded_Icon.png",
+    "price": 125,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Wound Closure",
+        "src": "https://bg3.wiki/wiki/Wound_Closure",
+        "type": "passive"
+      },
+      {
+        "name": "Potent Healing",
+        "src": "https://bg3.wiki/wiki/Potent_Healing",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Periapt of Wound Closure",
+      "location": "Sold by Lady Esther. 💰",
+      "area": "Rosymorn Monastery Trail"
+    }
+  },
+  {
+    "name": "Sentient Amulet (Rare)",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Sentient_Amulet_(Rare)",
+    "image": "https://bg3.wiki/w/images/thumb/0/02/Sentient_Amulet_Unfaded_Icon.png/50px-Sentient_Amulet_Unfaded_Icon.png",
+    "price": 125,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Shatter",
+        "src": "https://bg3.wiki/wiki/Shatter",
+        "image": "https://bg3.wiki/w/images/thumb/c/c5/Shatter_Icon.webp/40px-Shatter_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Talk to the Sentient Amulet",
+        "src": "https://bg3.wiki/wiki/Talk_to_the_Sentient_Amulet",
+        "image": "https://bg3.wiki/w/images/thumb/4/42/Talk_to_the_Sentient_Amulet_Icon.webp/40px-Talk_to_the_Sentient_Amulet_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Ki Restoration",
+        "src": "https://bg3.wiki/wiki/Ki_Restoration_(Lesser)",
+        "image": "https://bg3.wiki/w/images/thumb/2/26/Ki_Restoration_Lesser_Icon.webp/40px-Ki_Restoration_Lesser_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Wearing this amulet applies the condition:",
+        "type": "passive"
+      },
+      {
+        "name": "High Spirits",
+        "src": "https://bg3.wiki/wiki/High_Spirits_(Condition)",
+        "image": "https://bg3.wiki/w/images/thumb/c/cd/High_Spirits_Condition_Icon.webp/25px-High_Spirits_Condition_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Sentient Amulet (Rare)",
+      "location": "Found in a locked Adamantine Chest, on an island in lava, near the Lava Elemental.",
+      "area": "Grymforge"
+    }
+  },
+  {
+    "name": "Spell Savant Amulet",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Spell_Savant_Amulet",
+    "image": "https://bg3.wiki/w/images/thumb/f/fd/Amulet_Necklace_B_Gold_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_B_Gold_A_1_Unfaded_Icon.png",
+    "price": 125,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Spell Amplification",
+        "src": "https://bg3.wiki/wiki/Spell_Amplification",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Spell Savant Amulet",
+      "location": "The Counting House"
+    }
+  },
+  {
+    "name": "Strange Tendril Amulet",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Strange_Tendril_Amulet",
+    "image": "https://bg3.wiki/w/images/thumb/f/fd/Amulet_Necklace_B_Gold_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_B_Gold_A_1_Unfaded_Icon.png",
+    "price": 190,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Evard's Black Tentacles",
+        "src": "https://bg3.wiki/wiki/Evard%27s_Black_Tentacles",
+        "image": "https://bg3.wiki/w/images/thumb/d/d6/Evard%27s_Black_Tentacles_Icon.webp/40px-Evard%27s_Black_Tentacles_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Strange Tendril Amulet",
+      "location": "House of Healing"
+    }
+  },
+  {
+    "name": "Surgeon's Subjugation Amulet",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Surgeon%27s_Subjugation_Amulet",
+    "image": "https://bg3.wiki/w/images/thumb/5/51/Amulet_Necklace_A_Silver_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_A_Silver_A_1_Unfaded_Icon.png",
+    "price": 125,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Paralysing Critical",
+        "src": "https://bg3.wiki/wiki/Paralysing_Critical",
+        "image": "https://bg3.wiki/w/images/thumb/0/09/Paralysed_Condition_Icon.webp/40px-Paralysed_Condition_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Surgeon's Subjugation Amulet",
+      "location": "House of Healing"
+    }
+  },
+  {
+    "name": "The Amulet of Lost Voices",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/The_Amulet_of_Lost_Voices",
+    "image": "https://bg3.wiki/w/images/thumb/7/76/Amulet_of_Lost_Voices_Unfaded_Icon.png/50px-Amulet_of_Lost_Voices_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Speak with Dead",
+        "src": "https://bg3.wiki/wiki/Speak_with_Dead",
+        "image": "https://bg3.wiki/w/images/thumb/8/8c/Speak_with_Dead_Icon.webp/40px-Speak_with_Dead_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "The Amulet of Lost Voices",
+      "location": "Found in a heavy chest in the same room that Withers emerges from.",
+      "area": "Dank Crypt"
+    }
+  },
+  {
+    "name": "Uncovered Mysteries",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Uncovered_Mysteries",
+    "image": "https://bg3.wiki/w/images/thumb/3/33/Amulet_Necklace_B_Silver_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_B_Silver_A_1_Unfaded_Icon.png",
+    "price": 125,
+    "weight": 0.05,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Detect Thoughts",
+        "src": "https://bg3.wiki/wiki/Detect_Thoughts",
+        "image": "https://bg3.wiki/w/images/thumb/b/b6/Detect_Thoughts_Icon.webp/40px-Detect_Thoughts_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "Uncovered Mysteries",
+      "location": "Found inside a small gilded chest on the Arcane Tower's 1st floor.",
+      "area": "Arcane Tower"
+    }
+  },
+  {
+    "name": "Amulet of Greater Health",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Amulet_of_Greater_Health",
+    "image": "https://bg3.wiki/w/images/thumb/d/d3/Amulet_of_Greater_Health_Unfaded_Icon.png/50px-Amulet_of_Greater_Health_Unfaded_Icon.png",
+    "price": 210,
+    "weight": 0.05,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Set the wearer's  Constitution score to 23. The enchantment has no effect if their Constitution score is higher without it.",
+        "image": "https://bg3.wiki/w/images/thumb/6/6b/Constitution_Small_Icon.png/25px-Constitution_Small_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Advantage on Constitution  Saving throws.",
+        "image": "https://bg3.wiki/w/images/thumb/f/fc/Advantage_Icon.png/35px-Advantage_Icon.png",
+        "type": "list"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Amulet of Greater Health",
+      "location": "House of Hope"
+    }
+  },
+  {
+    "name": "Amulet of the Devout",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Amulet_of_the_Devout",
+    "image": "https://bg3.wiki/w/images/thumb/4/45/Amulet_of_the_devout_Unfaded_Icon.png/50px-Amulet_of_the_devout_Unfaded_Icon.png",
+    "price": 65,
+    "weight": 0.05,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "High Spellcasting",
+        "src": "https://bg3.wiki/wiki/High_Spellcasting_(%2B2)",
+        "type": "passive"
+      },
+      {
+        "name": "Godswill",
+        "src": "https://bg3.wiki/wiki/Godswill",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Amulet of the Devout",
+      "location": "Stormshore Tabernacle"
+    }
+  },
+  {
+    "name": "Amulet of Windrider",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Amulet_of_Windrider",
+    "image": "https://bg3.wiki/w/images/thumb/1/13/Amulet_Necklace_D_Gold_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_D_Gold_A_1_Unfaded_Icon.png",
+    "price": 210,
+    "weight": 0.05,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Ride the Winds",
+        "src": "https://bg3.wiki/wiki/Ride_the_Winds",
+        "image": "https://bg3.wiki/w/images/thumb/6/62/Gaseous_Form_Icon.webp/40px-Gaseous_Form_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Gust of Wind",
+        "src": "https://bg3.wiki/wiki/Gust_of_Wind",
+        "image": "https://bg3.wiki/w/images/thumb/5/58/Gust_of_Wind_Icon.webp/40px-Gust_of_Wind_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Amulet of Windrider",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Corvid Token",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Corvid_Token",
+    "image": "https://bg3.wiki/w/images/thumb/6/66/Amulet_Necklace_F_Bronze_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_F_Bronze_A_1_Unfaded_Icon.png",
+    "price": 230,
+    "weight": 0.05,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Polymorph: Dire Raven",
+        "src": "https://bg3.wiki/wiki/Polymorph:_Dire_Raven",
+        "image": "https://bg3.wiki/w/images/thumb/b/bc/Wild_Shape_Dire_Raven_Icon.webp/40px-Wild_Shape_Dire_Raven_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Boon of the Raven Queen",
+        "src": "https://bg3.wiki/wiki/Boon_of_the_Raven_Queen",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Corvid Token",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Fey Semblance Amulet",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Fey_Semblance_Amulet",
+    "image": "https://bg3.wiki/w/images/thumb/f/ff/Amulet_Necklace_C_Gold_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_C_Gold_A_1_Unfaded_Icon.png",
+    "price": 210,
+    "weight": 0.05,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Semblance of Fey",
+        "src": "https://bg3.wiki/wiki/Semblance_of_Fey",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Fey Semblance Amulet",
+      "location": "The Blushing Mermaid"
+    }
+  },
+  {
+    "name": "Khalid's Gift",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Khalid%27s_Gift",
+    "image": "https://bg3.wiki/w/images/thumb/5/5a/Amulet_Necklace_A_Bronze_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_A_Bronze_A_1_Unfaded_Icon.png",
+    "price": 140,
+    "weight": 0.05,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Wisdom +1 (up to 21)",
+        "image": "https://bg3.wiki/w/images/thumb/b/b7/Wisdom_Small_Icon.png/25px-Wisdom_Small_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Khalid's Gift: Aid",
+        "src": "https://bg3.wiki/wiki/Khalid%27s_Gift:_Aid",
+        "image": "https://bg3.wiki/w/images/thumb/5/50/Aid_Icon.webp/40px-Aid_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Odd Gift",
+        "src": "https://bg3.wiki/wiki/Odd_Gift",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Khalid's Gift",
+      "location": "Jaheira's Basement"
+    }
+  },
+  {
+    "name": "Sentient Amulet (Very Rare)",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Sentient_Amulet_(Very_Rare)",
+    "image": "https://bg3.wiki/w/images/thumb/0/02/Sentient_Amulet_Unfaded_Icon.png/50px-Sentient_Amulet_Unfaded_Icon.png",
+    "price": 210,
+    "weight": 0.05,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Shatter",
+        "src": "https://bg3.wiki/wiki/Shatter",
+        "image": "https://bg3.wiki/w/images/thumb/c/c5/Shatter_Icon.webp/40px-Shatter_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Ki Restoration",
+        "src": "https://bg3.wiki/wiki/Ki_Restoration_(Greater)",
+        "image": "https://bg3.wiki/w/images/thumb/4/4b/Ki_Restoration_Greater_Icon.webp/40px-Ki_Restoration_Greater_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Sentient Amulet (Very Rare)",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Spellcrux Amulet",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Spellcrux_Amulet",
+    "image": "https://bg3.wiki/w/images/thumb/b/b6/Amulet_Necklace_D_Bronze_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_D_Bronze_A_1_Unfaded_Icon.png",
+    "price": 210,
+    "weight": 0.05,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Spell Slot Restoration",
+        "src": "https://bg3.wiki/wiki/Spell_Slot_Restoration",
+        "image": "https://bg3.wiki/w/images/thumb/b/b6/Spell_Slot_Restoration_Icon.webp/40px-Spell_Slot_Restoration_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 2,
+      "name": "Spellcrux Amulet",
+      "location": "Moonrise Tower"
+    }
+  },
+  {
+    "name": "The Spectator Eyes",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/The_Spectator_Eyes",
+    "image": "https://bg3.wiki/w/images/thumb/5/5a/Amulet_Necklace_A_Bronze_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_A_Bronze_A_1_Unfaded_Icon.png",
+    "price": 360,
+    "weight": 0.05,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Ray of Fear",
+        "src": "https://bg3.wiki/wiki/Ray_of_Fear",
+        "image": "https://bg3.wiki/w/images/thumb/3/3a/Generic_Control_Icon.webp/40px-Generic_Control_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Wounding Ray",
+        "src": "https://bg3.wiki/wiki/Wounding_Ray",
+        "image": "https://bg3.wiki/w/images/thumb/2/2e/Generic_Necrotic_Icon.webp/40px-Generic_Necrotic_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 1,
+      "name": "The Spectator Eyes",
+      "location": "Dropped as loot by the Spectator. 🎁",
+      "area": "Underdark"
+    }
+  },
+  {
+    "name": "Tressym Collar",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Tressym_Collar",
+    "image": "https://bg3.wiki/w/images/thumb/5/5a/Amulet_Necklace_A_Bronze_A_1_Unfaded_Icon.png/50px-Amulet_Necklace_A_Bronze_A_1_Unfaded_Icon.png",
+    "price": 360,
+    "weight": 0.05,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Telekinesis",
+        "src": "https://bg3.wiki/wiki/Telekinesis",
+        "image": "https://bg3.wiki/w/images/thumb/c/c7/Telekinesis_Icon.webp/40px-Telekinesis_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Tressym Collar",
+      "location": "Open Hand Temple"
+    }
+  },
+  {
+    "name": "Unflinching Protector Amulet",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Unflinching_Protector_Amulet",
+    "image": "https://bg3.wiki/w/images/thumb/c/c7/Keepsake_Locket_A_Unfaded_Icon.png/50px-Keepsake_Locket_A_Unfaded_Icon.png",
+    "price": 210,
+    "weight": 0.05,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Unflinching Protection",
+        "src": "https://bg3.wiki/wiki/Unflinching_Protection",
+        "image": "https://bg3.wiki/w/images/thumb/7/73/Protection_Icon.webp/40px-Protection_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Unflinching Protector Amulet",
+      "location": "The Lodge"
+    }
+  },
+  {
+    "name": "Amulet of Bhaal",
+    "type": "Amulets",
+    "url": "https://bg3.wiki/wiki/Amulet_of_Bhaal",
+    "image": "https://bg3.wiki/w/images/thumb/8/87/Amulet_of_Bhaal_Unfaded_Icon.png/50px-Amulet_of_Bhaal_Unfaded_Icon.png",
+    "price": 120,
+    "weight": 0.05,
+    "rarity": "story",
+    "effects": [
+      {
+        "name": "First Blood",
+        "src": "https://bg3.wiki/wiki/First_Blood",
+        "type": "passive"
+      }
+    ],
+    "location": {
+      "act": 3,
+      "name": "Amulet of Bhaal",
+      "location": "Murder Tribunal"
+    }
+  }
+]

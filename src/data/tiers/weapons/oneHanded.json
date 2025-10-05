@@ -1,0 +1,48 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "Infernal Rapier",
+      "Duellist's Prerogative",
+      "The Sacred Star"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Rapier +1",
+      "Defender Flail",
+      "Sword of Screams",
+      "Flail of Ages"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Morningstar +1",
+      "Rupturing Blade",
+      "Twist of Fortune",
+      "Pelorsun Blade"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Deep Delver",
+      "Harmonic Dueller",
+      "Ravengard's Scourger"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Flail +1",
+      "War Pick +1",
+      "Corrosive Flail",
+      "Hoppy",
+      "Myrkulite Scourge",
+      "Flail +2",
+      "Rapier +2"
+    ]
+  }
+]

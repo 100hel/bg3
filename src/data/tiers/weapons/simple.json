@@ -1,0 +1,60 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "Loviatar's Scourge",
+      "Shattered Flail",
+      "The Blood of Lathander",
+      "Deva Mace",
+      "Devotee's Mace"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Javelin +1",
+      "Handaxe +1",
+      "Club of Hill Giant Strength",
+      "Ritual Axe",
+      "Shining Staver-of-Skulls",
+      "Xyanyde",
+      "Shadow Lantern"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Mace +1",
+      "Dragon's Grasp",
+      "Torch",
+      "Ironwood Club",
+      "Wavemother's Sickle"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Adamantine Mace",
+      "Redcap Sickle",
+      "Salami",
+      "Sickle of BOOOAL",
+      "Comeback Handaxe",
+      "Handmaiden's Mace"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Club +1",
+      "Light Hammer +1",
+      "Ceremonial Mace",
+      "Skybreaker",
+      "Sussur Sickle",
+      "Moonlantern",
+      "Wulbren's Hammer",
+      "Mace +2",
+      "Infernal Mace",
+      "Torch of Revocation"
+    ]
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "Globe of Invulnerability",
+      "Heroes' Feast"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Chain Lightning",
+      "Otto's Irresistible Dance",
+      "Planar Ally",
+      "Wall of Ice"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Create Undead",
+      "Eyebite",
+      "Otiluke's Freezing Sphere",
+      "Sunbeam",
+      "Wall of Thorns",
+      "Sights of the Seelie: Summon Deva"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Arcane Gate"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Blade Barrier",
+      "Circle of Death",
+      "Disintegrate",
+      "Flesh to Stone",
+      "Harm",
+      "Heal",
+      "Wind Walk"
+    ]
+  }
+]

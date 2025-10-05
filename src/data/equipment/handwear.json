@@ -1,0 +1,1798 @@
+[
+  {
+    "name": "Braindrain Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Braindrain_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/2/20/Gloves_Leather_H_Unfaded_Icon.png/50px-Gloves_Leather_H_Unfaded_Icon.png",
+    "price": 90,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Mental Interference",
+        "src": "https://bg3.wiki/wiki/Mental_Interference",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Braindrain Gloves",
+      "location": "Mind Flayer Colony"
+    }
+  },
+  {
+    "name": "Dark Justiciar Gauntlets (Uncommon)",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Dark_Justiciar_Gauntlets_(Uncommon)",
+    "image": "https://bg3.wiki/w/images/thumb/f/ff/Dark_Justiciar_Gauntlets_Unfaded_Icon.png/50px-Dark_Justiciar_Gauntlets_Unfaded_Icon.png",
+    "price": 110,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Strength  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Umbral Attack",
+        "src": "https://bg3.wiki/wiki/Umbral_Attack",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Dark Justiciar Gauntlets (Uncommon)",
+      "location": "Gauntlet of Shar"
+    }
+  },
+  {
+    "name": "Fleetfingers",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Fleetfingers",
+    "image": "https://bg3.wiki/w/images/thumb/b/b0/Fleetfingers_Unfaded_Icon.png/50px-Fleetfingers_Unfaded_Icon.png",
+    "price": 90,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Running Jump",
+        "src": "https://bg3.wiki/wiki/Running_Jump",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Fleetfingers",
+      "location": "Can be found inside a buried chest.",
+      "area": "Forest"
+    }
+  },
+  {
+    "name": "Gloves of Archery",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Gloves_of_Archery",
+    "image": "https://bg3.wiki/w/images/thumb/f/f8/Gloves_of_Archery_Unfaded_Icon.png/50px-Gloves_of_Archery_Unfaded_Icon.png",
+    "price": 60,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Corellon's Guiding Hand",
+        "src": "https://bg3.wiki/wiki/Corellon%27s_Guiding_Hand",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Gloves of Archery",
+      "location": "Sold by Grat the Trader. 💰",
+      "area": "Goblin Camp"
+    }
+  },
+  {
+    "name": "Gloves of Baneful Striking",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Gloves_of_Baneful_Striking",
+    "image": "https://bg3.wiki/w/images/thumb/d/dd/Gloves_Leather_B_Unfaded_Icon.png/50px-Gloves_Leather_B_Unfaded_Icon.png",
+    "price": 90,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Baneful Strike",
+        "src": "https://bg3.wiki/wiki/Baneful_Strike",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Gloves of Baneful Striking",
+      "location": "Sold by Lady Esther. 💰",
+      "area": "Rosymorn Monastery Trail"
+    }
+  },
+  {
+    "name": "Gloves of Belligerent Skies",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Gloves_of_Belligerent_Skies",
+    "image": "https://bg3.wiki/w/images/thumb/d/d0/Gloves_of_Belligerent_Skies_Unfaded_Icon.png/50px-Gloves_of_Belligerent_Skies_Unfaded_Icon.png",
+    "price": 90,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Thunderous Conversion",
+        "src": "https://bg3.wiki/wiki/Thunderous_Conversion",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Gloves of Belligerent Skies",
+      "location": "Found inside a locked chest in the Inquisitor's Chamber.",
+      "area": "Crèche Y'llek"
+    }
+  },
+  {
+    "name": "Gloves of Hail of Thorns",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Gloves_of_Hail_of_Thorns",
+    "image": "https://bg3.wiki/w/images/thumb/c/cb/Gloves_Leather_1_Unfaded_Icon.png/50px-Gloves_Leather_1_Unfaded_Icon.png",
+    "price": 90,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Hail of Thorns",
+        "src": "https://bg3.wiki/wiki/Hail_of_Thorns",
+        "image": "https://bg3.wiki/w/images/thumb/6/63/Hail_of_Thorns_Icon.webp/40px-Hail_of_Thorns_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Gloves of Hail of Thorns",
+      "location": "Sold by Brem. Only available after completing Quest by Zarys. 💰",
+      "area": "Zhentarim Hideout"
+    }
+  },
+  {
+    "name": "Gloves of Heroism",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Gloves_of_Heroism",
+    "image": "https://bg3.wiki/w/images/thumb/9/90/Gloves_Metal_1_Unfaded_Icon.png/50px-Gloves_Metal_1_Unfaded_Icon.png",
+    "price": 110,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Strength  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Warding Hands",
+        "src": "https://bg3.wiki/wiki/Warding_Hands",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Gloves of Heroism",
+      "location": "Found inside a wooden chest at the back of the hidden room in the cellar of the Toll House.",
+      "area": "The Risen Road"
+    }
+  },
+  {
+    "name": "Gloves of Power",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Gloves_of_Power",
+    "image": "https://bg3.wiki/w/images/thumb/c/cb/Gloves_Leather_1_Unfaded_Icon.png/50px-Gloves_Leather_1_Unfaded_Icon.png",
+    "price": 90,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Sleight of Hand +1",
+        "image": "https://bg3.wiki/w/images/thumb/4/46/Sleight_of_Hand_Icon.png/25px-Sleight_of_Hand_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Absolute's Bane",
+        "src": "https://bg3.wiki/wiki/Absolute%27s_Bane",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Gloves of Power",
+      "location": "Dropped as loot by Goblin Boss Za'Krug. 🎁",
+      "area": "Druid Grove"
+    }
+  },
+  {
+    "name": "Gloves of the Growling Underdog",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Gloves_of_the_Growling_Underdog",
+    "image": "https://bg3.wiki/w/images/thumb/f/f1/Gloves_of_Metal_E_Unfaded_Icon.png/50px-Gloves_of_Metal_E_Unfaded_Icon.png",
+    "price": 110,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Strength  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Underdog's Bravery",
+        "src": "https://bg3.wiki/wiki/Underdog%27s_Bravery",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Gloves of the Growling Underdog",
+      "location": "Found in Dror Ragzlin's treasure pile.",
+      "area": "Shattered Sanctum"
+    }
+  },
+  {
+    "name": "Gloves of Thievery",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Gloves_of_Thievery",
+    "image": "https://bg3.wiki/w/images/thumb/4/41/Gloves_of_Thievery_Unfaded_Icon.png/50px-Gloves_of_Thievery_Unfaded_Icon.png",
+    "price": 60,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Advantage on Sleight of Hand Checks.",
+        "image": "https://bg3.wiki/w/images/thumb/f/fc/Advantage_Icon.png/35px-Advantage_Icon.png",
+        "type": "list"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Gloves of Thievery",
+      "location": "Sold by Brem. Only available after completing Quest by Zarys. 💰",
+      "area": "Zhentarim Hideout"
+    }
+  },
+  {
+    "name": "Hellrider's Pride",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Hellrider%27s_Pride",
+    "image": "https://bg3.wiki/w/images/thumb/9/90/Gloves_Metal_1_Unfaded_Icon.png/50px-Gloves_Metal_1_Unfaded_Icon.png",
+    "price": 110,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Strength  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Helm's Protection",
+        "src": "https://bg3.wiki/wiki/Helm%27s_Protection",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Hellrider's Pride",
+      "location": "Quest Reward by Zevlor.",
+      "area": "Druid Grove"
+    }
+  },
+  {
+    "name": "Herbalist's Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Herbalist%27s_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/c/cb/Gloves_Leather_1_Unfaded_Icon.png/50px-Gloves_Leather_1_Unfaded_Icon.png",
+    "price": 90,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Cleansing Touch",
+        "src": "https://bg3.wiki/wiki/Cleansing_Touch",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Herbalist's Gloves",
+      "location": "Sold by Derryth Bonecloak. 💰",
+      "area": "Myconid Colony"
+    }
+  },
+  {
+    "name": "Ichorous Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Ichorous_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/6/64/Gloves_Leather_2_Unfaded_Icon.png/50px-Gloves_Leather_2_Unfaded_Icon.png",
+    "price": 90,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Ichorous Corrosion",
+        "src": "https://bg3.wiki/wiki/Ichorous_Corrosion",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Ichorous Gloves",
+      "location": "The Waning Moon"
+    }
+  },
+  {
+    "name": "Knock Knuckle Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Knock_Knuckle_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/6/64/Gloves_Leather_2_Unfaded_Icon.png/50px-Gloves_Leather_2_Unfaded_Icon.png",
+    "price": 90,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Sleight of Hand +1",
+        "image": "https://bg3.wiki/w/images/thumb/4/46/Sleight_of_Hand_Icon.png/25px-Sleight_of_Hand_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Knock",
+        "src": "https://bg3.wiki/wiki/Knock",
+        "image": "https://bg3.wiki/w/images/thumb/a/a4/Knock_Icon.webp/40px-Knock_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Knock Knuckle Gloves",
+      "location": "The Counting House"
+    }
+  },
+  {
+    "name": "Luminous Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Luminous_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/0/05/Gloves_Metal_D_Unfaded_Icon.png/50px-Gloves_Metal_D_Unfaded_Icon.png",
+    "price": 110,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Strength  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Radiating Orb Gloves",
+        "src": "https://bg3.wiki/wiki/Radiating_Orb_Gloves",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Luminous Gloves",
+      "location": "Ruined Battlefield"
+    }
+  },
+  {
+    "name": "Reason's Grasp",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Reason%27s_Grasp",
+    "image": "https://bg3.wiki/w/images/thumb/0/0f/Reasons_Grasp_Unfaded_Icon.png/50px-Reasons_Grasp_Unfaded_Icon.png",
+    "price": 90,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Ever Vigilant",
+        "src": "https://bg3.wiki/wiki/Ever_Vigilant",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Reason's Grasp",
+      "location": "Found in a locked chest in the cave where survivors of the attacked caravan are fending off a pack of gnolls.",
+      "area": "The Risen Road"
+    }
+  },
+  {
+    "name": "Thermoarcanic Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Thermoarcanic_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/c/c1/Gloves_Leather_G_Unfaded_Icon.png/50px-Gloves_Leather_G_Unfaded_Icon.png",
+    "price": 90,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Arcane Ashes",
+        "src": "https://bg3.wiki/wiki/Arcane_Ashes",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Thermoarcanic Gloves",
+      "location": "Ruined Battlefield"
+    }
+  },
+  {
+    "name": "Unlucky Thief's Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Unlucky_Thief%27s_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/8/84/Gloves_Monk_Unfaded_Icon.png/50px-Gloves_Monk_Unfaded_Icon.png",
+    "price": 1,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Sleight of Hand +2",
+        "image": "https://bg3.wiki/w/images/thumb/4/46/Sleight_of_Hand_Icon.png/25px-Sleight_of_Hand_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Adds a piece of Charcoal to the wearer's inventory for each item they steal.\nAfter stealing 20 times, the next steal will add a Coal Bucket instead, which inflicts the  Burning condition to the player for  Duration: 1 turn.",
+        "image": "https://bg3.wiki/w/images/thumb/4/4d/Charcoal_Unfaded_Icon.png/25px-Charcoal_Unfaded_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "After stealing 20 times, the next steal will add a Coal Bucket instead, which inflicts the  Burning condition to the player for  Duration: 1 turn.",
+        "image": "https://bg3.wiki/w/images/thumb/2/2f/Coal_Bucket_Unfaded_Icon.png/25px-Coal_Bucket_Unfaded_Icon.png",
+        "type": "list"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Unlucky Thief's Gloves",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Winter's Clutches",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Winter%27s_Clutches",
+    "image": "https://bg3.wiki/w/images/thumb/9/9b/Gloves_Leather_F_Unfaded_Icon.png/50px-Gloves_Leather_F_Unfaded_Icon.png",
+    "price": 90,
+    "weight": 0.5,
+    "rarity": "uncommon",
+    "effects": [
+      {
+        "name": "Winter's Clutches",
+        "src": "https://bg3.wiki/wiki/Winter%27s_Clutches_(passive_feature)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Winter's Clutches",
+      "location": "Sold by Lady Esther. 💰",
+      "area": "Rosymorn Monastery Trail"
+    }
+  },
+  {
+    "name": "Bracers of Defence",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Bracers_of_Defence",
+    "image": "https://bg3.wiki/w/images/thumb/a/a2/Bracers_of_Defence_Unfaded_Icon.png/50px-Bracers_of_Defence_Unfaded_Icon.png",
+    "price": 160,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Become the Bulwark",
+        "src": "https://bg3.wiki/wiki/Become_the_Bulwark",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Bracers of Defence",
+      "location": "Found in a gilded chest in the Apothecary's Cellar beneath the Blighted Village.",
+      "area": "Blighted Village"
+    }
+  },
+  {
+    "name": "Cerebral Citadel Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Cerebral_Citadel_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/3/35/Gloves_Metal_H_Unfaded_Icon.png/50px-Gloves_Metal_H_Unfaded_Icon.png",
+    "price": 290,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Strength  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Illithid Euphoria",
+        "src": "https://bg3.wiki/wiki/Illithid_Euphoria",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Cerebral Citadel Gloves",
+      "location": "Emperor's Old Hideout"
+    }
+  },
+  {
+    "name": "Cindersnap Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Cindersnap_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/6/67/Gloves_Leather_E_Unfaded_Icon.png/50px-Gloves_Leather_E_Unfaded_Icon.png",
+    "price": 240,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Protection from Missiles",
+        "src": "https://bg3.wiki/wiki/Protection_from_Missiles",
+        "image": "https://bg3.wiki/w/images/thumb/5/5d/Protection_from_Missiles_Icon.webp/40px-Protection_from_Missiles_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Cindersnap Gloves",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Craterflesh Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Craterflesh_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/1/16/Gloves_Metal_C_Unfaded_Icon.png/50px-Gloves_Metal_C_Unfaded_Icon.png",
+    "price": 290,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Strength  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Craterous Wounds",
+        "src": "https://bg3.wiki/wiki/Craterous_Wounds",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Craterflesh Gloves",
+      "location": "Murder Tribunal"
+    }
+  },
+  {
+    "name": "Daredevil Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Daredevil_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/8/82/Gloves_Leather_D_Unfaded_Icon.png/50px-Gloves_Leather_D_Unfaded_Icon.png",
+    "price": 240,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Doom Lobber",
+        "src": "https://bg3.wiki/wiki/Doom_Lobber",
+        "type": "passive"
+      },
+      {
+        "name": "Daredevil Proximity",
+        "src": "https://bg3.wiki/wiki/Daredevil_Proximity",
+        "image": "https://bg3.wiki/w/images/thumb/d/d6/Generic_Buff_Icon.webp/40px-Generic_Buff_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Daredevil Gloves",
+      "location": "Sold by A'jak'nir Jeera. 💰",
+      "area": "Crèche Y'llek"
+    }
+  },
+  {
+    "name": "Dark Displacement Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Dark_Displacement_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/2/20/Gloves_Leather_H_Unfaded_Icon.png/50px-Gloves_Leather_H_Unfaded_Icon.png",
+    "price": 160,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Sleight of Hand +1",
+        "image": "https://bg3.wiki/w/images/thumb/4/46/Sleight_of_Hand_Icon.png/25px-Sleight_of_Hand_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Subtle Swap",
+        "src": "https://bg3.wiki/wiki/Subtle_Swap",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Dark Displacement Gloves",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Dark Justiciar Gauntlets (Rare)",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Dark_Justiciar_Gauntlets_(Rare)",
+    "image": "https://bg3.wiki/w/images/thumb/f/ff/Dark_Justiciar_Gauntlets_Unfaded_Icon.png/50px-Dark_Justiciar_Gauntlets_Unfaded_Icon.png",
+    "price": 290,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Strength  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Beckoning Darkness",
+        "src": "https://bg3.wiki/wiki/Beckoning_Darkness",
+        "image": "https://bg3.wiki/w/images/thumb/5/56/Generic_Darkness_Icon.webp/40px-Generic_Darkness_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Umbral Attack",
+        "src": "https://bg3.wiki/wiki/Umbral_Attack",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Dark Justiciar Gauntlets (Rare)",
+      "location": "Gauntlet of Shar"
+    }
+  },
+  {
+    "name": "Flawed Helldusk Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Flawed_Helldusk_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/7/72/Flawed_Helldusk_Gloves_Unfaded_Icon.png/50px-Flawed_Helldusk_Gloves_Unfaded_Icon.png",
+    "price": 290,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Strength  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Lesser Infernal Touch",
+        "src": "https://bg3.wiki/wiki/Lesser_Infernal_Touch",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Flawed Helldusk Gloves",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Gloves of Battlemage's Power",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Gloves_of_Battlemage%27s_Power",
+    "image": "https://bg3.wiki/w/images/thumb/8/8f/Gloves_Metal_I_Unfaded_Icon.png/50px-Gloves_Metal_I_Unfaded_Icon.png",
+    "price": 290,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Strength  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Battlemage's Power",
+        "src": "https://bg3.wiki/wiki/Battlemage%27s_Power",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Gloves of Battlemage's Power",
+      "location": "Reithwin Tollhouse"
+    }
+  },
+  {
+    "name": "Gloves of Cinder and Sizzle",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Gloves_of_Cinder_and_Sizzle",
+    "image": "https://bg3.wiki/w/images/thumb/b/b7/Gloves_of_Cinder_and_Sizzle_Unfaded_Icon.png/50px-Gloves_of_Cinder_and_Sizzle_Unfaded_Icon.png",
+    "price": 240,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Scorching Ray",
+        "src": "https://bg3.wiki/wiki/Scorching_Ray",
+        "image": "https://bg3.wiki/w/images/thumb/8/8e/Scorching_Ray_Icon.webp/40px-Scorching_Ray_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Dragonfire Fists",
+        "src": "https://bg3.wiki/wiki/Dragonfire_Fists",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Gloves of Cinder and Sizzle",
+      "location": "Sold by Lady Esther. 💰",
+      "area": "Rosymorn Monastery Trail"
+    }
+  },
+  {
+    "name": "Gloves of Crushing",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Gloves_of_Crushing",
+    "image": "https://bg3.wiki/w/images/thumb/8/84/Gloves_Monk_Unfaded_Icon.png/50px-Gloves_Monk_Unfaded_Icon.png",
+    "price": 160,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Crushing Blows",
+        "src": "https://bg3.wiki/wiki/Crushing_Blows",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Gloves of Crushing",
+      "location": "Moonrise Tower"
+    }
+  },
+  {
+    "name": "Gloves of Missile Snaring",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Gloves_of_Missile_Snaring",
+    "image": "https://bg3.wiki/w/images/thumb/0/0e/Gloves_of_Missile_Snaring_Unfaded_Icon.png/50px-Gloves_of_Missile_Snaring_Unfaded_Icon.png",
+    "price": 160,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Missile Snaring",
+        "src": "https://bg3.wiki/wiki/Missile_Snaring",
+        "image": "https://bg3.wiki/w/images/thumb/7/75/Deflect_Missiles_Icon.webp/40px-Deflect_Missiles_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Gloves of Missile Snaring",
+      "location": "Sold by Arron. 💰",
+      "area": "Druid Grove"
+    }
+  },
+  {
+    "name": "Gloves of the Automaton",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Gloves_of_the_Automaton",
+    "image": "https://bg3.wiki/w/images/thumb/9/90/Gloves_Metal_1_Unfaded_Icon.png/50px-Gloves_Metal_1_Unfaded_Icon.png",
+    "price": 290,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Strength saving throws +1.",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Circuitry Interface",
+        "src": "https://bg3.wiki/wiki/Circuitry_Interface",
+        "image": "https://bg3.wiki/w/images/thumb/d/d6/Generic_Buff_Icon.webp/40px-Generic_Buff_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Gloves of the Automaton",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Gloves of the Balanced Hands",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Gloves_of_the_Balanced_Hands",
+    "image": "https://bg3.wiki/w/images/thumb/2/20/Gloves_Leather_H_Unfaded_Icon.png/50px-Gloves_Leather_H_Unfaded_Icon.png",
+    "price": 160,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Two-Weapon Fighting",
+        "src": "https://bg3.wiki/wiki/Two-Weapon_Fighting",
+        "image": "https://bg3.wiki/w/images/thumb/5/54/Two-Weapon_Fighting_Icon.webp/40px-Two-Weapon_Fighting_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Gloves of the Balanced Hands",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "Gloves of The Duellist",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Gloves_of_The_Duellist",
+    "image": "https://bg3.wiki/w/images/thumb/9/9b/Gloves_Leather_F_Unfaded_Icon.png/50px-Gloves_Leather_F_Unfaded_Icon.png",
+    "price": 160,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Duelling Gloves",
+        "src": "https://bg3.wiki/wiki/Duelling_Gloves",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Gloves of The Duellist",
+      "location": "Moonrise Tower"
+    }
+  },
+  {
+    "name": "Gloves of Uninhibited Kushigo",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Gloves_of_Uninhibited_Kushigo",
+    "image": "https://bg3.wiki/w/images/thumb/b/b7/Gloves_of_Cinder_and_Sizzle_Unfaded_Icon.png/50px-Gloves_of_Cinder_and_Sizzle_Unfaded_Icon.png",
+    "price": 240,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Kushigo's Might",
+        "src": "https://bg3.wiki/wiki/Kushigo%27s_Might",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Gloves of Uninhibited Kushigo",
+      "location": "Quest Reward by Derryth Bonecloak.",
+      "area": "Myconid Colony"
+    }
+  },
+  {
+    "name": "Jhannyl's Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Jhannyl%27s_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/f/f6/Gloves_Leather_3_Unfaded_Icon.png/50px-Gloves_Leather_3_Unfaded_Icon.png",
+    "price": 240,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Defy Villainy",
+        "src": "https://bg3.wiki/wiki/Defy_Villainy",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Jhannyl's Gloves",
+      "location": "Mind Flayer Colony"
+    }
+  },
+  {
+    "name": "Martial Exertion Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Martial_Exertion_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/9/9b/Gloves_Leather_F_Unfaded_Icon.png/50px-Gloves_Leather_F_Unfaded_Icon.png",
+    "price": 160,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Martial Exertion",
+        "src": "https://bg3.wiki/wiki/Martial_Exertion",
+        "image": "https://bg3.wiki/w/images/thumb/f/ff/Martial_Exertion_Icon.webp/40px-Martial_Exertion_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Martial Exertion Gloves",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Nimblefinger Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Nimblefinger_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/c/c1/Gloves_Leather_G_Unfaded_Icon.png/50px-Gloves_Leather_G_Unfaded_Icon.png",
+    "price": 160,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Sleight of Hand +1",
+        "image": "https://bg3.wiki/w/images/thumb/4/46/Sleight_of_Hand_Icon.png/25px-Sleight_of_Hand_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Nimblefinger",
+        "src": "https://bg3.wiki/wiki/Nimblefinger",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Nimblefinger Gloves",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Poisoner's Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Poisoner%27s_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/6/67/Gloves_Leather_E_Unfaded_Icon.png/50px-Gloves_Leather_E_Unfaded_Icon.png",
+    "price": 240,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Envenom",
+        "src": "https://bg3.wiki/wiki/Envenom",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Poisoner's Gloves",
+      "location": "House of Healing"
+    }
+  },
+  {
+    "name": "Raven Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Raven_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/6/67/Gloves_Leather_E_Unfaded_Icon.png/50px-Gloves_Leather_E_Unfaded_Icon.png",
+    "price": 160,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Summon Quothe the Raven",
+        "src": "https://bg3.wiki/wiki/Summon_Quothe_the_Raven",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Find_Familiar_Raven_Icon.webp/40px-Find_Familiar_Raven_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Raven Gloves",
+      "location": "Ruined Battlefield"
+    }
+  },
+  {
+    "name": "Seraphic Pugilist Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Seraphic_Pugilist_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/7/79/Seraphic_Pugilist_Gloves_Unfaded_Icon.png/50px-Seraphic_Pugilist_Gloves_Unfaded_Icon.png",
+    "price": 240,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Guiding Bolt",
+        "src": "https://bg3.wiki/wiki/Guiding_Bolt",
+        "image": "https://bg3.wiki/w/images/thumb/2/2c/Guiding_Bolt_Icon.webp/40px-Guiding_Bolt_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Angelclocker Knuckles",
+        "src": "https://bg3.wiki/wiki/Angelclocker_Knuckles",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Seraphic Pugilist Gloves",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Servitor of the Black Hand Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Servitor_of_the_Black_Hand_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/b/b7/Gloves_of_Cinder_and_Sizzle_Unfaded_Icon.png/50px-Gloves_of_Cinder_and_Sizzle_Unfaded_Icon.png",
+    "price": 240,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Fear",
+        "src": "https://bg3.wiki/wiki/Fear",
+        "image": "https://bg3.wiki/w/images/thumb/a/ad/Fear_Icon.webp/40px-Fear_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Enervating Suffusion",
+        "src": "https://bg3.wiki/wiki/Enervating_Suffusion",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Servitor of the Black Hand Gloves",
+      "location": "Wyrm's Crossing"
+    }
+  },
+  {
+    "name": "Snow-Dusted Monastery Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Snow-Dusted_Monastery_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/b/b7/Gloves_of_Cinder_and_Sizzle_Unfaded_Icon.png/50px-Gloves_of_Cinder_and_Sizzle_Unfaded_Icon.png",
+    "price": 450,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Ice Knife",
+        "src": "https://bg3.wiki/wiki/Ice_Knife",
+        "image": "https://bg3.wiki/w/images/thumb/1/17/Ice_Knife_Icon.webp/40px-Ice_Knife_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Chilling Strike",
+        "src": "https://bg3.wiki/wiki/Chilling_Strike",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Snow-Dusted Monastery Gloves",
+      "location": "Wyrm's Crossing"
+    }
+  },
+  {
+    "name": "Spellseeking Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Spellseeking_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/6/66/Spellseeking_Gloves_Unfaded_Icon.png/50px-Spellseeking_Gloves_Unfaded_Icon.png",
+    "price": 160,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Seeking Spell",
+        "src": "https://bg3.wiki/wiki/Seeking_Spell",
+        "image": "https://bg3.wiki/w/images/thumb/3/3e/Seeking_Spell_Icon.webp/40px-Seeking_Spell_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Spellseeking Gloves",
+      "location": "Devil's Fee"
+    }
+  },
+  {
+    "name": "Stalker Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Stalker_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/9/9b/Gloves_Leather_F_Unfaded_Icon.png/50px-Gloves_Leather_F_Unfaded_Icon.png",
+    "price": 400,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Seldom Caught Unawares",
+        "src": "https://bg3.wiki/wiki/Seldom_Caught_Unawares_(%2B1)",
+        "type": "passive"
+      },
+      {
+        "name": "Skullduggery Attack",
+        "src": "https://bg3.wiki/wiki/Skullduggery_Attack",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Stalker Gloves",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Swordmaster Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Swordmaster_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/c/c1/Gloves_Leather_G_Unfaded_Icon.png/50px-Gloves_Leather_G_Unfaded_Icon.png",
+    "price": 160,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Sword Mastery",
+        "src": "https://bg3.wiki/wiki/Sword_Mastery",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Swordmaster Gloves",
+      "location": "Last Light Inn"
+    }
+  },
+  {
+    "name": "The Sparkle Hands",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/The_Sparkle_Hands",
+    "image": "https://bg3.wiki/w/images/thumb/3/3c/The_Sparkle_Hands_Unfaded_Icon.png/50px-The_Sparkle_Hands_Unfaded_Icon.png",
+    "price": 110,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Conductive Strikes",
+        "src": "https://bg3.wiki/wiki/Conductive_Strikes",
+        "type": "passive"
+      },
+      {
+        "name": "Effective Transmitter",
+        "src": "https://bg3.wiki/wiki/Effective_Transmitter",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "The Sparkle Hands",
+      "location": "Found in a wooden chest.",
+      "area": "Sunlit Wetlands"
+    }
+  },
+  {
+    "name": "Thunderpalm Strikers",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Thunderpalm_Strikers",
+    "image": "https://bg3.wiki/w/images/thumb/b/b7/Gloves_of_Cinder_and_Sizzle_Unfaded_Icon.png/50px-Gloves_of_Cinder_and_Sizzle_Unfaded_Icon.png",
+    "price": 450,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Thunderwave",
+        "src": "https://bg3.wiki/wiki/Thunderwave",
+        "image": "https://bg3.wiki/w/images/thumb/0/04/Thunderwave_Icon.webp/40px-Thunderwave_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Booming Blows",
+        "src": "https://bg3.wiki/wiki/Booming_Blows",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Thunderpalm Strikers",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Winkling Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Winkling_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/6/64/Gloves_Leather_2_Unfaded_Icon.png/50px-Gloves_Leather_2_Unfaded_Icon.png",
+    "price": 240,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Sleight of Hand +1",
+        "image": "https://bg3.wiki/w/images/thumb/4/46/Sleight_of_Hand_Icon.png/25px-Sleight_of_Hand_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Attack rolls +1",
+        "type": "list"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Winkling Gloves",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Wondrous Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Wondrous_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/6/67/Gloves_Leather_E_Unfaded_Icon.png/50px-Gloves_Leather_E_Unfaded_Icon.png",
+    "price": 160,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Troubadour's Wonder",
+        "src": "https://bg3.wiki/wiki/Troubadour%27s_Wonder",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Wondrous Gloves",
+      "location": "Dropped as loot by a mimic disguised as a chest. 🎁",
+      "area": "Grymforge"
+    }
+  },
+  {
+    "name": "Abyss Beckoners",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Abyss_Beckoners",
+    "image": "https://bg3.wiki/w/images/thumb/9/9b/Gloves_Leather_F_Unfaded_Icon.png/50px-Gloves_Leather_F_Unfaded_Icon.png",
+    "price": 450,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Demonspirit Aura",
+        "src": "https://bg3.wiki/wiki/Demonspirit_Aura",
+        "image": "https://bg3.wiki/w/images/thumb/3/36/Generic_Wild_Animal_Icon.webp/40px-Generic_Wild_Animal_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Abyss Beckoners",
+      "location": "Inside a locked chest in a cell.",
+      "area": "Zhentarim Hideout"
+    }
+  },
+  {
+    "name": "Bhaalist Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Bhaalist_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/c/c1/Gloves_Leather_G_Unfaded_Icon.png/50px-Gloves_Leather_G_Unfaded_Icon.png",
+    "price": 540,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Attack rolls +1",
+        "image": "https://bg3.wiki/w/images/thumb/b/ba/Attack_Roll_Icon.png/25px-Attack_Roll_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Garrotte",
+        "src": "https://bg3.wiki/wiki/Garrotte",
+        "image": "https://bg3.wiki/w/images/thumb/8/83/Garrotte_Icon.webp/40px-Garrotte_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Bhaalist Gloves",
+      "location": "Murder Tribunal"
+    }
+  },
+  {
+    "name": "Bonespike Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Bonespike_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/1/11/Gloves_Barbarian_Magic_B_Unfaded_Icon.png/50px-Gloves_Barbarian_Magic_B_Unfaded_Icon.png",
+    "price": 300,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Exoskeletal Reinforcement",
+        "src": "https://bg3.wiki/wiki/Exoskeletal_Reinforcement",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Bonespike Gloves",
+      "location": "Undercity Ruins"
+    }
+  },
+  {
+    "name": "Gauntlet of the Tyrant",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Gauntlet_of_the_Tyrant",
+    "image": "https://bg3.wiki/w/images/thumb/e/e7/Gauntlet_of_the_Tyrant_Unfaded_Icon.png/50px-Gauntlet_of_the_Tyrant_Unfaded_Icon.png",
+    "price": 300,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Command",
+        "src": "https://bg3.wiki/wiki/Command",
+        "image": "https://bg3.wiki/w/images/thumb/7/7f/Command_Halt_Icon.webp/40px-Command_Halt_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Enervating Suffusion",
+        "src": "https://bg3.wiki/wiki/Enervating_Suffusion",
+        "type": "passive"
+      },
+      {
+        "name": "High Spellcasting",
+        "src": "https://bg3.wiki/wiki/High_Spellcasting_(%2B1)",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Gauntlet of the Tyrant",
+      "location": "Wyrm's Crossing"
+    }
+  },
+  {
+    "name": "Gauntlets of Hill Giant Strength",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Gauntlets_of_Hill_Giant_Strength",
+    "image": "https://bg3.wiki/w/images/thumb/8/80/Gauntlets_of_Hill_Giant_Strength_Unfaded_Icon.png/50px-Gauntlets_of_Hill_Giant_Strength_Unfaded_Icon.png",
+    "price": 540,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Strength  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Set the wearer's  Strength to 23. The enchantment has no effect if their Strength score is higher without it.",
+        "image": "https://bg3.wiki/w/images/thumb/4/43/Strength_Small_Icon.png/25px-Strength_Small_Icon.png",
+        "type": "list"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Gauntlets of Hill Giant Strength",
+      "location": "House of Hope"
+    }
+  },
+  {
+    "name": "Gemini Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Gemini_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/9/96/Gemini_Gloves_Unfaded_Icon.png/50px-Gemini_Gloves_Unfaded_Icon.png",
+    "price": 460,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Adroit Caster",
+        "src": "https://bg3.wiki/wiki/Adroit_Caster",
+        "image": "https://bg3.wiki/w/images/thumb/b/bd/Generic_Tactical_Icon.webp/40px-Generic_Tactical_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Gemini Gloves",
+      "location": "Devil's Fee"
+    }
+  },
+  {
+    "name": "Gloves of Dexterity",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Gloves_of_Dexterity",
+    "image": "https://bg3.wiki/w/images/thumb/6/64/Gloves_Leather_2_Unfaded_Icon.png/50px-Gloves_Leather_2_Unfaded_Icon.png",
+    "price": 300,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Set the wearer's  Dexterity score to 18. The enchantment has no effect if their Dexterity score is higher without it.",
+        "image": "https://bg3.wiki/w/images/thumb/d/d1/Dexterity_Small_Icon.png/25px-Dexterity_Small_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Attack rolls +1",
+        "type": "list"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 1,
+      "name": "Gloves of Dexterity",
+      "location": "Sold by A'jak'nir Jeera. 💰",
+      "area": "Crèche Y'llek"
+    }
+  },
+  {
+    "name": "Helldusk Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Helldusk_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/1/14/Helldusk_Gloves_Unfaded_Icon.png/50px-Helldusk_Gloves_Unfaded_Icon.png",
+    "price": 540,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Strength saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Rays of Fire",
+        "src": "https://bg3.wiki/wiki/Rays_of_Fire_(Cantrip)",
+        "image": "https://bg3.wiki/w/images/thumb/1/15/Rays_of_Fire_Icon.webp/40px-Rays_of_Fire_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Infernal Acuity",
+        "src": "https://bg3.wiki/wiki/Infernal_Acuity",
+        "type": "passive"
+      },
+      {
+        "name": "Infernal Touch",
+        "src": "https://bg3.wiki/wiki/Infernal_Touch",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Helldusk Gloves",
+      "location": "House of Hope"
+    }
+  },
+  {
+    "name": "Hr'a'cknir Bracers",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Hr%27a%27cknir_Bracers",
+    "image": "https://bg3.wiki/w/images/thumb/7/74/Hr%27a%27cknir_Bracers_Unfaded_Icon.png/50px-Hr%27a%27cknir_Bracers_Unfaded_Icon.png",
+    "price": 540,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Strength  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Telekinesis",
+        "src": "https://bg3.wiki/wiki/Telekinesis",
+        "image": "https://bg3.wiki/w/images/thumb/c/c7/Telekinesis_Icon.webp/40px-Telekinesis_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Quickened Mage Hand",
+        "src": "https://bg3.wiki/wiki/Quickened_Mage_Hand",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 2,
+      "name": "Hr'a'cknir Bracers",
+      "location": "Reithwin Town"
+    }
+  },
+  {
+    "name": "Quickspell Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Quickspell_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/8/82/Gloves_Leather_D_Unfaded_Icon.png/50px-Gloves_Leather_D_Unfaded_Icon.png",
+    "price": 300,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Quickspell Flinger",
+        "src": "https://bg3.wiki/wiki/Quickspell_Flinger",
+        "image": "https://bg3.wiki/w/images/thumb/b/bd/Quickspell_Flinger_Icon.webp/40px-Quickspell_Flinger_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Quickspell Gloves",
+      "location": "Sorcerous Sundries"
+    }
+  },
+  {
+    "name": "Spellmight Gloves",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Spellmight_Gloves",
+    "image": "https://bg3.wiki/w/images/thumb/8/82/Gloves_Leather_D_Unfaded_Icon.png/50px-Gloves_Leather_D_Unfaded_Icon.png",
+    "price": 300,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Spellmight",
+        "src": "https://bg3.wiki/wiki/Spellmight",
+        "image": "https://bg3.wiki/w/images/thumb/d/dc/Generic_Explosion_Icon.webp/40px-Generic_Explosion_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Spellmight Gloves",
+      "location": "Rivington"
+    }
+  },
+  {
+    "name": "Gloves of Soul Catching",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Gloves_of_Soul_Catching",
+    "image": "https://bg3.wiki/w/images/thumb/1/11/Gloves_of_Soul_Catching_Unfaded_Icon.png/50px-Gloves_of_Soul_Catching_Unfaded_Icon.png",
+    "price": 960,
+    "weight": 0.5,
+    "rarity": "legendary",
+    "effects": [
+      {
+        "name": "Constitution +2, up to 20.",
+        "image": "https://bg3.wiki/w/images/thumb/6/6b/Constitution_Small_Icon.png/25px-Constitution_Small_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Soul Fist",
+        "src": "https://bg3.wiki/wiki/Soul_Fist",
+        "type": "passive"
+      },
+      {
+        "name": "Soul Catching",
+        "src": "https://bg3.wiki/wiki/Soul_Catching",
+        "type": "passive"
+      }
+    ],
+    "armorType": "nonArmour",
+    "location": {
+      "act": 3,
+      "name": "Gloves of Soul Catching",
+      "location": "House of Hope"
+    }
+  },
+  {
+    "name": "Blackguard's Gauntlets",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Blackguard%27s_Gauntlets",
+    "image": "https://bg3.wiki/w/images/thumb/f/f1/Gloves_of_Metal_E_Unfaded_Icon.png/50px-Gloves_of_Metal_E_Unfaded_Icon.png",
+    "price": 800,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Strength  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Attack rolls +1",
+        "type": "list"
+      },
+      {
+        "name": "Inflict Wounds",
+        "src": "https://bg3.wiki/wiki/Inflict_Wounds",
+        "image": "https://bg3.wiki/w/images/thumb/3/3d/Inflict_Wounds_Icon.webp/40px-Inflict_Wounds_Icon.webp.png",
+        "type": "skill"
+      }
+    ],
+    "armorType": "medium",
+    "location": {
+      "act": 3,
+      "name": "Blackguard's Gauntlets",
+      "location": "Murder Tribunal"
+    }
+  },
+  {
+    "name": "Gauntlets of Surging Accuracy",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Gauntlets_of_Surging_Accuracy",
+    "image": "https://bg3.wiki/w/images/thumb/c/cd/Gloves_Scalemail_A_Unfaded_Icon.png/50px-Gloves_Scalemail_A_Unfaded_Icon.png",
+    "price": 300,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Surge Accuracy",
+        "src": "https://bg3.wiki/wiki/Surge_Accuracy",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "location": {
+      "act": 2,
+      "name": "Gauntlets of Surging Accuracy",
+      "location": "Moonrise Towers"
+    }
+  },
+  {
+    "name": "Unwanted Masterwork Gauntlets",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Unwanted_Masterwork_Gauntlets",
+    "image": "https://bg3.wiki/w/images/thumb/2/23/Unwanted_Masterwork_Gauntlets_Unfaded_Icon.png/50px-Unwanted_Masterwork_Gauntlets_Unfaded_Icon.png",
+    "price": 300,
+    "weight": 0.5,
+    "rarity": "rare",
+    "effects": [
+      {
+        "name": "Attack rolls +1",
+        "type": "list"
+      },
+      {
+        "name": "Strength  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      }
+    ],
+    "armorType": "medium",
+    "location": {
+      "act": 3,
+      "name": "Unwanted Masterwork Gauntlets",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "Gauntlets of the Warmaster",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Gauntlets_of_the_Warmaster",
+    "image": "https://bg3.wiki/w/images/thumb/f/f1/Gloves_of_Metal_E_Unfaded_Icon.png/50px-Gloves_of_Metal_E_Unfaded_Icon.png",
+    "price": 1600,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Attack rolls +1",
+        "type": "list"
+      },
+      {
+        "name": "Heightened Manoeuvre",
+        "src": "https://bg3.wiki/wiki/Heightened_Manoeuvre",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "location": {
+      "act": 3,
+      "name": "Gauntlets of the Warmaster",
+      "location": "Wyrm's Crossing"
+    }
+  },
+  {
+    "name": "Legacy of the Masters",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/Legacy_of_the_Masters",
+    "image": "https://bg3.wiki/w/images/thumb/1/16/Gloves_Metal_C_Unfaded_Icon.png/50px-Gloves_Metal_C_Unfaded_Icon.png",
+    "price": 570,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Strength  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Arming Enhancement",
+        "src": "https://bg3.wiki/wiki/Arming_Enhancement",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "location": {
+      "act": 3,
+      "name": "Legacy of the Masters",
+      "location": "Lower City"
+    }
+  },
+  {
+    "name": "The Reviving Hands",
+    "type": "Handwear",
+    "url": "https://bg3.wiki/wiki/The_Reviving_Hands",
+    "image": "https://bg3.wiki/w/images/thumb/0/05/Gloves_Metal_D_Unfaded_Icon.png/50px-Gloves_Metal_D_Unfaded_Icon.png",
+    "price": 570,
+    "weight": 0.5,
+    "rarity": "veryRare",
+    "effects": [
+      {
+        "name": "Strength  Saving throws +1",
+        "image": "https://bg3.wiki/w/images/thumb/e/e7/Saving_Throw_Icon.png/25px-Saving_Throw_Icon.png",
+        "type": "list"
+      },
+      {
+        "name": "Revivify",
+        "src": "https://bg3.wiki/wiki/Revivify",
+        "image": "https://bg3.wiki/w/images/thumb/5/59/Revivify_Icon.webp/40px-Revivify_Icon.webp.png",
+        "type": "skill"
+      },
+      {
+        "name": "Aegis Palms",
+        "src": "https://bg3.wiki/wiki/Aegis_Palms",
+        "type": "passive"
+      }
+    ],
+    "armorType": "medium",
+    "location": {
+      "act": 3,
+      "name": "The Reviving Hands",
+      "location": "Stormshore Tabernacle"
+    }
+  }
+]

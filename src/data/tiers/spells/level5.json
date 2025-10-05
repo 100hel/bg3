@@ -1,0 +1,46 @@
+[
+  {
+    "tier": "S",
+    "items": [
+      "Conjure Elemental",
+      "Curriculum of Strategy: Artistry of War"
+    ]
+  },
+  {
+    "tier": "A",
+    "items": [
+      "Destructive Wave",
+      "Hold Monster"
+    ]
+  },
+  {
+    "tier": "B",
+    "items": [
+      "Banishing Smite",
+      "Cone of Cold",
+      "Telekinesis"
+    ]
+  },
+  {
+    "tier": "C",
+    "items": [
+      "Cloudkill",
+      "Contagion",
+      "Flame Strike"
+    ]
+  },
+  {
+    "tier": "D",
+    "items": [
+      "Dispel Evil And Good",
+      "Dominate Person",
+      "Greater Restoration",
+      "Insect Plague",
+      "Mass Cure Wounds",
+      "Planar Binding",
+      "Seeming",
+      "Wall of Stone",
+      "Dethrone"
+    ]
+  }
+]
